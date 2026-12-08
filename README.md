@@ -8,10 +8,9 @@ Seven skills for Claude Code and any agent that has a skills folder:
 marketing copy, translation, long-form articles, social posts, de-slopping
 existing text, and the blind reader test that keeps them honest.
 
-[![skills: 7](https://img.shields.io/badge/skills-7-4c1d95)](#the-skills)
-[![blind A/B: 17/25](https://img.shields.io/badge/blind%20A%2FB-17%2F25%20skill%20picks-1f6feb)](#eval-results)
-[![updated](https://img.shields.io/badge/results-2026--12--08-2da44e)](eval/verdicts/loop10-results.md)
-[![license: MIT](https://img.shields.io/badge/license-MIT-8b949e)](LICENSE)
+**7 skills · 17/25 blind-test wins · results from 2026-12-08 · MIT license**
+
+[What the scores mean](#eval-results)
 
 **English** · [Bahasa Indonesia](README.id.md)
 

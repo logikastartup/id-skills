@@ -8,10 +8,9 @@ Tujuh skill untuk Claude Code dan agent apa pun yang punya folder skill:
 copy pemasaran, terjemahan, artikel panjang, konten media sosial,
 merapikan teks yang sudah ada, plus tes buta yang menjaga semuanya jujur.
 
-[![skill: 7](https://img.shields.io/badge/skills-7-4c1d95)](#daftar-skill)
-[![tes buta: 17/25](https://img.shields.io/badge/blind%20A%2FB-17%2F25%20skill%20picks-1f6feb)](#hasil-eval)
-[![diperbarui](https://img.shields.io/badge/results-2026--12--08-2da44e)](eval/verdicts/loop10-results.md)
-[![lisensi: MIT](https://img.shields.io/badge/license-MIT-8b949e)](LICENSE)
+**7 skill · 17/25 menang di tes buta · hasil 2026-12-08 · lisensi MIT**
+
+[Arti angkanya](#hasil-eval)
 
 [English](README.md) · **Bahasa Indonesia**
 
