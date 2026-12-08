@@ -53,12 +53,11 @@ and closer, sparse tolerance in the body:
 | "pada akhirnya", "selain itu", "lebih lanjut" as connective crutches | BuildWithAngga |
 | comma-stacking; semicolons + passive; no emotion marks ever | Mahendradita (Medium) |
 
-Related but weaker (family-relevant, not yet documented as AI tells —
-treat as craft rules, not tells): "para + noun" plural overkill
-(doctrine: "para hadirin" is boros kata, id.wikipedia/Boros_kata);
-"Kesimpulannya" as a mechanical closer (undocumented as a *tell*; the
-documented rule is only that readers judge closes — so make the close
-land a point; if the paragraph is a summary, cut it).
+Related craft rules: `"para + noun"` plural overkill is tracked in
+`tells.md` #12 (`[inf]` — doctrine: `"para hadirin"` is boros kata,
+id.wikipedia/Boros_kata); `"Kesimpulannya"` as a mechanical closer is a
+craft rule rather than a documented AI tell — readers judge closes, so
+make the close land a point and cut summary-only paragraphs.
 
 ## 4. The close
 

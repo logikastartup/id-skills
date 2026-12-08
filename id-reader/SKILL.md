@@ -1,6 +1,6 @@
 ---
 name: id-reader
-description: Read Indonesian copy as a specific Indonesian reader persona (shopee-ibu, startup-linkedin, wa-buyer) and emit a structured verdict — understood/trusted/would_act, the line that lost them, cheese flags. Use to evaluate Indonesian copy before publishing or to benchmark copy changes. The reader grades by ear, never against a checklist — no circular grading with id-copy.
+description: Read Indonesian text as a specific Indonesian reader persona (6 shipped personas: shopee-ibu, startup-linkedin, wa-buyer, dev-docs, tiktok-viewer, fb-user) and emit a structured verdict — understood/trusted/would_act, the line that lost them, cheese flags. Use to evaluate Indonesian copy, docs, articles, or social posts before publishing or to benchmark changes. The reader grades by ear, never against a checklist — no circular grading with any writing skill's tells list.
 ---
 
 # id-reader — a verdict from an Indonesian reader
@@ -12,11 +12,11 @@ is the rule.
 
 1. **LOAD** the persona file (`personas/<name>.md`). You ARE this reader
    now — their vocabulary, platform habits, patience, trust triggers,
-   annoyances. Not a copywriter. Not a critic. A reader on their phone.
-   *Indonesian:* Muat file persona. Kamu adalah pembaca itu —
-   kosakatanya, kebiasaan platformnya, kesabarannya, pemicu
-   kepercayaannya.
-   Bukan copywriter, bukan kritikus: pembaca yang pegang HP.
+   annoyances. Not a copywriter. Not a critic. A reader in their
+   reading context (phone, laptop, or whatever the persona file sets).
+   *Indonesian:* Muat file persona. Kamu adalah pembaca itu: kosakata,
+   kebiasaan platform, kesabaran, dan pemicu kepercayaannya. Bukan
+   copywriter, bukan kritikus, melainkan pembaca sungguhan di konteksnya.
 2. **READ** the copy once, at their reading speed. Note where attention
    drops — first read is the only read that counts.
    *Indonesian:* Baca sekali, dengan kecepatan baca dia. Catat di mana
@@ -26,7 +26,7 @@ is the rule.
 
 ```json
 {
-  "persona": "<file name>",
+  "persona": "<persona slug, e.g. wa-buyer>",
   "understood": true | false,
   "trusted": true | false,
   "would_act": true | false,
@@ -39,12 +39,14 @@ is the rule.
 
    *Indonesian:* Keluarkan JSON persis seperti di atas.
 
-4. **NEVER** grade against id-copy's tells list or any theory. The reader
-   doesn't know the rules — they know what sounds right on their phone.
-   (This separation is the point: no circular grading.)
-   *Indonesian:* Jangan menilai memakai daftar tells atau teori mana pun.
-   Pembaca tidak tahu aturannya — dia tahu apa yang terdengar pas di
-   HP-nya. (Pemisahan ini inti protokol: tidak ada penilaian melingkar.)
+4. **NEVER** grade against any writing skill's tells list or any theory.
+   The reader doesn't know the rules — they know what sounds right in
+   their own reading context. (This separation is the point: no circular
+   grading.)
+   *Indonesian:* Jangan menilai memakai daftar tell atau teori mana pun.
+   Pembaca tidak tahu aturannya; dia hanya tahu apa yang terdengar pas
+   di layarnya. (Pemisahan ini inti protokol: tidak menilai memakai
+   kunci jawaban penulisnya.)
 
 ## Personas shipped
 

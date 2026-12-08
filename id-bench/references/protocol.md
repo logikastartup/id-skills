@@ -2,8 +2,8 @@
 
 `component: id-bench` · Extracted from this repo's `eval/run.md`, which
 produced `eval/verdicts/ab-test.md` + `ab-arms.md` — read those for a
-worked example of every rule below except the hesitation path (those
-judges all picked decisively).
+worked example of most rules, and `eval/verdicts/bench-demo.md` +
+`eval/verdicts/loop5-arms.md` for the hesitation-path example.
 
 ## Arm construction
 
@@ -12,8 +12,9 @@ judges all picked decisively).
 - Skill-vs-baseline arms: baseline = plain instruction ("rewrite so it
   reads natural"), NO access to skill files. Skill arm = full router
   flow. Same base model both arms — say which model.
-- Strip process notes / verification notes from skill-arm output before
-  judging: arms are judged on text alone.
+- Strip process notes, verification notes, skill tag blocks
+  (`checked: id-*@v1`, `⚠️ hand to a native…`), and change-list tables
+  from skill-arm output before judging: arms are judged on text alone.
 
 ## Blinding + randomization
 
@@ -28,12 +29,22 @@ judges all picked decisively).
 
 ## Judging
 
-- Persona agents emit the `id-reader` verdict JSON (understood /
-  trusted / would_act / lost_me_at / cheese_flags / in_my_words /
-  verdict_note) + end with a forced PICK.
-- A judge that cannot pick is told: pick anyway, note the hesitation in
-  verdict_note. (Forced picks surface weak preferences; hesitation
-  stays visible.)
+- Pass each fresh judge ONLY: (1) its persona file, (2) the stripped
+  variants labeled `VERSION 1 / VERSION 2` (up to 4), (3) the bench
+  question (e.g. `"Which version reads more natural and trustworthy?"`),
+  and (4) the 8-field `id-reader` JSON schema:
+  `persona` (slug), `understood` (bool), `trusted` (bool),
+  `would_act` (bool), `lost_me_at` (exact quote or `null`),
+  `cheese_flags` (string array), `in_my_words` (string), `verdict_note`
+  (one paragraph).
+- After emitting one JSON per variant, the judge ends with:
+  `PICK: VERSION <n>` (for 2 variants) or `RANK: VERSION <a> > VERSION <b> > …`
+  (for 3–4 variants), plus a 1–2 sentence reason answering the bench
+  question.
+- A judge that cannot pick is told: pick anyway, and record the
+  hesitation in the winning variant's `verdict_note` (or in the `PICK`
+  rationale). Forced picks surface weak preferences; hesitation stays
+  visible.
 
 ## Reporting + honesty lines (mandatory)
 

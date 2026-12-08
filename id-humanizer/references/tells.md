@@ -1,4 +1,4 @@
-> copied-from: id-copy@v1 (versioned copy — update by re-copying; see README 'components')
+> copied-from: id-copy@v1 (versioned copy — update by re-copying; see README 'Using the skills')
 
 # tells — the "AI Indonesian" blacklist
 
@@ -6,7 +6,8 @@
 pattern → why it fails → fix → source. Markers: **[doc]** = documented by
 others (named source; URLs in the source lists), **[inf]** = inferred from
 documented grammar, **[eval]** = learned from a reader verdict in
-`eval/verdicts/`. Fix every hit; never delete the line silently.
+`eval/verdicts/` (see `../../eval/verdicts/`). Fix every hit; never delete
+the line silently.
 
 1. **"Dalam dunia yang serba cepat ini…" / "Dalam era digital…" opener**
    — the ChatGPT signature. Fits any topic, so it fits nothing.
@@ -14,7 +15,7 @@ documented grammar, **[eval]** = learned from a reader verdict in
    text supplies no lived detail and none can be asked for, flag it —
    never stage a scene to satisfy the fix.
    **[doc — corpus-level]**: the phrase appears across 8 search-indexed
-   pages; evidence is snippet-level (see `eval/samples/wild-3` caveats),
+   pages; evidence is snippet-level (see `../../eval/samples/wild-3-opener-family.md` caveats),
    not 8 fetched bodies.
    ⚠️ **Eval-taught (2026-10-31):** the replacement hook must be *lived or
    specific to a real speaker*, not a staged mood scene — a reader verdict
@@ -83,20 +84,24 @@ documented grammar, **[eval]** = learned from a reader verdict in
     special/istimewa/eksklusif without saying WHAT it is. Two blind reader
     verdicts flagged the same phrase independently: "kalau penawarannya
     spesial, sebut spesialnya apa" / "'penawaran spesial' masih dikunci."
-    → Fix: name the offer (the discount %, the free item, the price) — or
-    cut the word. An unnamed offer is brochure-speak. **[eval]** (blind A/B,
+    → Fix: in marketing copy, name the offer (the discount %, the free item,
+    the price) — or cut the word. In translation or humanizing
+    (`id-translate`, `id-humanizer`), flag the vague source phrase in your
+    notes instead of inventing numbers or deleting source claims. An unnamed
+    offer is brochure-speak. **[eval]** (blind A/B,
     2026-10-31 — flagged on BOTH arms' outputs; even skill-guided drafts
     leak it, so check for it explicitly in tells pass)
     Related: **placeholders never ship** — a literal "[Lokasi]" in a caption
     reads as an unfinished post to exactly the reader who notices details;
-    fill or cut every bracket before publishing.
+    keep `[Var]` ONLY when the user explicitly asks for a reusable
+    template/auto-reply, and fill or cut every bracket before publishing.
 
 ## Weighting (don't over-fire)
 
 - **Em dash: contested** in Indonesian coverage ("masih diperdebatkan") —
   weight LOW; never fail a piece on em dashes alone. **[doc]**
-- One tell in a long piece = a note; three+ or any of #1/#3/#4 = rewrite
-  the opening/register.
+- One tell in a long piece = a note (see `id-humanizer`'s `voice.md` when
+  humanizing); three+ or any of #1/#3/#4 = rewrite the opening/register.
 - Formal register is a tell ONLY when mismatched to surface + audience
   (see register ladder).
 

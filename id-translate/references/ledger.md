@@ -1,9 +1,6 @@
 # ledger.md — the parity ledger (id-translate)
 
-`component: id-translate` · method proven in this repo's own loop 4
-(gauntlet-progress.md): the EN↔ID README pair is gate-checked against
-these rules before each commit (id-gate §7 — manual discipline, no CI
-yet). Alignment with the standard Indonesian QA
+`component: id-translate` · alignment with the standard Indonesian QA
 triad — keakuratan (accuracy), keberterimaan (acceptability),
 keterbacaan (readability; Nababan) — this ledger owns the first; the
 flow's other steps own the other two.
@@ -38,8 +35,8 @@ Extract each of these as a numbered line:
 6. **Disclosures** — anything disclosed in one place that must stay
    symmetric (machine-authorship notes, banner mentions). Asymmetric
    disclosure is a parity break.
-7. **Terms of art** — register/tell/verdict-class vocabulary that must
-   not be translated into near-synonyms.
+7. **Terms of art** — domain terminology and skill/verdict-class
+   vocabulary that must not be translated into near-synonyms.
 
 ## Rules
 

@@ -21,8 +21,9 @@ Register follows **business type + message type**, not the platform alone
 
 - 1-3 sentences. Emoji in greetings only (😊), not in status lines.
 - Patterns that read native: "Halo Kak 😊!", "Pesan Anda akan segera kami
-  jawab sesuai urutan.", "Resi pengiriman akan diperbaharui secara
-  otomatis", queue promises, WIB hours.
+  jawab sesuai urutan.", "Resi pengiriman akan diperbarui secara
+  otomatis" (note: `diperbarui` is KBBI-standard; `diperbaharui` appears in
+  the wild but is non-standard), queue promises, WIB hours.
 - CTAs: "Ada yang bisa kami bantu", keyword replies ("ketik INFO"), catalog
   checks.
 
@@ -56,7 +57,7 @@ Register follows **business type + message type**, not the platform alone
 - **Colloquial particles do the persuasion:** Tokopedia #MulaiAjaDulu —
   "aja… dulu" turns an imperative into an offhand shrug
   ([mix.co.id](https://mix.co.id/read/34656/flock-garap-kampanye-mulaiajadulu-dari-tokopedia)).
-- **Coined words carry identity:** Gojek "Cerdikiawan" (cerdik + kiawan)
+- **Coined words carry identity:** Gojek "Cerdikiawan" (cerdik + -iawan)
   under #PastiAdaJalan; santai register as deliberate brand strategy
   ([Marketing-Interactive](https://www.marketing-interactive.com/gojek-releases-a-dozen-creative-videos-as-part-of-its-cerdikiawan-campaign)).
 - **First-person possessive claims the craving:** "Indomie, seleraku!" —

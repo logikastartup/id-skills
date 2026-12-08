@@ -27,8 +27,10 @@ hardest — the data below is the defensible version.
 - **Informal, gaul-rich is DOCUMENTED** for Indonesian FB (journal
   study 2023: OTW, baper, gaje) — but calibrate to the cohort you're
   addressing: 35+ community posts read best in warm semi-formal
-  (kak/bang/ibu-bapak, sincere single emoji 😄🙏❤️ — ladder levels
-  2–3), younger groups run gaul (levels 3–4).
+  (`kak/bang` at ladder levels 2–3, or `Ibu/Bapak` strictly at level 2
+  with *Anda*/noun repetition — never pair *Ibu/Bapak* with *kamu*;
+  one sincere emoji like 🙏 — ladder levels 2–3), younger groups run
+  gaul (levels 3–4).
 - **Long posts are read properly here** — story-shaped narrative
   works; this is the one platform in this skill where length is
   patience, not punishment.

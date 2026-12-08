@@ -1,4 +1,4 @@
-> copied-from: id-copy@v1 (versioned copy — update by re-copying; see README 'components')
+> copied-from: id-copy@v1 (versioned copy — update by re-copying; see README 'Using the skills')
 
 # register — the Indonesian marketing register ladder
 
@@ -13,8 +13,8 @@ becomes "safe and cheesy". Every example below is real and sourced.
 | # | Level | You write with | Right for | Wrong for | Real example (source) |
 |---|---|---|---|---|---|
 | 1 | **Baku-formal** | Capital **Anda**; full KBBI (*senantiasa*, *melayani*); brand says *kami*; no particles | Banks, insurance, gov, corporate pages, T&C | Chat commerce, youth social — reads cold, distant | BCA — *"Senantiasa di Sisi Anda"* ([BCA identity manual](https://www.bca.co.id/-/media/Feature/Card/List-Card/Tentang-BCA/Brand-Assets/PDF/Corporate-Identity-Manual--CIM--BCA.pdf)) |
-| 2 | **Semi-formal santai** | Anda/kamu mix; softeners *yuk, ayo*; marketing verbs (*dapatkan, nikmati, jelajahi*); sparse emoji | Content marketing, app transactional copy, promos | Slang chat contexts — still stiff there | Traveloka-style promo: *"Dapatkan diskon hingga 10% untuk trip kamu pakai kode …"* (no stable URL — pattern-level) |
-| 3 | **Chat-santai** | **Kak** as address + *kamu* grammar; particle *ya*; verbs drop formality | Marketplace chat, WA shops, CS, live commerce | Formal docs, B2B email | *"Halo Kak 😊!"* / *"pesanan kamu sedang diproses"* ([Jubelio templates](https://jubelio.com/6-contoh-auto-reply-chat-shopee-bantu-tingkatkan-penjualan)); *"Halo, Kakak! Sedang cari apa nih?"* ([Kitalulus](https://www.kitalulus.com/blog/bisnis/contoh-pesan-otomatis-whatsapp-bisnis)) |
+| 2 | **Semi-formal santai** | *Marketing/promos:* Anda/kamu mix, softeners *yuk, ayo*, marketing verbs (*dapatkan, nikmati, jelajahi*), sparse emoji. *Informative/docs/editorial:* consistent *kamu*, impersonal, or respectful *Anda* / *Bapak-Ibu* (never mix *Ibu/Bapak* with *kamu*), zero marketing verbs/emoji | Content marketing, app transactional copy, promos, docs, newsletters, workplace emails | Slang chat contexts — still stiff there | Traveloka-style promo: *"Dapatkan diskon hingga 10% untuk trip kamu pakai kode …"* (no stable URL — pattern-level) |
+| 3 | **Chat-santai** | **Kak** as address + *kamu* grammar (or first-person *aku/kamu* in essays/newsletters); particle *ya*; verbs drop formality | Marketplace chat, WA shops, CS, live commerce, personal newsletters | Formal docs, B2B email | *"Halo Kak 😊!"* / *"pesanan kamu sedang diproses"* ([Jubelio templates](https://jubelio.com/6-contoh-auto-reply-chat-shopee-bantu-tingkatkan-penjualan)); *"Halo, Kakak! Sedang cari apa nih?"* ([Kitalulus](https://www.kitalulus.com/blog/bisnis/contoh-pesan-otomatis-whatsapp-bisnis)) |
 | 4 | **Gaul hybrid** | kamu/gue light mix; *bestie, kuy, nih, udah, banget*; wordplay; heavier emoji | Youth F&B, coffee, social-only content | Banks, elder-facing, trust-critical | NEO Coffee — *"Kopi GUE, NEO Coffee Moccachini, Cobain Kuy!"* + #BosenYangBiasa (viral video campaign; no indexable article — pattern-level) |
 | 5 | **Full slang** | lo/gue pair, Betawi flavor (*rese*); aggressive informality | Mass youth TVCs, meme content only | Everything service- or trust-shaped | Snickers — *"Lo Rese Kalo Lagi Laper"* (TVC/video; no web article — pattern-level) |
 
@@ -55,5 +55,6 @@ toward a customer (level 5 is broadcast-only, never conversation).
 
 - *kalian para pembaca / para calon pembeli* — nobody addresses readers
   this way.
-- Register whiplash: Anda in the greeting, gaul two lines later.
+- Register whiplash: Anda in the greeting, gaul two lines later; or
+  addressing someone as *Ibu/Bapak* and switching to *kamu* grammar.
 - Slang at level 5 in anything with a price, a warranty, or a refund.

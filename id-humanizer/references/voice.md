@@ -1,7 +1,6 @@
 # voice.md — the voice ledger + editing backbone (id-humanizer)
 
-`component: id-humanizer` · Editing doctrine cited at bottom;
-native-lens critic pass 2026-10-31 (gauntlet loop 6).
+`component: id-humanizer` · Editing doctrine cited at bottom.
 
 The voice ledger is what makes humanizing different from homogenizing.
 You are not making the text sound like a generic human — you are making
@@ -80,14 +79,15 @@ The standard Indonesian line-editing frame — syarat: has subject +
 predicate, not wordy, not ambiguous; ciri: kepadanan, keparalelan,
 kehematan, kepaduan, kelogisan, kecermatan (doctrine via Badudu et
 al.). Applied per-sentence it cleans; applied uniformly it flattens —
-uniform S-P-O rhythm is itself a machine tell (see id-longform
-structure.md §2). Line-edit, then re-read for rhythm.
+uniform S-P-O rhythm is itself a machine tell (break the third after
+two same-length paragraphs; optional deeper reading in `id-longform`'s
+`structure.md §2`). Line-edit, then re-read for rhythm.
 
 Fixes with receipts (Binus Malang / Boros kata doctrine):
 
 | Waste (boros) | Fix |
 |---|---|
-| *(baku rows apply only when the surface's ladder level is 1–2 — on casual surfaces "meeting/jam" stay, the tell is mismatch not baku)* | |
+| *(baku rows apply ONLY when the surface's ladder level is 1 Baku-formal — on level 2+ casual/workplace surfaces "meeting/jam" stay, the tell is mismatch not baku)* | |
 | "Naik ke atas tangga" | "Naik tangga" (kehematan) |
 | "demi untuk", "agar supaya" | "demi", "agar" |
 | "para hadirin" | "hadirin" (already plural) |

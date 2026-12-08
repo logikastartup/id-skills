@@ -76,10 +76,10 @@ research round's finding, with its unresolved status stated.
 16. **Semicolons — grammar vs register.** EYD/PUEBI rule III.C allows
     titik koma as conjunction-replacement between equal clauses in
     formal compound sentences — grammatical. But in casual/semi-formal
-    copy it is register-marked machine-tell territory (tells #8: 3+ in
-    a long piece = rewrite). Translate a source's register, not just
-    its words: formal source keeps them; casual source loses them.
-    `[EYD/PUEBI III.C + receipt — 9 caught in loop 4]`
+    copy it is register-marked machine-tell territory (tells #8;
+    `tells.md` weighting: 3+ tells in a long piece = rewrite). Translate a
+    source's register, not just its words: formal source keeps them;
+    casual source loses them. `[EYD/PUEBI III.C]`
 17. **Em dashes (tanda pisah)** — official rule restricts them to
     insertions, emphasized appositives, and ranges, UNSPACED
     ("Kemerdekaan bangsa itu—saya yakin—diperjuangkan"). Spaced EN-style
@@ -93,8 +93,10 @@ research round's finding, with its unresolved status stated.
     `[EYD/PUEBI I.G.3]`
 20. **Loanword conversions** — absorbed loanwords follow orthography:
     ph→f (fase), q→k (ekuator), th→t (metode), double→single (efek),
-    -ty→-tas (kualitas). Keep-English terms (codeswitch.md list) stay
-    English + italics. `[EYD/PUEBI unsur serapan]`
+    -ty→-tas (kualitas). KBBI-absorbed terms in `codeswitch.md` (`cek`,
+    `diskon`) stay unitalicized Indonesian; unadapted English terms stay
+    English and are italicized only in formal registers per #19.
+    `[EYD/PUEBI unsur serapan]`
 21. **UI paths follow the app's UI language, not the source text.**
     "Settings → Keys" stays English if the product UI is English; it
     becomes "Pengaturan → Kunci" if the app is Indonesian-localized.
@@ -146,5 +148,4 @@ Never map silently: the choice is stated in INTAKE and in the tag.
   over "Ciptakan") — supports the register-mapping table.
 - Unresolved (encoded as such above): mengambil/membuat keputusan; the
   "di mana" calque's primary source; the email-opener's status.
-- Everything machine-passed in gauntlet loop 6; a human native ear
-  remains the final word before publishing.
+- A human native ear remains the final word before publishing.

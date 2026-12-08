@@ -10,7 +10,10 @@ evergreen spoken register over chasing the freshest term.
 
 ## Register + format
 
-- **Register range: gaul hybrid (level 4–5), SPOKEN register.**
+- **Register range:** level 4 (`gaul hybrid`) for product, promo, or
+  selling scripts (per `register.md`, never level 5 `lo/gue` on commerce
+  or anything with a price, warranty, or refund); level 5 for
+  non-commerce entertainment/meme style only. **SPOKEN register.**
   Intra-utterance Indonesian-English code-mixing is the documented
   Gen-Z TikTok norm, functioning as identity/humor/prestige (peer-
   reviewed: Sarasvati 2025) — not a codeswitch error to fix here.
@@ -23,9 +26,9 @@ evergreen spoken register over chasing the freshest term.
   advice FLIPPED from the 2021-2023 "#fyp #viral" era; date-stamp any
   hashtag advice you rely on).
 - **Algorithm signals (documented):** interactions with similar
-  content, likes, comments, shares, watch time — so end on a question
-  the viewer can answer in three words, and make the first seconds
-  survivable (Eraspace, 2024).
+  content, likes, comments, shares, watch time — so make the first
+  seconds survivable and end on a short-answer question **that states
+  what answering gets the viewer** (Eraspace, 2024; eval loop 7).
 
 ## Slang table (documented, dated — subject to the staleness rule)
 
@@ -57,13 +60,12 @@ entries 2025–2026) — check it before using any slang.
   viewer *enjoys answering* ("setuju gak?", "mana nih yang...") is the
   platform's native idiom. The difference is whether answering costs
   the viewer anything.
-  ⚠️ **[eval — loop 7, social-3]:** a one-word-answer question still
-  loses to a question WITH ITS REASON STATED — the losing skill arm
-  asked "outfit nomor berapa yang kamu mau?" bare, while the winner
-  spelled out what answering gets the viewer ("aku balas satu-satu…
-  nanti aku kasih tau masih ada atau nggak" — a stock check the viewer
-  actually needs). Rule: **the CTA must say what answering gets the
-  viewer**, not just be cheap to answer.
+  ⚠️ **[eval — loop 7, social-3]:** a bare three-word question still
+  loses if it gives no payoff — the losing skill arm asked *"outfit nomor
+  berapa yang kamu mau?"* bare, while the winner spelled out the
+  reason (*"aku balas satu-satu… nanti aku kasih tau masih ada atau
+  nggak"* — a stock check the viewer actually needs). Always pair the
+  short-answer CTA with its concrete payoff.
 
 ## Sources
 

@@ -1,6 +1,6 @@
 ---
 name: id-social
-description: Write Indonesian social posts for TikTok (captions + video scripts), LinkedIn, and Facebook — each platform's own register, hook conventions, and platform-specific tells (LinkedIn humblebrag slop, TikTok dated-slang, FB generational norms). Instagram captions and WhatsApp stay in id-copy. Slang always carries dated/evergreen status. Use when the surface is TikTok/LinkedIn/Facebook for Indonesian audiences.
+description: Write Indonesian social posts for TikTok (captions + video scripts), LinkedIn, and Facebook — each platform's own register, hook conventions, and platform-specific tells (LinkedIn humblebrag slop, TikTok dated-slang, FB generational norms). Slang always carries dated/evergreen status. Use when the surface is TikTok, LinkedIn, or Facebook for Indonesian audiences. Not for Instagram captions/WhatsApp (use id-copy), paid ad targeting, or English-language posts.
 ---
 
 # id-social — Indonesian social, per platform
@@ -16,9 +16,11 @@ one-line Indonesian gloss (English line = the rule).
 ## Flow (always in order)
 
 1. **INTAKE** — platform FIRST (tiktok | linkedin | facebook), format
-   (post | video script | caption), goal, audience.
+   (post | video script | caption), goal, audience (including cohort/age
+   on Facebook). Any missing piece → ask, never guess.
    *Indonesian:* Tentukan platformnya dulu, lalu formatnya, tujuannya,
-   dan siapa pembacanya.
+   dan siapa pembacanya (termasuk rentang usia di Facebook). Ada yang
+   kurang → tanya, jangan nebak.
 2. **PLATFORM LOAD** — read the one platform file
    ( [`references/tiktok.md`](references/tiktok.md) ·
    [`references/linkedin.md`](references/linkedin.md) ·
@@ -31,9 +33,9 @@ one-line Indonesian gloss (English line = the rule).
    platform's range**; slang is handled per
    [`references/codeswitch.md`](references/codeswitch.md) — but the
    **platform file's slang status overrides** codeswitch.md's generic
-   status when they disagree (tiktok.md marks santuy dead for Gen Z;
-   codeswitch.md alone doesn't). Every slang word carries
-   `status: evergreen | dated <date> | dead`.
+   status when they disagree (tiktok.md marks `santuy` and `gabut` dead
+   for Gen Z, and treats ALL TikTok slang as `dated <doc-date>`). Every
+   slang word carries `status: evergreen | dated <YYYY-MM> | dead`.
    *Indonesian:* Pilih register secara eksplisit dalam rentang
    platform-nya; tiap kata slang dicatat statusnya — masih hidup atau
    basi, per tanggal berapa.
@@ -67,8 +69,8 @@ TikTok register audit has a shelf life measured in months. The dated
 markers are not decoration; re-check them before trusting any
 slang-bearing line.
 
-*Indonesian:* Platform sosial basi lebih cepat dari permukaan lain di
-repo ini — status tanggalnya bukan hiasan; cek ulang sebelum memakai
+*Indonesian:* Platform sosial basi lebih cepat dari kanal lain di repo
+ini — status tanggalnya bukan hiasan, jadi cek ulang sebelum memakai
 baris yang mengandung slang.
 
 ## Scope (v1)

@@ -1,6 +1,6 @@
 ---
 name: id-copy
-description: Write natural Indonesian marketing copy — taglines, WhatsApp/IG captions, product copy — free of "AI Indonesian" tells (stiff baku, calqued idioms, cheese overdose, register blindness). Use when writing or fixing Indonesian copy for Indonesian readers. Forces an explicit register choice, drafts against the tells blacklist, applies code-switch rules. Guardrails + judgment + examples — not a native ear; outputs carry a "hand to a native reader" reminder.
+description: Write natural Indonesian marketing copy — taglines, WhatsApp/IG captions, marketplace chat, product copy — free of "AI Indonesian" tells (stiff baku, calqued idioms, cheese overdose, register blindness). Use when writing or fixing Indonesian marketing copy for Indonesian readers. Forces an explicit register choice, drafts against the tells blacklist, applies code-switch rules. Not for TikTok/LinkedIn/Facebook (use id-social), long-form/blogs (use id-longform), UX microcopy, regional dialects, or English output. Guardrails + judgment + examples — not a native ear; outputs carry a "hand to a native reader" reminder.
 ---
 
 # id-copy — natural Indonesian marketing copy
@@ -12,11 +12,16 @@ gloss serves bilingual readers and keeps Indonesian in context.
 
 ## Flow (always in order)
 
-1. **INTAKE** — collect or ask: surface (WhatsApp | IG caption | tagline |
-   product copy), goal, audience, CTA. A missing piece → ask, never guess.
+1. **INTAKE** — collect or ask: surface (WhatsApp | IG caption |
+   marketplace chat | tagline | product copy), goal, audience, CTA. When
+   fixing existing copy, infer clear elements from the draft; ask or flag
+   missing offer specifics rather than inventing them. A missing piece →
+   ask, never guess.
    *Indonesian:* Kumpulkan atau tanyakan: media (WhatsApp | caption IG |
-   tagline | copy produk), tujuan, audiens, CTA. Ada yang kurang → tanya,
-   jangan nebak.
+   chat marketplace | tagline | copy produk), tujuan, audiens, CTA. Saat
+   memperbaiki draf, simpulkan elemen yang sudah jelas lalu tanya atau
+   tandai detail promo yang hilang — jangan mengarang. Ada yang kurang →
+   tanya, jangan nebak.
 2. **REGISTER** — force an explicit choice from
    [`references/register.md`](references/register.md). **Do not draft until
    a register is chosen and stated.** Averaging registers is how "safe and
@@ -29,9 +34,9 @@ gloss serves bilingual readers and keeps Indonesian in context.
    greeting/signoff, emoji budget) plus the stay-English word list in
    [`references/codeswitch.md`](references/codeswitch.md). Surface norms
    from [`references/platforms.md`](references/platforms.md).
-   *Indonesian:* Terapkan konsekuensi register (kata ganti, bentuk verba,
-   sapaan, jatah emoji) plus daftar kata yang tetap bahasa Inggris di
-   codeswitch.md; norma per media dari platforms.md.
+   *Indonesian:* Terapkan konsekuensi register (kata ganti, bentuk kata
+   kerja, sapaan, jatah emoji) plus daftar kata yang tetap bahasa Inggris
+   di codeswitch.md, dan norma per media dari platforms.md.
 4. **TELLS CHECK** — check the draft against every entry in
    [`references/tells.md`](references/tells.md). Each hit: **fix the line**
    (never delete it silently).
@@ -40,7 +45,7 @@ gloss serves bilingual readers and keeps Indonesian in context.
 5. **POLISH + TAG** — deliver the copy, then a tag block:
 
 ```
-register: <chosen> · surface: <surface> · checked: id-copy@<version>
+register: <chosen> · surface: <surface> · checked: id-copy@v1
 ⚠️ hand to a native Indonesian reader before publishing.
 ```
 
@@ -56,23 +61,22 @@ publishing.
 
 *Indonesian:* Skill ini memberi aturan, pertimbangan, dan contoh
 bersumber — membuat hasil lebih tajam, bukan menggantikan telinga
-penutur asli. Putusan akhir ada pada pembaca Indonesia manusia.
+penutur asli. Keputusan akhir tetap ada di tangan penutur asli
+Indonesia.
 
 ## Extending
 
-- New tell → `references/tells.md` (one entry: tell · why it fails · fix ·
-  good/bad pair).
+- New tell → `references/tells.md` (one entry: pattern → why it fails →
+  fix → source).
 - New surface → `references/platforms.md`.
-- Slang-bearing content carries `status: evergreen | dated <date>`.
-  Refresh dated entries; never trust them blind.
+- Slang-bearing entries in `references/codeswitch.md` carry
+  `status: evergreen | dated <YYYY-MM> | dead`. Refresh dated entries;
+  never trust them blind.
 
 ## Scope (v1)
 
-Marketing copy, taglines, WhatsApp/IG captions, product copy. **Out of
-scope:** long-form, blog, UX microcopy, regional dialects beyond
-Jakarta-centric gaul, English output. Two clarifiers: using regional
+Marketing copy, taglines, WhatsApp/IG captions, marketplace chat, product
+copy. **Out of scope:** long-form, blog, UX microcopy, regional dialects
+beyond Jakarta-centric gaul, English output. Clarifier: using regional
 ADDRESS conventions (Kak/Bunda/Akang per platforms.md) is not dialect
-writing — it's in scope; and the eval deliberately stress-tests surfaces
-at the edge of scope (a blog opening, a headline) — those runs demonstrate
-the tells hold beyond the comfortable center, they don't widen the
-contract.
+writing — it's in scope.

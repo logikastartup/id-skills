@@ -10,10 +10,13 @@ documented is cited.
 
 - **Indonesian-English mixing is the platform's default register**,
   read as "modern, professional, classy" in Indonesian workplaces
-  (documented, Dec 2024) — canonical example of the genre's sound:
+  (documented, Dec 2024). Observed wild example of over-mixed sound:
   *"Event-nya keren banget, vibes-nya dapet, dan host-nya really
-  cool!"*. Codeswitch only where a term is standard tech/business
-  vocabulary (per codeswitch.md); mixing as decoration is the tell.
+  cool!"* — treat this as an **over-mixed ceiling to avoid** in
+  professional writing. Codeswitch only where a term is standard
+  tech/business vocabulary (per codeswitch.md), e.g., *"Sprint kemarin
+  molor dua hari karena scope API-nya berubah di tengah jalan."*;
+  mixing as decoration is the tell.
 - Semi-formal (ladder levels 2–3): not baku, never gaul. First
   person; reflection tone.
 
