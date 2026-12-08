@@ -8,7 +8,7 @@ went to the skill arm. This exhibit shows the original loss, not a
 curated win — a humanizer must be judged on what it does to formula,
 not on vibes.
 
-**Latest result: 2/5 in loop 10 (2026-12-08)** — that run is in the
+**Latest result: 3/5 by both judges in loop 11 (2026-12-08)**, up from 2/5 in loop 10 — that run is in the
 last section of this page. The sections above it are the earlier rounds,
 kept as history.
 
@@ -83,3 +83,21 @@ than re-voiced:
 Findings, open: a human aside should not move into a labelled aside, a
 compressed fact must stay readable, and restructuring is not the job.
 Full arms, verdicts and the order used: [`loop10-arms.md`](../verdicts/loop10-arms.md) · table: [`loop10-results.md`](../verdicts/loop10-results.md).
+
+## Loop 11 — re-measured again, two judges (2026-12-08)
+
+**3/5 by both judges** — up from 2/5, on new samples. One fresh agent per
+arm (GLM-5.4 low), judged blind by GLM-5.4 low and by Gemini.
+
+The loss both judges saw, humanizer-1 (a library reminder sent on
+WhatsApp): the skill arm came out with "Perihal:" and "Anda". GLM:
+"terbaca seperti blast template". Gemini: "Begitu baca kata 'Anda'
+langsung ilfeel dan curiga kayak broadcast penipuan". The no-skill arm
+kept the clerk's "Bapak". The lesson from loop 10 is the same one, seen
+from the other side: the channel decides the register, and a chat message
+stays a chat message.
+
+The two wins (humanizer-2, humanizer-5) are shorter and keep the
+sender's own asides. humanizer-3 and humanizer-4 are splits, one judge
+each way.
+[`loop11-results.md`](../verdicts/loop11-results.md) · [`loop11-arms.md`](../verdicts/loop11-arms.md).

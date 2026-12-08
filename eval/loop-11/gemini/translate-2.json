@@ -1,0 +1,35 @@
+{
+"sample": "translate-2",
+"VERSION 1": {
+"persona": "wa-buyer",
+"understood": true,
+"trusted": true,
+"would_act": true,
+"lost_me_at": null,
+"cheese_flags": [
+"uang Anda kembali",
+"Anda tidak perlu berbuat apa pun",
+"kode booking Anda"
+],
+"in_my_words": "Aturan refund tiket pesawat lewat Terbangin tergantung jenis tiketnya: kalau yang full refund bisa batalin maksimal 3 jam sebelum terbang dan duit balik 5 hari kerja, kalau basic economy hangus kecuali pajak bandara, dan kalau maskapai yang batalin otomatis diproses. Tinggal klik My bookings terus Request refund aja, dan kalau lewat 10 hari kerja belum cair bisa chat mereka buat dibantu kejar ke maskapainya.",
+"verdict_note": "Walaupun pakai kata 'Anda' yang biasanya bikin aku curiga kalau di chat WA, karena ini info kebijakan aplikasi tiket dan bahasanya masih enak dibaca (ada kata 'bersabarlah' sama 'kami yang akan mengejar maskapainya'), berasa diurusin sama manusia beneran."
+},
+"VERSION 2": {
+"persona": "wa-buyer",
+"understood": true,
+"trusted": false,
+"would_act": false,
+"lost_me_at": "kami akan menagih maskapai untuk Anda",
+"cheese_flags": [
+"metode pembayaran awal Anda",
+"Penerbangan Anda dibatalkan maskapai",
+"Anda tidak perlu melakukan apa pun",
+"booking code Anda",
+"kami akan menagih maskapai untuk Anda"
+],
+"in_my_words": "Kebijakan refund tiket di Terbangin ikut aturan maskapai masing-masing di luar biaya layanan. Tiket refundable balik penuh dalam 5 hari kerja kalau batalin 3 jam sebelum berangkat, basic economy cuma bisa klaim pajak bandara sampai 30 hari, dan kalau dibatalin maskapai langsung diproses lewat menu My bookings.",
+"verdict_note": "Terlalu kaku dan berasa hasil terjemahan mesin atau template bot. Banyak pakai 'Anda' dan kalimat kayak 'Kami memulai refund sendiri' atau 'menagih maskapai untuk Anda' bikin ragu ini beneran bakal dibantu atau cuma copas skrip doang."
+},
+"PICK": "VERSION 1",
+"reason": "Both versions use the formal 'Anda' that triggers my scam-radar in a chat context, but Version 1 reads far more naturally and reassuringly—phrases like 'kami yang akan mengejar maskapainya' sound like a helpful human agent rather than Version 2's stiff, machine-translated template."
+}

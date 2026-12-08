@@ -7,7 +7,7 @@ the judges quoted back. Sample social-1: a 30-second TikTok script +
 caption for a Bondowoso cassava-chip brand entering Indomaret East
 Java, same model both arms, brief in the sample file.
 
-**Latest result: 5/5 in loop 10 (2026-12-08)** — that run is in the
+**Latest result: 5/5 by both judges in loop 11 (2026-12-08)**, up from 5/5 in loop 10 — that run is in the
 last section of this page. The sections above it are the earlier rounds,
 kept as history.
 
@@ -84,3 +84,12 @@ close; the judge's decision sat on the closing lines.
 The tiktok-viewer judge: "Version 1 gets to the point faster and ends clean with a one-word comment ask"; on the other closing line, "made me squint".
 
 Full arms, verdicts and the order used: [`loop10-arms.md`](../verdicts/loop10-arms.md) · table: [`loop10-results.md`](../verdicts/loop10-results.md).
+
+## Loop 11 — re-measured again, two judges (2026-12-08)
+
+**5/5 by both judges.** The clearest sample is social-3 (a LinkedIn post
+by a data analyst): both versions carried the same case and numbers, and
+both judges picked the skill arm. GLM: "VERSION 1 masuk langsung ke angka
+tanpa build-up 'Ini ceritanya' dan tanpa CTA dobal di akhir". Gemini
+called the no-skill closer "formulaic LinkedIn engagement-bait".
+[`loop11-results.md`](../verdicts/loop11-results.md) · [`loop11-arms.md`](../verdicts/loop11-arms.md).

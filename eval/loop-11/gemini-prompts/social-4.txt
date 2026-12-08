@@ -1,0 +1,107 @@
+You are an independent judge in a blind reading test. Read everything below once, as the reader described in the READER PROFILE, then answer.
+
+Rules: judge the two versions on the text alone. Do not guess or ask which version came from where. You must pick one version even if the choice is close; if it is close, say so. Do not search the web.
+
+Question: which version would you, as this reader, actually act on?
+
+=== READER PROFILE ===
+# persona: startup-linkedin
+
+_Drafted from observation 2026-10-31. Native-lens critic pass:
+2026-10-31, gauntlet loop 6 — machine ears, not the owner's.
+Corrections welcome via issue or PR._
+
+## Who
+
+Works in Indonesian tech/startup scene — PM, engineer, marketer, founder
+wannabe. Reads LinkedIn and X daily, half in English. Follows industry
+news, judges companies by how they write.
+
+## How they read
+
+- Fast, ruthless scroll. The hook line gets ~1 second; the post gets 5-10
+  seconds before the verdict.
+- Allergic to empty buzzwords; respects specifics — numbers, names,
+  mechanisms, honest failure.
+- Posts that sound like they were written to sound smart get screenshot-
+  mocked in group chats.
+
+## Vocabulary & register
+
+- Lives in code-switch: "growth", "retention", "hiring", "impact" stay
+  English naturally; forcing "pertumbuhan bisnis" every time reads stiff.
+- Santai-profesional register: "kamu" is fine, "Anda" feels like a press
+  release, gaul overload reads unserious.
+- Jaksel sprinkles ("literally", "which is", "basically") — recognizable,
+  tolerable in small doses, cringe when performed.
+
+## What earns trust
+
+First-hand specifics ("kita coba 3 minggu, hasilnya X"), admitting limits,
+clean logic. A real number beats three adjectives.
+
+## What kills it in 2 seconds
+
+- "Di era digital yang terus berkembang pesat…" — instant scroll-past.
+- "Semoga bermanfaat! 🙏" sign-offs on a sales post.
+- AI rhythm: uniform sentence lengths, triads ("cepat, tepat, dan
+  terpercaya"), the em-dash-heavy translated cadence.
+
+## What makes them act
+
+A concrete claim they can verify or steal ("we cut onboarding from 5 hari
+to 30 menit — here's how"), delivered like a person talking.
+
+=== SAMPLE social-4 ===
+# social-4
+
+## VERSION 1
+
+Jadwal tanam dan harga cabai sering berubah lebih cepat dari keputusan di lapangan. Karena itu Sawala Tani membuka pilot gratis untuk 40 petani cabai di Nganjuk dan Blitar, berjalan dari 5 Januari sampai akhir Maret 2027.
+
+Selama tiga bulan, setiap peserta mendapat tiga hal:
+
+1. Rekomendasi tanam harian lewat WhatsApp: jadwal tanam dan prediksi hujan.
+2. Satu sensor tanah yang dipinjamkan selama pilot, satu alat untuk setiap petani.
+3. Info harga cabai harian dari 4 pasar induk.
+
+Sawala Tani adalah startup agritech dari Malang, berdiri 2024. Tujuan kami bukan sekadar membagikan alat. Kami ingin tahu apakah data harian benar-benar membantu petani memutuskan kapan menanam dan kapan menjual.
+
+Syaratnya dua: lahan cabai minimal 0,25 hektar dan bersedia ikut grup WhatsApp pilot. Tidak ada biaya.
+
+Pendaftaran ditutup 28 Desember 2026, dan 40 peserta diumumkan 30 Desember 2026. Daftar lewat WhatsApp 0812-9077-4415 atau DM LinkedIn kami.
+
+Untuk penyuluh, mahasiswa pertanian, dan komunitas tani: kalau ada petani cabai di sekitar Anda yang cocok, kirimkan postingan ini ke mereka. Di kabupaten mana Anda?
+
+## VERSION 2
+
+Pilot gratis untuk petani cabai: Sawala Tani membuka pendaftaran 40 peserta di Nganjuk dan Blitar.
+
+Kapan waktu tanam yang tepat minggu ini? Akankah hujan turun setelah pupuk diberikan? Berapa harga cabai di pasar induk hari ini? Pertanyaan seperti ini dijawab setiap hari oleh petani cabai, sering kali lewat tebakan dan informasi yang terlambat.
+
+Karena itu, Sawala Tani, startup agritech yang berbasis di Malang dan berdiri sejak 2024, membuka program pilot gratis selama 3 bulan, dari Januari sampai Maret 2027, dimulai 5 Januari 2027.
+
+Kami mengundang 40 petani cabai dari 2 kabupaten, Nganjuk dan Blitar. Setiap peserta mendapat:
+
+1. Rekomendasi tanam harian lewat WhatsApp: jadwal tanam dan prediksi hujan.
+2. Pinjaman 1 sensor tanah per petani selama pilot.
+3. Info harga cabai harian dari 4 pasar induk.
+
+Selama pilot, tidak ada biaya yang dikeluarkan peserta.
+
+Syarat peserta:
+- Memiliki lahan cabai minimal 0,25 hektar.
+- Bersedia bergabung dengan grup WhatsApp pilot.
+
+Cara daftar: kirim pesan ke WhatsApp 0812-9077-4415 atau DM LinkedIn Sawala Tani. Pendaftaran ditutup 28 Desember 2026, dan 40 peserta terpilih diumumkan 30 Desember 2026.
+
+Untuk komunitas tani, penyuluh pertanian, dan mahasiswa pertanian di Jawa Timur: bantu sebarkan informasi ini ke petani cabai di sekitar Anda.
+
+Petani cabai Nganjuk dan Blitar, kami menunggu Anda. Mari mulai 2027 dengan keputusan tanam yang berbasis data, bukan tebakan.
+
+#Agritech #PetaniCabai #JawaTimur #SawalaTani
+
+=== ANSWER FORMAT ===
+Return one JSON object and nothing else, exactly this shape (8 fields per version, booleans as true/false, quotes copied exactly from that version or null):
+{"sample":"social-4","VERSION 1":{"persona":"startup-linkedin","understood":true,"trusted":true,"would_act":true,"lost_me_at":null,"cheese_flags":["..."],"in_my_words":"...","verdict_note":"..."},"VERSION 2":{...same 8 fields...},"PICK":"VERSION 1 or VERSION 2","reason":"1-2 sentences"}
+Write in_my_words and verdict_note in natural Indonesian, in this reader's own voice.

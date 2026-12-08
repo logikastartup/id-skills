@@ -1,0 +1,30 @@
+{
+  "sample": "longform-4",
+  "VERSION 1": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": true,
+    "would_act": false,
+    "lost_me_at": "Kalau kamu tingkat akhir dan belum pernah sekali pun duduk di ruang dosen untuk bimbingan, bagian ini biasanya terasa kabur.",
+    "cheese_flags": [
+      "Tulisan ini bukan resep pasti. Ini lebih seperti catatan kakak tingkat yang sudah lewat dan ingin kamu menghindari kesalahan yang sama.",
+      "Skripsi itu panjang, tetapi tidak harus terasa lebih panjang dari seharusnya hanya karena salah orang duduk di seberang meja kamu."
+    ],
+    "in_my_words": "Intinya jangan milih dospem cuma gara-gara katanya asik atau namanya gede, tapi pilih yang nyambung sama topik skripsi lo sama yang balesannya cepet.",
+    "verdict_note": "Pembukaannya kelamaan muter-muter kayak baca artikel blog jaman dulu, langsung bikin gue pengen scroll sebelum masuk ke dagingnya."
+  },
+  "VERSION 2": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [
+      "Sebagai kakak tingkat yang sudah lewat prosesnya, saya cuma punya satu pesan."
+    ],
+    "in_my_words": "Mending cari dospem yang cepet bales sama paham topik lo daripada yang cuma modal nama gede doang, biar nggak buang-buang waktu kayak Salsa yang skripsinya molor satu semester.",
+    "verdict_note": "Hook judul sama kalimat pertamanya langsung nampol dan kasih konsekuensi nyata, poin-poinnya juga to the point jadi gue kepikiran buat nanya empat hal itu ke calon dospem."
+  },
+  "PICK": "VERSION 2",
+  "reason": "Version 2 nails the immediate hook with a punchy title and opens straight into concrete stakes, whereas Version 1 wastes its opening on slow, generic setup. While both are slightly formal for a TikTok feed, Version 2's direct, punchy subheadings make it scannable and actionable enough for this reader to actually use."
+}

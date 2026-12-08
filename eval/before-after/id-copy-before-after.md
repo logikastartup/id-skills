@@ -6,7 +6,7 @@ loop 7: 3/3 on WA promo, IG caption, marketplace listing). Quotes are
 verbatim (elided with …, never reworded). Below is sample gen-1 in
 full voice.
 
-**Latest result: 5/5 in loop 10 (2026-12-08)** — that run is in the
+**Latest result: 4/5 by both judges in loop 11 (2026-12-08)**, from 5/5 in loop 10 — that run is in the
 last section of this page. The sections above it are the earlier rounds,
 kept as history.
 
@@ -80,3 +80,19 @@ Same judge: VERSION 2 reads like a real person chatting on WhatsApp — short, p
 The urgency moved from an invented quota to the real Friday deadline,
 and the close became a question a buyer can answer in one line.
 Full arms, verdicts and the order used: [`loop10-arms.md`](../verdicts/loop10-arms.md) · table: [`loop10-results.md`](../verdicts/loop10-results.md).
+
+## Loop 11 — re-measured again, two judges (2026-12-08)
+
+**4/5 by both judges** (GLM-5.4 low and Gemini fast, fresh samples, one
+fresh agent per arm). No rule hints were given to the agents that wrote
+the samples this time.
+
+The win, copy-2 (handmade sandal caption) — the GLM judge on the skill
+arm: "Versi 1 kedengeran kayak orang, bukan template iklan. Versi 2
+kehilangan aku di 'bestie' dan 'siapa cepat dia dapat'." Gemini agreed:
+the no-skill arm "triggers instant cringe with dated 'bestie' slang".
+
+The one loss is a split: copy-3 went to the no-skill arm on Gemini and
+to the skill arm on GLM; copy-5 the other way round. No sample lost on
+both judges.
+[`loop11-results.md`](../verdicts/loop11-results.md) · [`loop11-arms.md`](../verdicts/loop11-arms.md).

@@ -60,3 +60,13 @@ forced picks, no reruns. Aggregate **17/25** for the skill arm (copy
 directional, not statistics. Every loss is in the record with the
 judge's line. Receipt: [`loop10-results.md`](../verdicts/loop10-results.md) ·
 [`loop10-arms.md`](../verdicts/loop10-arms.md).
+
+## Loop 11 — the same protocol with a second judge (2026-12-08)
+
+25 fresh samples, 50 arms, each written by a fresh agent. This time
+every packet went to two independent judges: GLM-5.4 (low thinking) and
+Gemini (fast mode), each blind, each forced to pick. Both scored the
+skill arm **20/25** (copy 4 · translate 5 · humanizer 3 · longform 3 ·
+social 5) and agreed on 21 of 25 individual picks. The four they split
+on are in the record, one judge each way; 18 samples were picked by both
+judges and 3 by neither. Receipt: [`loop11-results.md`](../verdicts/loop11-results.md) · [`loop11-arms.md`](../verdicts/loop11-arms.md).

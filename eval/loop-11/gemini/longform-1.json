@@ -1,0 +1,33 @@
+{
+  "sample": "longform-1",
+  "VERSION 1": {
+    "persona": "shopee-ibu",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [
+      "banyak dari Anda",
+      "cukup untuk nasi rames sekali jajan, misalnya",
+      "Yang berubah cuma \"baju\"-nya"
+    ],
+    "in_my_words": "Mulai Januari 2027 refill cairan lantai sama multisurface ganti ke pouch 400 ml, harganya turun dari Rp45.000 jadi Rp38.000, terus botol bekasnya bisa ditukar voucher Rp10.000 di Jaksel, Bandung, atau Surabaya.",
+    "verdict_note": "Enak dibaca pas lagi nyambi karena poin tanggal, tabel harga, sama daftar kota penukaran botolnya jelas dan gampang di-skim, meski sapaan 'Anda' agak kaku kayak tagihan bank."
+  },
+  "VERSION 2": {
+    "persona": "shopee-ibu",
+    "understood": true,
+    "trusted": true,
+    "would_act": false,
+    "lost_me_at": "Kami tidak akan mengatakan ini sudah sempurna. Pouch masih bahan kemasan, dan kami masih belajar cara membuatnya makin ringan.",
+    "cheese_flags": [
+      "Kami tahu Anda membeli pembersih rumah, bukan plastik",
+      "Itu kekurangan kami, bukan kesalahan Anda",
+      "kami tulis di surat berikutnya, bukan ditambah diam-diam ke surat ini"
+    ],
+    "in_my_words": "Mulai 15 Januari refill ganti ke pouch 400 ml dan harga turun jadi Rp38.000, botol lama bisa ditukar voucher Rp10.000 khusus di tiga kota saja.",
+    "verdict_note": "Awalnya langsung to the point di judul sama deck, tapi ke bawahnya kebanyakan paragraf curhat panjang dan defensif yang bikin malas baca sampai habis pas lagi buru-buru."
+  },
+  "PICK": "VERSION 1",
+  "reason": "VERSION 1 is much easier to skim quickly with clear bullet points, a price comparison table, and practical storage tips, whereas VERSION 2 buries key details in long, overly defensive paragraphs that lose a busy shopper's attention."
+}

@@ -5,7 +5,7 @@ the UI-path rule below; loop 7: 2/3, the new loss is the same rule's
 known per-reader cost). Sample translate-1: a "Getting started" docs
 section, EN → ID, same model both arms.
 
-**Latest result: 4/5 in loop 10 (2026-12-08)** — that run is in the
+**Latest result: 5/5 by both judges in loop 11 (2026-12-08)**, up from 4/5 in loop 10 — that run is in the
 last section of this page. The sections above it are the earlier rounds,
 kept as history.
 
@@ -73,3 +73,12 @@ Halo [First name], The fb-user judge: VERSION 2's warm 'kamu' tone is undercut b
 Finding, open: placeholders are UI strings too and follow the text's
 language. Not yet encoded in the skill.
 Full arms, verdicts and the order used: [`loop10-arms.md`](../verdicts/loop10-arms.md) · table: [`loop10-results.md`](../verdicts/loop10-results.md).
+
+## Loop 11 — re-measured again, two judges (2026-12-08)
+
+**5/5 by both judges.** The loop-10 loss (a "Halo [First name]," left in
+English) did not repeat. translate-1 (a security email): the GLM judge
+wrote that the no-skill arm "masih banyak Inggrisnya dan sapaan saja
+belum diterjemahkan, jadi saya curiga dan tidak berani ikuti"; the skill
+arm had "Halo [Nama depan]" and "autentikasi dua faktor".
+[`loop11-results.md`](../verdicts/loop11-results.md) · [`loop11-arms.md`](../verdicts/loop11-arms.md).

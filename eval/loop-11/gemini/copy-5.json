@@ -1,0 +1,30 @@
+{
+  "sample": "copy-5",
+  "VERSION 1": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": false,
+    "would_act": false,
+    "lost_me_at": "Madu hutan murni dari hutan Indonesia, tanpa campuran apa pun. Itu Madu Rimbawan.",
+    "cheese_flags": [
+      "Madu hutan murni dari hutan Indonesia, tanpa campuran apa pun.",
+      "Pesan hari ini sebelum habis."
+    ],
+    "in_my_words": "Jualan madu hutan murni tanpa campuran ukuran 250 ml seharga 98 ribu, gratis ongkir kalau beli minimal 2 botol, katanya stoknya terbatas per musim.",
+    "verdict_note": "Opening-nya generik banget kayak brosur standar, terlalu banyak filler word dan nggak ada detail spesifik soal asal hutannya atau mekanisme panennya. Di feed gue yang penuh teks, ini bakal langsung ke-skip dalam sedetik."
+  },
+  "VERSION 2": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [
+      "jadi pesan sebelum habis."
+    ],
+    "in_my_words": "Madu Rimbawan jual madu hutan murni 250 ml seharga 98 ribu per botol dengan sistem panen musiman, dan gratis ongkir buat minimal pembelian 2 botol.",
+    "verdict_note": "Strukturnya scannable banget buat mata gue yang biasa baca cepat, harga sama promo ongkirnya langsung kelihatan jelas tanpa basa-basi. Walaupun masih agak kurang spesifik soal lokasi panennya, tone-nya jauh lebih lugas dan nggak lebay."
+  },
+  "PICK": "VERSION 2",
+  "reason": "Version 2 is much more scannable with clear bolded pricing and shipping details, cutting out the fluffy phrasing of Version 1. While neither provides deep origin specifics, Version 2 respects a fast reader's time and feels more direct."
+}

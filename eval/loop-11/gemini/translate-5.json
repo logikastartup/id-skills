@@ -1,0 +1,33 @@
+{
+"sample": "translate-5",
+"VERSION 1": {
+"persona": "shopee-ibu",
+"understood": true,
+"trusted": true,
+"would_act": true,
+"lost_me_at": null,
+"cheese_flags": [
+"meng-eskalasi",
+"kegagalan integrasi",
+"anda"
+],
+"in_my_words": "Keluhanku soal pesanan yang nggak masuk udah dioper ke tim yang lebih ngerti, nanti ditanganin maksimal besok. Sambil nunggu, aku jangan putusin koneksi toko, catat pesanan terakhir yang masuk, sama jangan pencet sync berkali-kali biar nggak kena jeda 30 menit.",
+"verdict_note": "Bahasanya agak kaku kayak robot terjemahan tapi poin-poinnya jelas, jadi aku tetap ngerti harus ngapain dan nggak bakal aku utak-atik dulu."
+},
+"VERSION 2": {
+"persona": "shopee-ibu",
+"understood": true,
+"trusted": true,
+"would_act": true,
+"lost_me_at": null,
+"cheese_flags": [
+"kegagalan integrasi",
+"anda"
+],
+"in_my_words": "Masalah pesanan nggak sinkron lagi dicek tim senior dan mulai dikerjain dalam 1 hari kerja. Selama nunggu, tokonya jangan di-disconnect, catat pesanan terakhir yang berhasil masuk, dan jangan keseringan klik sinkronisasi ulang biar nggak kena waktu tunggu 30 menit.",
+"verdict_note": "Lebih enak dibaca dan lebih ngalir daripada yang pertama, penjelasan soal masa tunggu dan akibat kalau diputus koneksinya juga lebih gampang masuk di kepala."
+},
+"PICK": "VERSION 2",
+"reason": "The choice is close because both versions use 'Anda' and have clear numbered steps, but Version 2 reads much more naturally in Indonesian ('Terima kasih sudah menunggu', 'Sekali diputus', 'Tahan dulu keinginan') and translates technical terms like 'cooldown' clearly so a busy reader skimming on her phone grasps the instructions faster."
+}
+}

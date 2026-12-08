@@ -1,0 +1,32 @@
+{
+  "sample": "humanizer-5",
+  "VERSION 1": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": "Terima kasih, semuanya. Mari kita jalanin jam baru ini dengan lancar.",
+    "cheese_flags": [
+      "Halo semuanya,",
+      "separuh jam",
+      "Terima kasih, semuanya. Mari kita jalanin jam baru ini dengan lancar."
+    ],
+    "in_my_words": "Mulai Senin 15 Des jam buka toko ganti jadi 10.00-19.00, absen pagi 09.30, closing pulang 19.30, restock pindah Selasa jam 8, jadwal baru ditempel tgl 12, mesin kopi udah bener, kalo bingung shift chat Pak Alex.",
+    "verdict_note": "Infomasinya jelas sih, cuma pembuka sama penutupnya kaku banget kayak template email kantor, terus 'separuh jam' tuh aneh banget kedengarannya di kuping."
+  },
+  "VERSION 2": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [
+      "Perihal: Jam buka baru mulai 15 Desember",
+      "Semua,"
+    ],
+    "in_my_words": "Mulai 15 Des toko buka jam 10-7 malem, masuk 09.30, pulang 19.30, restock Selasa jam 8, jadwal ditempel tgl 12, mesin kopi udah bisa dipake ngopi sebelum buka, tanya shift langsung ke Pak Alex.",
+    "verdict_note": "Lebih to the point dan gampang di-scan sekilas, kalimatnya lebih ngalir kayak orang ngomong beneran dibanding yang pertama."
+  },
+  "PICK": "VERSION 2",
+  "reason": "The choice is close since both clearly convey the schedule changes, but Version 2 is much easier to scan quickly with shorter sentences and natural phrasing like 'kabari saya aja' and 'Makasih,' whereas Version 1 drags with stiff corporate filler and awkward wording like 'separuh jam'."
+}

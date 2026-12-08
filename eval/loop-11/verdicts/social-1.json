@@ -1,0 +1,25 @@
+{
+  "sample": "social-1",
+  "VERSION 1": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["Buku seribu rupiah di Bandung, beneran.", "Gelombang 1", "Datang pagi-pagi kalau nggak mau kehabisan"],
+    "in_my_words": "Ada bin buku bekas seribuan di Rak Dua, Dipatiukur Bandung. Maksimal ambil dua buku sehari, cuma di toko. Isinya ganti tiap Sabtu, mulai Sabtu 13 Des. Suruh comment judul yang dicari, nanti dibalas masih ada atau nggak.",
+    "verdict_note": "Hook-nya simpel dan langsung: 'Buku ini seribu.' Nggak lebay, nggak kayak iklan. Aku langsung ngerti ini apa, di mana, berapa, dan batasannya. Bagian paling oke justru CTA-nya: nyuruh comment judul yang aku cari, terus dijanjiin dibalas. Itu gampang, tiga kata juga bisa, dan bikin penasaran mau balas. Caption-nya agak panjang dan 'Gelombang 1' kedengeran dikit formal, tapi nggak sampai bikin scroll. Alamat dan jam juga jelas, jadi kalau kebetulan di Bandung beneran bisa mampir Sabtu-nya."
+  },
+  "VERSION 2": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": false,
+    "would_act": false,
+    "lost_me_at": "Untuk mahasiswa dan pekerja muda Bandung yang dompetnya tipis tapi daftar bacaannya panjang.",
+    "cheese_flags": ["Bukan seribu diskon.", "Batasan?", "Untuk mahasiswa dan pekerja muda Bandung yang dompetnya tipis tapi daftar bacaannya panjang."],
+    "in_my_words": "Sama aja: bin buku seribuan di Rak Dua Bandung, maksimal dua sehari, di toko aja, ganti tiap Sabtu mulai 13 Des. Tapi di akhir caption tiba-tiba ada kalimat yang nerangin 'ini buat siapa', kayak teks iklan.",
+    "verdict_note": "Hook-nya lumayan, 'Beneran seribu. Bukan seribu diskon' agak lucu. Tapi 'Rp1 per buku' sempet bikin mikir: serius Rp1 atau salah tulis? Ribet, harus balik ke atas buat mastiin. Nggak ada CTA juga, jadi setelah nonton aku nggak ngapa-ngapain. Yang paling ngeselin kalimat 'untuk mahasiswa dan pekerja muda Bandung yang dompetnya tipis tapi daftar bacaannya panjang', itu banget kayak agency yang nerangin target market. Terus teks alamat dibacain di VO, itu boro-boro, bakal skip. Sekali baca udah kelihatan ini iklan yang disusun rapi, bukan orang yang lagi cerita."
+  },
+  "PICK": "VERSION 1",
+  "reason": "Dua-duanya ngertiin, tapi V1 cuma nyuruh comment judul yang dicari dan janji dibalas, jadi aku bales; V2 nggak ada CTA dan kalimat penutupnya keras banget kayak copy iklan, jadi cuma dilewatin."
+}

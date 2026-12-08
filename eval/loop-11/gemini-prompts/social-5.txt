@@ -1,0 +1,106 @@
+You are an independent judge in a blind reading test. Read everything below once, as the reader described in the READER PROFILE, then answer.
+
+Rules: judge the two versions on the text alone. Do not guess or ask which version came from where. You must pick one version even if the choice is close; if it is close, say so. Do not search the web.
+
+Question: which version would you, as this reader, actually act on?
+
+=== READER PROFILE ===
+# persona: fb-user
+
+_Drafted from observation 2026-10-31. Native-lens critic pass:
+2026-10-31, gauntlet loop 6 — machine ears, not the owner's.
+Corrections welcome via issue or PR._
+
+## Who
+
+Indonesian, 35-55. Facebook daily: family groups, community groups,
+marketplace. Watches video reels now too, but the feed is posts — and
+posts are read properly, not scanned. Buys from people, not brands,
+when the seller writes like a person who can be asked questions.
+
+## How they read
+
+- Actually reads long posts — longer attention than any other platform
+  here. Story-shaped posts work.
+- Types carefully: full sentences, or marketplace shorthand ("sy" for
+  saya, "cp" for contact person) when selling.
+- Double-checks before clicking any link; asks in comments instead.
+
+## Vocabulary & register
+
+- Polite, warm semi-formal — "kak", "bang", "ibu/bapak" depending on
+  who's addressed. Not baku, never gaul.
+- Emoji generation: 😄 🙏 ❤️ used sincerely, one at a time. A pile of
+  ✨🔥💯 reads like their nephew's account.
+
+## What earns trust
+
+- A story with specifics ("sudah 3 tahun saya pakai..."), a clear
+  price, a patient seller who answers comments.
+- Consistency: the post, the comments, the profile tell one story.
+
+## What kills it in 2 seconds
+
+- English-heavy posts or pure English — "ini buat orang jakarta ya".
+- Corporate-speak with no person behind it.
+- Pressure tactics ("HARI INI SAJA!!!") — they've seen too many scam
+  posts to click anything that shouts.
+
+## What makes them act
+
+Comments "harga?" or "dm min", shares the post to their group, or saves
+it. A post that answers the obvious question in advance ("harga dan
+stok di komentar pertama") gets the share.
+
+=== SAMPLE social-5 ===
+# social-5
+
+## VERSION 1
+
+Warga Pasar Minggu, mau olahraga dulu sebelum berangkat kerja atau mulai aktivitas di rumah? Mulai 5 Januari 2027, Fit Rukun Gym buka lebih pagi: jam 05.30 (sebelumnya 08.00).
+
+Jadwal kelas pagi baru:
+Senin & Rabu — senam aerobik kelompok, jam 06.30
+Selasa & Kamis — kelas beban untuk pemula, jam 06.00
+Jumat — kelas peregangan dan punggung sehat, jam 06.30
+
+Semua kelas dibimbing langsung oleh pelatih tetap kita, Coach Rani dan Coach Yosep. Tidak perlu takut pemula, mulai saja dari kemampuan Anda.
+
+Biaya membership:
+Membership kelas pagi — Rp150rb/bulan
+Membership penuh — Rp250rb/bulan
+
+Mau coba dulu? Sesi coba gratis buka Sabtu, 10 Januari 2027, jam 06.30. Kuota hanya 20 orang. Cara daftar gampang: tulis "PAGI" di kolom komentar post ini, atau datang langsung ke gym.
+
+Lokasi kami: Jl. Kebagusan Raya No. 41, Pasar Minggu, Jakarta Selatan.
+
+Ajak juga tetangga, teman kerja, atau pasangan Anda. Olahraga pagi bareng lebih semangat, dan badan lebih segar sepanjang hari. Sampai jumpa di Fit Rukun Gym!
+
+## VERSION 2
+
+Mulai 5 Januari 2027, Fit Rukun Gym buka jam 05.30. Sebelumnya jam 08.00, dan itu terlalu siang untuk warga Pasar Minggu yang berangkat kerja atau sibuk urusan rumah sejak subuh.
+
+Karena itu kami tambah kelas pagi, dibimbing Coach Rani dan Coach Yosep:
+
+Senin & Rabu — senam aerobik kelompok, jam 06.30
+Selasa & Kamis — kelas beban untuk pemula, jam 06.00
+Jumat — peregangan dan punggung sehat, jam 06.30
+
+Selesai kelas masih pagi. Sempat mandi, sarapan, lalu berangkat.
+
+Untuk Ibu dan Bapak yang belum pernah ikut kelas beban, tenang. Kelasnya memang untuk pemula, jadi Coach Yosep mulai dari gerakan dasar dan beban ringan.
+
+Biayanya: membership kelas pagi Rp150 ribu per bulan, membership penuh Rp250 ribu per bulan.
+
+Mau coba dulu? Sabtu, 10 Januari 2027, jam 06.30, kami buka sesi coba gratis. Kuotanya 20 orang. Cara daftarnya gampang: tulis "PAGI" di komentar post ini, atau datang langsung ke gym.
+
+Lokasi kami: Jl. Kebagusan Raya No. 41, Pasar Minggu, Jakarta Selatan.
+
+Sampai jumpa di pagi hari. 🙏
+
+Fit Rukun Gym
+
+=== ANSWER FORMAT ===
+Return one JSON object and nothing else, exactly this shape (8 fields per version, booleans as true/false, quotes copied exactly from that version or null):
+{"sample":"social-5","VERSION 1":{"persona":"fb-user","understood":true,"trusted":true,"would_act":true,"lost_me_at":null,"cheese_flags":["..."],"in_my_words":"...","verdict_note":"..."},"VERSION 2":{...same 8 fields...},"PICK":"VERSION 1 or VERSION 2","reason":"1-2 sentences"}
+Write in_my_words and verdict_note in natural Indonesian, in this reader's own voice.

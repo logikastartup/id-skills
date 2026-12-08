@@ -1,0 +1,29 @@
+{
+  "sample": "social-1",
+  "VERSION 1": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [],
+    "in_my_words": "Rak Dua di Dipatiukur jual buku bekas seharga seribu per buku tiap hari Sabtu mulai 13 Desember, tapi cuma bisa beli maksimal 2 buku langsung di toko.",
+    "verdict_note": "Hook-nya langsung to the point dan ngomongnya natural kayak orang biasa. Bagian terakhir yang nawarin buat ngecekin judul buku di bin pas Sabtu bikin gua pengen langsung ninggalin komen."
+  },
+  "VERSION 2": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": false,
+    "would_act": false,
+    "lost_me_at": "Semuanya Rp1 per buku.",
+    "cheese_flags": [
+      "Semuanya Rp1 per buku.",
+      "Buku seharga Rp1, beneran.",
+      "Untuk mahasiswa dan pekerja muda Bandung yang dompetnya tipis tapi daftar bacaannya panjang."
+    ],
+    "in_my_words": "Katanya buku seribu rupiah di Rak Dua Bandung tiap Sabtu, tapi malah ditulis dan disebut Rp1 alias satu perak, terus ditutup pakai kalimat iklan brosur.",
+    "verdict_note": "Awalnya udah oke, tapi pas bilang 'Rp1' langsung kerasa kayak typo massal atau clickbait murahan, ditambah kalimat penutup di caption yang kaku banget kayak iklan brosur."
+  },
+  "PICK": "VERSION 1",
+  "reason": "VERSION 1 nails the fast, natural spoken delivery and ends with a low-friction comment hook I'd actually reply to, whereas VERSION 2 breaks trust with a glaring 'Rp1' pricing error and a stiff, ad-like closing line."
+}

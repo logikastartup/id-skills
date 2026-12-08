@@ -1,0 +1,83 @@
+You are an independent judge in a blind reading test. Read everything below once, as the reader described in the READER PROFILE, then answer.
+
+Rules: judge the two versions on the text alone. Do not guess or ask which version came from where. You must pick one version even if the choice is close; if it is close, say so. Do not search the web.
+
+Question: which version would you, as this reader, actually act on?
+
+=== READER PROFILE ===
+# persona: wa-buyer
+
+_Drafted from observation 2026-10-31. Native-lens critic pass:
+2026-10-31, gauntlet loop 6 — machine ears, not the owner's.
+Corrections welcome via issue or PR._
+
+## Who
+
+Buys through WhatsApp — from IG-shop sellers, community groups, resellers.
+Has been attempted-scammed before; the guard is always half-up. Values the
+personal channel: if she wanted a website she'd open one.
+
+## How she reads
+
+- Chat format: anything longer than ~4 lines feels like a lecture.
+- Screenshots prices, double-checks transfer details. Typos in the seller's
+  copy register as "is this seller careful with my order?"
+
+## Vocabulary & register
+
+- The "Kak" convention both ways: seller calls her Kak, she calls the
+  seller Kak. Warm, short, direct.
+- Chat particles are natural ("ya Kak", "dong", "nih", "deh"), full baku
+  sentences in chat read like a bot or a scam form.
+
+## What earns trust
+
+Fast, specific answers: stock status, total price with ongkir, payment
+name to match, resi sent without being asked. A seller who writes like a
+careful human.
+
+## What kills it in 2 seconds
+
+- A wall of broadcast text with 8 emoji — reads like the scam broadcasts
+  she's learned to delete.
+- "Dapatkan penawaran eksklusif hari ini!!!" — the scam register, exactly.
+- Being called "Anda" in a chat. Nobody who says Anda has ever shipped her
+  order.
+
+## What makes her act
+
+"Halo Kak, stok ada ya. Total 145rb sudah ongkir ke [kota]. Bayar ke BCA
+a/n [nama], kirim buktinya ya, langsung proses 💳" — that message gets paid
+in minutes.
+
+=== SAMPLE translate-2 ===
+# translate-2
+
+## VERSION 1
+
+## Pengembalian dana dan pembatalan
+
+Tiket yang dipesan lewat Terbangin mengikuti aturan tarif masing-masing maskapai. Biaya layanan kami dihitung terpisah.
+
+- **Tarif refund penuh:** batalkan paling lambat 3 jam sebelum keberangkatan, lalu seluruh uang Anda kembali ke metode pembayaran semula dalam 5 hari kerja.
+- **Basic economy:** tidak bisa di-refund. Kecuali pajak bandara, yang bisa dimintakan kembali lewat maskapai; bersabarlah, bisa sampai 30 hari.
+- **Penerbangan dibatalkan maskapai:** Anda tidak perlu berbuat apa pun. Begitu maskapai mengonfirmasi, kami langsung memproses refund-nya.
+
+Untuk membatalkan, buka **My bookings → Request refund** dan pilih alasannya. Refund bisa saja lebih lama di musim ramai, atau saat kami masih menunggu maskapai. Kalau sudah lewat 10 hari kerja belum juga beres, hubungi kami dengan kode booking Anda; kami yang akan mengejar maskapainya.
+
+## VERSION 2
+
+> ## Refund dan pembatalan
+>
+> Tiket yang dipesan melalui Terbangin mengikuti aturan tarif masing-masing maskapai; service fee kami dihitung terpisah.
+>
+> - **Tarif fully refundable:** batalkan paling lambat 3 jam sebelum keberangkatan dan seluruh uang kembali ke metode pembayaran awal Anda dalam 5 hari kerja.
+> - **Basic economy:** tidak dapat di-refund, tetapi pajak bandara bisa diminta kembali melalui maskapai; perkirakan hingga 30 hari.
+> - **Penerbangan Anda dibatalkan maskapai:** Anda tidak perlu melakukan apa pun. Kami memulai refund sendiri begitu maskapai mengonfirmasi.
+>
+> Untuk membatalkan, buka **My bookings → Request refund** dan pilih alasannya. Refund bisa memakan waktu lebih lama pada musim ramai, atau selagi kami menunggu maskapai; jika masalah masih berlanjut setelah 10 hari kerja, hubungi kami dengan booking code Anda dan kami akan menagih maskapai untuk Anda.
+
+=== ANSWER FORMAT ===
+Return one JSON object and nothing else, exactly this shape (8 fields per version, booleans as true/false, quotes copied exactly from that version or null):
+{"sample":"translate-2","VERSION 1":{"persona":"wa-buyer","understood":true,"trusted":true,"would_act":true,"lost_me_at":null,"cheese_flags":["..."],"in_my_words":"...","verdict_note":"..."},"VERSION 2":{...same 8 fields...},"PICK":"VERSION 1 or VERSION 2","reason":"1-2 sentences"}
+Write in_my_words and verdict_note in natural Indonesian, in this reader's own voice.

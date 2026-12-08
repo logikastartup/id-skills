@@ -1,0 +1,36 @@
+{
+"sample": "translate-3",
+"VERSION 1": {
+"persona": "dev-docs",
+"understood": true,
+"trusted": true,
+"would_act": true,
+"lost_me_at": null,
+"cheese_flags": [
+"mengirim peristiwa pengiriman",
+"Peristiwa yang tersedia",
+"verifikasi tanda tangannya",
+"badai percobaan ulang"
+],
+"in_my_words": "Buat dapetin update status pengiriman tanpa polling, tinggal pasang satu endpoint HTTPS per environment di Dashboard → Webhooks. Tiap request ada header X-Lacakin-Signature yang wajib diverifikasi dulu. Endpoint harus balas status 2xx di bawah 10 detik dan dibikin idempoten karena retry-nya bisa sampai 5 kali (awal-awal tiap ~15 menit) dan berpotensi kirim duplikat. Kalau masih terus gagal setelah cek log, di-pause dulu aja di dashboard.",
+"verdict_note": "Pilihan yang cukup tipis, tapi gue lebih milih ini. Pemakaian kata 'kamu' dan gaya bahasanya yang santai bikin jauh lebih natural dibaca, walaupun terjemahan kaku kayak 'peristiwa' (harusnya 'event') dan 'tanda tangannya' (harusnya 'signature') masih kerasa banget."
+},
+"VERSION 2": {
+"persona": "dev-docs",
+"understood": true,
+"trusted": false,
+"would_act": false,
+"lost_me_at": "Lacakin mengirim event pengiriman ke server Anda lewat HTTPS begitu event itu terjadi, tanpa perlu polling.",
+"cheese_flags": [
+"server Anda",
+"mempercayai suatu payload",
+"badai percobaan ulang",
+"selagi Anda menyelidiki penyebabnya"
+],
+"in_my_words": "Sama persis secara teknis: pasang endpoint webhook per environment, cek header X-Lacakin-Signature, handle secara idempoten, balas 2xx maksimal 10 detik, dan ada auto-retry 5 kali kalau gagal.",
+"verdict_note": "Pakai istilah 'event' sama 'kurir' udah bener, tapi sapaan 'Anda' dari kalimat pertama langsung bikin kerasa kayak surat tagihan bank atau hasil Google Translate mentah. Tambah lagi ada frasa kaku kayak 'suatu payload' dan 'selagi Anda menyelidiki', bikin langsung kepikiran buat buka versi Inggrisnya aja."
+},
+"PICK": "VERSION 1",
+"reason": "The choice is close because both versions have noticeable translation artifacts (like 'badai percobaan ulang' for retry storm), while VERSION 2 actually preserves English terms like 'event' better. However, VERSION 1 wins because it uses the natural 'kamu' register instead of stiff 'Anda' bank-letter phrasing, making it feel written for developers rather than machine-translated."
+}
+}

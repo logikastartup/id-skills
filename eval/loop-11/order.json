@@ -1,0 +1,102 @@
+{
+  "copy-1": {
+    "v1": "B",
+    "coin": 1
+  },
+  "copy-2": {
+    "v1": "B",
+    "coin": 0
+  },
+  "copy-3": {
+    "v1": "A",
+    "coin": 1
+  },
+  "copy-4": {
+    "v1": "A",
+    "coin": 1
+  },
+  "copy-5": {
+    "v1": "A",
+    "coin": 0
+  },
+  "translate-1": {
+    "v1": "B",
+    "coin": 0
+  },
+  "translate-2": {
+    "v1": "B",
+    "coin": 1
+  },
+  "translate-3": {
+    "v1": "B",
+    "coin": 1
+  },
+  "translate-4": {
+    "v1": "A",
+    "coin": 0
+  },
+  "translate-5": {
+    "v1": "A",
+    "coin": 1
+  },
+  "humanizer-1": {
+    "v1": "A",
+    "coin": 1
+  },
+  "humanizer-2": {
+    "v1": "B",
+    "coin": 0
+  },
+  "humanizer-3": {
+    "v1": "B",
+    "coin": 0
+  },
+  "humanizer-4": {
+    "v1": "B",
+    "coin": 1
+  },
+  "humanizer-5": {
+    "v1": "A",
+    "coin": 1
+  },
+  "longform-1": {
+    "v1": "A",
+    "coin": 0
+  },
+  "longform-2": {
+    "v1": "A",
+    "coin": 0
+  },
+  "longform-3": {
+    "v1": "B",
+    "coin": 1
+  },
+  "longform-4": {
+    "v1": "A",
+    "coin": 0
+  },
+  "longform-5": {
+    "v1": "A",
+    "coin": 0
+  },
+  "social-1": {
+    "v1": "B",
+    "coin": 1
+  },
+  "social-2": {
+    "v1": "A",
+    "coin": 0
+  },
+  "social-3": {
+    "v1": "B",
+    "coin": 0
+  },
+  "social-4": {
+    "v1": "B",
+    "coin": 0
+  },
+  "social-5": {
+    "v1": "A",
+    "coin": 1
+  }
+}

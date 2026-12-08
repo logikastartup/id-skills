@@ -1,0 +1,33 @@
+{
+  "sample": "translate-4",
+  "VERSION 1": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": true,
+    "would_act": false,
+    "lost_me_at": "Pembaruan ini dirilis secara bertahap selama 2 minggu, jadi jangan panik jika ada sesuatu yang belum hadir.",
+    "cheese_flags": [
+      "dalam sepekan",
+      "bersifat pribadi",
+      "dalam waktu di bawah 5 detik",
+      "Pembaruan ini dirilis secara bertahap"
+    ],
+    "in_my_words": "Update app Gerakin: streak aman kalau gerak 20 menit sehari dan ada gratis libur sehari tiap Senin, zona detak jantung otomatis menyesuaikan, ada suara pemandu lari 5K bahasa Indo, sama sync ke smartwatch sekarang ngebut di bawah 5 detik.",
+    "verdict_note": "Bahasa terjemahannya terlalu baku dan kaku kayak pengumuman resmi atau template email korporat. Kalau lewat di FYP atau deskripsi, langsung gue skip karena berasa iklan kaku."
+  },
+  "VERSION 2": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [
+      "Coaching suara berbahasa Indonesia",
+      "Setelah itu kabari kami, ya."
+    ],
+    "in_my_words": "Fitur baru Gerakin 4.2: streak aman asal gerak 20 menit dan dapat jatah libur 1x tiap Senin, zona heart rate auto-adjust, ada voice coach bahasa Indo buat lari 5K, terus sync ke jam tangan sekarang cepet banget nggak nyampe 5 detik.",
+    "verdict_note": "Jauh lebih ngalir dan enak dibaca cepet, berasa dijelasin sama orang beneran bukan mesin translate. Poin-poin pentingnya langsung nangkep tanpa bikin gue capek baca kalimat baku."
+  },
+  "PICK": "VERSION 2",
+  "reason": "Version 2 uses conversational phrasing ('nggak langsung terhapus', 'macet kalau ketemu', 'Update ini kami rilis') that feels like a real person explaining the features rather than a stiff, translated corporate press release. While neither is native TikTok slang, Version 2 is far easier to skim and actually motivates me to check the app update."
+}

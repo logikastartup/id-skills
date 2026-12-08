@@ -62,3 +62,8 @@ A/B, with `id-reader` personas as the judges (25 fresh verdicts in
 [`loop10-arms.md`](../verdicts/loop10-arms.md)). It did not re-run the
 wild before/after above, so the 4-of-5 claim on this page is the loop-3
 record and is dated as such.
+
+In loop 11 (2026-12-08) the same personas judged twice per sample, once
+through GLM-5.4 low and once through Gemini; the two agreed on 21 of 25
+picks ([`loop11-results.md`](../verdicts/loop11-results.md)). The wild
+before/after above was still not re-run.

@@ -6,7 +6,7 @@ audience-age register rule; loop 7: 3/3, with that rule visibly
 working — see the end). Sample longform-1: an 800–1000-word dev blog
 on quality gates for AI agents, same model both arms.
 
-**Latest result: 1/5 in loop 10 (2026-12-08)** — that run is in the
+**Latest result: 3/5 by both judges in loop 11 (2026-12-08)**, up from 1/5 in loop 10 — that run is in the
 last section of this page. The sections above it are the earlier rounds,
 kept as history.
 
@@ -95,3 +95,32 @@ Findings, open: drop the honesty announcements, name the action path
 (a channel, an address, a person), and prefer plain sentences over
 structure that shows.
 Full arms, verdicts and the order used: [`loop10-arms.md`](../verdicts/loop10-arms.md) · table: [`loop10-results.md`](../verdicts/loop10-results.md).
+
+## Loop 11 — re-measured again, two judges (2026-12-08)
+
+**3/5 by both judges** — up from 1/5, on new samples written from briefs
+with no rule hints. One fresh agent per arm (GLM-5.4 low), judged blind
+by GLM-5.4 low and by Gemini.
+
+The three wins: longform-2 (a checklist before paying for a used
+motorbike), longform-3 (a co-working booking notice), longform-4 (how to
+pick a thesis supervisor). On longform-3 the Gemini judge liked the line
+"Lebih baik bingung di portal sekarang, saat WhatsApp masih bisa
+membantu"; GLM said the skill arm "ngomong kayak orang dan tiap aturan
+punya alasan konkret".
+
+The two losses:
+
+- longform-1 (a price-change letter): the skill arm wrote "Kami tidak
+  akan mengatakan ini sudah sempurna" and "Itu kekurangan kami, bukan
+  kesalahan Anda". Gemini: "kebanyakan paragraf curhat panjang dan
+  defensif". The no-skill arm put the price in a small table and told
+  readers outside the three cities what to do with old bottles.
+- longform-5 (a board-game tournament post): the skill arm reached the
+  judge with edit notes in the body — "(hapus kalimat di atas, catatan
+  ada di bawah)" — and a sentence in English. Kept as produced.
+
+Open findings carried from loop 10, now with a second sighting: stop
+announcing honesty, give the reader something to do, and keep the
+finished text free of working notes.
+[`loop11-results.md`](../verdicts/loop11-results.md) · [`loop11-arms.md`](../verdicts/loop11-arms.md).

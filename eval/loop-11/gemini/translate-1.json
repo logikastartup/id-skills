@@ -1,0 +1,33 @@
+{
+  "sample": "translate-1",
+  "VERSION 1": {
+    "persona": "fb-user",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [
+      "Settings → Login & security",
+      "Set up 2FA"
+    ],
+    "in_my_words": "Ini pemberitahuan dari Sakuin supaya saya mengaktifkan keamanan tambahan dua langkah biar akun lebih aman kalau kata sandi ketahuan orang.",
+    "verdict_note": "Bahasanya enak dibaca dan lebih banyak pakai bahasa Indonesia, jadi langsung paham maksudnya tanpa bingung istilah asing. Saya mau coba atur di aplikasi langsung, bukan klik link sembarangan."
+  },
+  "VERSION 2": {
+    "persona": "fb-user",
+    "understood": true,
+    "trusted": false,
+    "would_act": false,
+    "lost_me_at": "Subjek: Lindungi akun Sakuin Anda dengan two-factor authentication",
+    "cheese_flags": [
+      "two-factor authentication",
+      "[First name]",
+      "authenticator app",
+      "hubungi dukungan"
+    ],
+    "in_my_words": "Email dari Sakuin yang menyuruh mengaktifkan pengamanan dua faktor pakai kode yang berubah-ubah tiap 30 detik.",
+    "verdict_note": "Kebanyakan istilah bahasa Inggris seperti two-factor authentication dan authenticator app, ditambah kalimat hubungi dukungan yang terasa kaku seperti terjemahan mesin. Jadi agak ragu mau langsung diikuti."
+  },
+  "PICK": "VERSION 1",
+  "reason": "VERSION 1 uses natural Indonesian terms ('autentikasi dua faktor', 'aplikasi authenticator') instead of English-heavy jargon, avoiding the 'English-heavy posts' turnoff while sounding warmer and clearer to follow."
+}

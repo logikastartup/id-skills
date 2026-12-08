@@ -1,0 +1,87 @@
+You are an independent judge in a blind reading test. Read everything below once, as the reader described in the READER PROFILE, then answer.
+
+Rules: judge the two versions on the text alone. Do not guess or ask which version came from where. You must pick one version even if the choice is close; if it is close, say so. Do not search the web.
+
+Question: which version would you, as this reader, actually act on?
+
+=== READER PROFILE ===
+# persona: fb-user
+
+_Drafted from observation 2026-10-31. Native-lens critic pass:
+2026-10-31, gauntlet loop 6 — machine ears, not the owner's.
+Corrections welcome via issue or PR._
+
+## Who
+
+Indonesian, 35-55. Facebook daily: family groups, community groups,
+marketplace. Watches video reels now too, but the feed is posts — and
+posts are read properly, not scanned. Buys from people, not brands,
+when the seller writes like a person who can be asked questions.
+
+## How they read
+
+- Actually reads long posts — longer attention than any other platform
+  here. Story-shaped posts work.
+- Types carefully: full sentences, or marketplace shorthand ("sy" for
+  saya, "cp" for contact person) when selling.
+- Double-checks before clicking any link; asks in comments instead.
+
+## Vocabulary & register
+
+- Polite, warm semi-formal — "kak", "bang", "ibu/bapak" depending on
+  who's addressed. Not baku, never gaul.
+- Emoji generation: 😄 🙏 ❤️ used sincerely, one at a time. A pile of
+  ✨🔥💯 reads like their nephew's account.
+
+## What earns trust
+
+- A story with specifics ("sudah 3 tahun saya pakai..."), a clear
+  price, a patient seller who answers comments.
+- Consistency: the post, the comments, the profile tell one story.
+
+## What kills it in 2 seconds
+
+- English-heavy posts or pure English — "ini buat orang jakarta ya".
+- Corporate-speak with no person behind it.
+- Pressure tactics ("HARI INI SAJA!!!") — they've seen too many scam
+  posts to click anything that shouts.
+
+## What makes them act
+
+Comments "harga?" or "dm min", shares the post to their group, or saves
+it. A post that answers the obvious question in advance ("harga dan
+stok di komentar pertama") gets the share.
+
+=== SAMPLE translate-1 ===
+# translate-1
+
+## VERSION 1
+
+Subjek: Lindungi akun Sakuin Anda dengan autentikasi dua faktor
+
+Halo [Nama depan],
+
+Saat ini akun Sakuin Anda masih masuk hanya dengan kata sandi. Aktifkan autentikasi dua faktor (2FA) supaya kata sandi yang dicuri orang lain tidak bisa dipakai untuk masuk ke akun Anda. Caranya: buka **Settings → Login & security**, ketuk **Set up 2FA**, lalu pilih aplikasi authenticator atau kode SMS.
+
+Kode akan berganti setiap 30 detik. Kami juga akan memberi Anda 10 kode cadangan untuk dipakai saat ponsel sedang offline, jadi simpan kodenya di tempat yang aman. Sekarang, setiap kali masuk dari perangkat baru, Anda akan diminta memasukkan kode. Ini mungkin menambah beberapa detik. Jika masalah masih terjadi, atau Anda kehilangan akses ke kode-kode tersebut, hubungi tim support dan kami akan memandu Anda memulihkan akun.
+
+Tetap aman,
+Tim Sakuin
+
+## VERSION 2
+
+> Subjek: Lindungi akun Sakuin Anda dengan two-factor authentication
+>
+> Halo [First name],
+>
+> Akun Sakuin Anda masih masuk hanya dengan kata sandi. Aktifkan two-factor authentication agar kata sandi yang dicuri tidak bisa dipakai siapa pun untuk masuk: buka **Settings → Login & security**, ketuk **Set up 2FA**, lalu pilih authenticator app atau kode SMS.
+>
+> Kode diperbarui setiap 30 detik. Kami juga memberi Anda 10 kode cadangan untuk saat ponsel Anda sedang offline, jadi simpanlah di tempat yang aman. Saat masuk di perangkat baru, Anda kini akan diminta memasukkan kode, yang mungkin menambah beberapa detik. Jika masalah berlanjut, atau Anda kehilangan akses ke kode Anda, hubungi dukungan dan kami akan memandu Anda melalui proses pemulihan akun.
+>
+> Tetap aman,
+> Tim Sakuin
+
+=== ANSWER FORMAT ===
+Return one JSON object and nothing else, exactly this shape (8 fields per version, booleans as true/false, quotes copied exactly from that version or null):
+{"sample":"translate-1","VERSION 1":{"persona":"fb-user","understood":true,"trusted":true,"would_act":true,"lost_me_at":null,"cheese_flags":["..."],"in_my_words":"...","verdict_note":"..."},"VERSION 2":{...same 8 fields...},"PICK":"VERSION 1 or VERSION 2","reason":"1-2 sentences"}
+Write in_my_words and verdict_note in natural Indonesian, in this reader's own voice.

@@ -8,7 +8,7 @@ Seven skills for Claude Code and any agent that has a skills folder:
 marketing copy, translation, long-form articles, social posts, de-slopping
 existing text, and the blind reader test that keeps them honest.
 
-**7 skills · 17/25 blind-test wins · results from 2026-12-08 · MIT license**
+**7 skills · 20/25 blind-test wins, confirmed by two judges · results from 2026-12-08 · MIT license**
 
 [What the scores mean](#eval-results)
 
@@ -39,17 +39,17 @@ task needs it. Each one here is a short router plus component files.
 
 | Skill | Use it when you need… | Blind reader test |
 |---|---|---|
-| [`id-copy`](id-copy/SKILL.md) | Indonesian marketing copy: product pages, captions, chat broadcasts | **5/5** |
+| [`id-copy`](id-copy/SKILL.md) | Indonesian marketing copy: product pages, captions, chat broadcasts | **4/5** |
 | [`id-social`](id-social/SKILL.md) | TikTok scripts, LinkedIn posts, Facebook posts | **5/5** |
-| [`id-translate`](id-translate/SKILL.md) | English → Indonesian that reads written, not translated | **4/5** |
-| [`id-humanizer`](id-humanizer/SKILL.md) | Stiff, machine-sounding Indonesian made human, voice kept | **2/5** |
-| [`id-longform`](id-longform/SKILL.md) | Articles and newsletters | **1/5** |
+| [`id-translate`](id-translate/SKILL.md) | English → Indonesian that reads written, not translated | **5/5** |
+| [`id-humanizer`](id-humanizer/SKILL.md) | Stiff, machine-sounding Indonesian made human, voice kept | **3/5** |
+| [`id-longform`](id-longform/SKILL.md) | Articles and newsletters | **3/5** |
 | [`id-reader`](id-reader/SKILL.md) | A second opinion: a named reader type grades your text | judges the others |
 | [`id-bench`](id-bench/SKILL.md) | Your own blind A/B on two or more versions of a text | runs the test |
 
 The scores come from the latest full evaluation, run 2026-12-08. They are
-small-sample and two skills scored badly — the details are below, losses
-included.
+small-sample and one skill still loses often — the details are below,
+losses included.
 
 ## Eval results
 
@@ -58,78 +58,84 @@ a plain instruction and no skill, once with the skill loaded. A fresh
 "reader" — an agent playing a specific Indonesian reader, such as a
 marketplace-shopping mother or a developer — sees both versions under
 neutral labels, in an order randomized per sample, and must pick one. The
-reader does not know which version used the skill.
+reader does not know which version used the skill. In this round two
+separate judges scored every sample: GLM-5.4 and Gemini.
 
-| Skill | Reader picked the skill's version | Where it lost |
-|---|---|---|
-| id-copy | 5 of 5 | — |
-| id-social | 5 of 5 | — |
-| id-translate | 4 of 5 | a template placeholder left in English |
-| id-humanizer | 2 of 5 | rewritten text read reorganized, not re-voiced |
-| id-longform | 1 of 5 | announced honesty, clunky sentences, vague action paths |
-| **Total** | **17 of 25** | |
+| Skill | GLM-5.4 picked the skill's version | Gemini picked it | Where it lost |
+|---|---|---|---|
+| id-copy | 4 of 5 | 4 of 5 | two samples split between the judges, one each way |
+| id-social | 5 of 5 | 5 of 5 | — |
+| id-translate | 5 of 5 | 5 of 5 | — |
+| id-humanizer | 3 of 5 | 3 of 5 | a WhatsApp message rewritten with "Anda" and a "Perihal" line |
+| id-longform | 3 of 5 | 3 of 5 | a price-rise letter that apologised for itself, and one draft with edit notes left in |
+| **Total** | **20 of 25** | **20 of 25** | |
 
-Five samples per skill, so these numbers show direction, not proof. The
-readers are AI agents playing a reader type, not people. Every arm, every
-verdict and the order used are kept:
-[`loop10-results.md`](eval/verdicts/loop10-results.md) ·
-[`loop10-arms.md`](eval/verdicts/loop10-arms.md).
+The two judges agreed on 21 of 25 picks. Five samples per skill, so these
+numbers show direction, not proof. The readers are AI agents playing a
+reader type, not people. Every arm, every verdict and the order used are
+kept:
+[`loop11-results.md`](eval/verdicts/loop11-results.md) ·
+[`loop11-arms.md`](eval/verdicts/loop11-arms.md).
 
-### id-copy — 5/5
+### id-copy — 4/5
+
+A caption for handmade leather sandals.
 
 | Without | With |
 |---|---|
-| "Kuota terbatas, siapa cepat dia dapat. Yuk amankan slotnya sekarang, Kak!" | "Pre-order ditutup tiap Jumat ya, Kak. Mau ikutan minggu depan? Balas pesan ini aja." |
+| "Drop baru udah ready, bestie! 👡✨" · "Stoknya nggak banyak, siapa cepat dia dapat." | "Sandal kulit handmade, Rp120rb. Rilisan pertama dari Jejak Pagi." · "Minat? Cek link di bio, atau DM aja." |
 
-The pressure moved from an invented quota to the real Friday deadline.
+The reader: *"Versi 1 kedengeran kayak orang, bukan template iklan."*
 → [`id-copy-before-after.md`](eval/before-after/id-copy-before-after.md)
 
 ### id-social — 5/5
 
-A TikTok script for a study app before exams. The two openings are
-close; the difference is at the end.
+A LinkedIn post by a data analyst. Both openings say the same thing; one
+takes longer to get there.
 
 | | Without | With |
 |---|---|---|
-| Opening line | "Besok PAS dan baru buka buku jam segini?" | "Besok PAS, baru buka buku malam ini?" |
-| Closing line | "Komen 'PAS' sekarang, sementara jadwal belajarnya belum ngejar deadline." | "Komen PAS di video ini buat dapet kode PAS14 — masa cobanya diperpanjang jadi 14 hari." |
+| Opening line | "Satu angka yang tepat mengubah keputusan. Ini ceritanya." | "Satu angka mengubah keputusan di tim kami bulan Oktober: 41%." |
+| Closing line | "Kalau kamu pekerja startup Indonesia yang pernah mengalami hal serupa, share di komentar, ya." | "Angka terakhir apa yang mengubah keputusan di tim kamu?" |
 
-The reader: *"Version 1 gets to the point faster and ends clean with a
-one-word comment ask"*, and on the other closing line: *"made me squint".
+The reader: *"VERSION 1 masuk langsung ke angka tanpa build-up 'Ini ceritanya' dan
+tanpa CTA dobal di akhir."*
 → [`id-social-before-after.md`](eval/before-after/id-social-before-after.md)
 
-### id-translate — 4/5
+### id-translate — 5/5
 
-API quickstart docs, English to Indonesian.
+A security email, English to Indonesian.
 
 | Without | With |
 |---|---|
-| "Pembayaran sandbox pertama Anda terdiri dari tiga langkah." | "Tiga langkah untuk charge sandbox pertama." |
+| "Halo [First name]," · "two-factor authentication" | "Halo [Nama depan]," · "autentikasi dua faktor" |
 
-The developer who read it: *"VERSION 2 baca seperti ditulis dev Indonesia
-asli"*. The one loss is its own lesson: the skill warmed the tone and
-still left "Halo [First name]," in an email, which a wary reader read as a
-mass template.
+The reader: *"Versi 2 masih banyak Inggrisnya dan sapaan saja belum
+diterjemahkan, jadi saya curiga dan tidak berani ikuti."*
 → [`id-translate-before-after.md`](eval/before-after/id-translate-before-after.md)
 
-### id-humanizer — 2/5
+### id-humanizer — 3/5
 
-What worked: the writer's own aside stayed in the writer's shape —
-*"(Bu, helm anaknya jangan lupa dibawa ya. Pak Hendra di pos sudah dua
-kali nyimpen helm titipan karena raknya penuh.)"*. The reader: *"catatan
-helmnya … beneran terasa manusia"*.
+A library reminder sent as a WhatsApp message. The no-skill version kept
+the clerk's "Bapak"; the skill's version came out formal.
 
-What did not: in three samples the rewrite read tidied rather than
-re-voiced — *"Versi 2 infonya sama dan lengkap, tapi dingin kayak pengumuman
-mading, dan sisi manusiawinya kelihatan disisipkan."*
+| Without | With |
+|---|---|
+| "Halo Pak Yusuf Hartono (kartu anggota 4512-8893)" | "Perihal: Pengingat jatuh tempo — buku kembali Senin, 14 Desember 2026" |
+
+The reader: *"Versi 2 ber-'Perihal' dan 'Anda' sehingga terbaca seperti
+blast template"* The two wins went to messages that were shorter and
+kept the sender's own voice.
 → [`id-humanizer-before-after.md`](eval/before-after/id-humanizer-before-after.md)
 
-### id-longform — 1/5
+### id-longform — 3/5
 
-The weakest result, kept as found. The no-skill version was looser and
-more concrete about what to do next. The skill's version announced its
-own honesty — *"kami tidak akan membungkusnya dengan kata-kata manis"* — and
-the reader counted it: *"V2 leans on staged honesty twice"*.
+Better than the last round (1/5), still the weakest. The win, a co-working
+booking notice: the reader liked *"Lebih baik bingung di portal sekarang,
+saat WhatsApp masih bisa membantu"*. The loss, a price-change letter: the
+skill's version said *"Kami tidak akan mengatakan ini sudah sempurna"* and
+the reader called it *"kebanyakan paragraf curhat panjang dan defensif"* One more
+loss was a draft that reached the judge with edit notes still in the text.
 → [`id-longform-before-after.md`](eval/before-after/id-longform-before-after.md)
 
 ### id-reader and id-bench
@@ -182,7 +188,8 @@ cp -r id-skills/id-copy id-skills/id-reader ~/.claude/skills/
 | Loops 3, 5, 7 | 2026-10-31 | The first version of all five skills | 19/25 for the skill |
 | Loop 7 | 2026-10-31 | Is a skill written in Indonesian better, for `id-copy`? | 3/3 yes |
 | Loop 8 | 2026-10-31 | Same question for `id-humanizer` | 2/3 no |
-| Loop 10 | 2026-12-08 | The refined skills on fresh samples | 17/25 |
+| Loop 10 | 2026-12-08 | The refined skills on fresh samples, one judge | 17/25 |
+| Loop 11 | 2026-12-08 | Same skills, new samples, two judges (GLM-5.4 + Gemini) | 20/25 by both |
 
 The instruction-language question got two different answers, so the
 skills stay in English and both records are published:
@@ -203,7 +210,8 @@ id-humanizer/     de-slop any Indonesian text (voice ledger)
 id-reader/        the verdict protocol + 6 reader profiles
 id-bench/         the blind A/B harness
 eval/             samples → arms → verdicts → before/after exhibits
-  loop-10/        the latest run, start to finish
+  loop-10/        the previous run, start to finish
+  loop-11/        the latest run, two judges, start to finish
 ```
 
 ## Status and limits
@@ -212,8 +220,8 @@ Built and evaluated starting 2026-10-31 by Bobby Heykal
 ([timai.id](https://timai.id)) with agent tooling. The current picture:
 
 - **Strong for short copy:** product text, chat broadcasts, social.
-- **Weak for long-form:** four of five articles lost to the plain model.
-  Treat `id-longform` as experimental.
+- **Still weakest for long-form:** two of five articles lost to the plain
+  model. Treat `id-longform` as the one to check before publishing.
 - **A sharpening pass, not a native ear.** Every output still says: hand it
   to an Indonesian reader before publishing.
 - **Slang ages.** Check the dates in `codeswitch.md` before trusting any

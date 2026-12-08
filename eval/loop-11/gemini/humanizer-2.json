@@ -1,0 +1,30 @@
+{
+  "sample": "humanizer-2",
+  "VERSION 1": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [
+      "Hari besar Ia dan Bagas",
+      "Update jadwal — pernikahan Ia & Bagas, 20 Februari 2027"
+    ],
+    "in_my_words": "WO ngabarin jadwal akad dan resepsi 20 Feb tetap aman, tapi katering ganti ke Sajian Boga Nusantara karena vendor lama bentrok dan MC ganti ke Kak Nadia. Briefing terakhir 5 Feb jam 7 malam di kantor mereka.",
+    "verdict_note": "To the point banget, info penting langsung kelihatan di awal tanpa basa-basi, dan detail soal sup dongo habis duluan bikin tenang soal kualitas penggantinya. Minus dikit cuma subject line-nya agak misleading karena bilang update jadwal padahal jadwalnya nggak berubah."
+  },
+  "VERSION 2": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [
+      "sup dongonya habis duluan sebelum hidangan lain disentuh"
+    ],
+    "in_my_words": "WO minta maaf baru ngabarin kalau katering diganti ke Sajian Boga Nusantara dan MC ganti Kak Nadia untuk nikahan 20 Feb nanti. Jadwal tetap sama, dan ada briefing terakhir 5 Feb jam 7 malam.",
+    "verdict_note": "Subject line-nya lebih akurat dibanding versi 1 dan bahasanya enak dibaca pakai 'kalian', tapi alurnya sedikit lebih bertele-tele dan detail 'sebelum hidangan lain disentuh' kerasa agak lebay kayak copywriting jualan."
+  },
+  "PICK": "VERSION 1",
+  "reason": "Pilihan ini sangat tipis karena keduanya jelas dan informatif, namun Version 1 lebih unggul bagi pembaca yang skimming cepat karena struktur paragrafnya pendek, langsung memisahkan inti perubahan, dan tidak memakai hiperbola berlebih pada testimoni makanannya."
+}

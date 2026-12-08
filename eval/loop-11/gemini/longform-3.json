@@ -1,0 +1,29 @@
+{
+  "sample": "longform-3",
+  "VERSION 1": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [],
+    "in_my_words": "Mulai 1 Feb 2027 booking Ruang Sinar pindah total dari WA ke portal Sinar Pass (31 Jan terakhir bisa lewat WA). Harga sama aja (Rp35k harian, Rp450k bulanan), jam buka tetap. Bedanya: hot desk flexi max 6 jam/hari, meeting room Cendana (8 org) & Kiara (4 org) wajib konfirmasi max H-2 jam, dan kalau no-show 2x sebulan bakal kena ban booking 7 hari.",
+    "verdict_note": "To the point, pakai 'kamu', dan langsung ngasih tau mekanisme kenapa aturan ini dibikin tanpa basa-basi corporate. Bagian 'Lebih baik bingung di portal sekarang, saat WhatsApp masih bisa membantu' itu relatable banget—bikin gue langsung pengen test booking kecil bulan Januari daripada ribet pas hari-H."
+  },
+  "VERSION 2": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": false,
+    "lost_me_at": "Kepada semua freelancer dan pekerja remote yang menjadikan Ruang Sinar sebagai tempat kerja sehari-hari, kami punya satu pengumuman penting.",
+    "cheese_flags": [
+      "Kepada semua freelancer dan pekerja remote yang menjadikan Ruang Sinar sebagai tempat kerja sehari-hari, kami punya satu pengumuman penting.",
+      "Artikel ini merangkum semua yang perlu Anda ketahui sebelum aturan baru berlaku.",
+      "Aturan ini kami terapkan dengan semangat keadilan, bukan hukuman. Selama Anda menghargai waktu orang lain, aturan ini tidak akan pernah terasa mengganggu."
+    ],
+    "in_my_words": "Pengumuman resmi kalau mulai 1 Feb 2027 semua booking pindah ke Sinar Pass, WA ditutup per 31 Jan. Flexi hot desk dibatasi 6 jam, ruang meeting Cendana/Kiara konfirmasi 2 jam sebelumnya, no-show 2x kena suspend 7 hari. Harga dan jam buka masih sama.",
+    "verdict_note": "Vibe-nya berasa baca press release atau memo HR gara-gara pakai 'Anda' dan kalimat pembuka yang kaku banget. Ada typo 'Anda datar' juga. Gue paham isinya sih karena poin-poinnya jelas, tapi nada menggurui kayak 'Selama Anda menghargai waktu orang lain' bikin males gerak sekarang juga."
+  },
+  "PICK": "VERSION 1",
+  "reason": "Version 1 uses a natural 'kamu' register, hooks immediately with the concrete cutoff date, and gives a practical nudge to test Sinar Pass during the January grace period without sounding like a stiff corporate press release."
+}
