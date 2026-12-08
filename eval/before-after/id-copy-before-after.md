@@ -59,3 +59,20 @@ directional, not statistics · no reruns. Full arms + JSONs:
 [`gen-1-wa-promo.md`](../samples/gen-1-wa-promo.md),
 [`gen-2-ig-coffee.md`](../samples/gen-2-ig-coffee.md),
 [`copy-3.md`](../samples/copy-3.md)–[`copy-5.md`](../samples/copy-5.md)
+
+## Loop 10 — re-measured on fresh samples (2026-12-08)
+
+**5/5.** The skill as refined in loop 9, on five surfaces no earlier
+round used (a vacuum listing, an IG drink launch, a WA catering
+pre-order, a clearance email, a Telegram book post). Sample copy-3, a
+home-catering WhatsApp broadcast.
+
+**Without:** Kuota terbatas, siapa cepat dia dapat. Yuk amankan slotnya sekarang, Kak!
+The blind wa-buyer: VERSION 1 reads like a promo blast with the classic urgency close.
+
+**With:** Halo Kak 😊 Dapur Tante Yuli buka pre-order paket makan siang mingguan nih. … Pre-order ditutup tiap Jumat ya, Kak. Mau ikutan minggu depan? Balas pesan ini aja.
+Same judge: VERSION 2 reads like a real person chatting on WhatsApp — short, particles, price and deadline stated, and an easy question to reply to.
+
+The urgency moved from an invented quota to the real Friday deadline,
+and the close became a question a buyer can answer in one line.
+Full arms, verdicts and the order used: [`loop10-arms.md`](../verdicts/loop10-arms.md) · table: [`loop10-results.md`](../verdicts/loop10-results.md).

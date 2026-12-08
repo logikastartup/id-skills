@@ -1,0 +1,27 @@
+# Kenapa harga kopi kita naik — ditulis duluan, biar kalian tidak kaget
+
+Halo, para peminum kopi di rumah.
+
+Ini email yang tidak enak ditulis, tapi lebih baik kami yang cerita duluan daripada kalian kaget saat buka keranjang. Mulai 1 Maret, harga house blend naik dari Rp96rb menjadi Rp114rb per 250 gram. Naik Rp18rb — lumayan, dan kami tidak akan membungkusnya dengan kata-kata manis.
+
+Sebelum kalian memutuskan apa pun, izinkan kami jelaskan dulu dari mana angka itu datang. Karena penyebabnya bukan kami ingin ambil untung lebih. Dua hal kebetulan terjadi bersamaan.
+
+Yang pertama soal kalender. Kopi tidak panen sepanjang tahun dengan rata; ada musim panen, dan ada jeda di antaranya. Stok gudang kami sekarang tinggal sekitar enam minggu, dan panen Gayo berikutnya baru datang bulan Juni. Di sela-sela itu kami tetap harus memanggang tiap minggu supaya langganan kalian tidak kosong — dengan bahan yang makin menipis. Biji sisa panen lama yang masih beredar dijual dengan harga yang sudah naik, karena semua roastery menunggu panen yang sama.
+
+Yang kedua soal harga beli. Dalam empat bulan terakhir, harga green bean — biji kopi mentah yang kami beli dari petani — naik 18 persen. Kami tidak menawar sampai kualitas turun; petani punya biaya pupuk, biaya panen, dan pembeli lain yang siap membayar lebih. Kalau petani tidak sehat, panen Juni juga yang kena. Jadi 18 persen itu kami terima apa adanya, dan sekarang dia menempel di harga kantong.
+
+Dua hal itu bertemu di satu titik: jeda antar panen, ditambah biji mentah yang lebih mahal. Harga baru itu cerminannya. Margin kami tidak ikut naik — yang naik memang biaya bahan bakunya.
+
+Untuk langganan yang sedang berjalan: pengiriman sebelum 1 Maret tetap di harga lama, karena biji untuk batch itu sudah masuk perhitungan kami sebelum kenaikan ini berlaku.
+
+Supaya bisa dibayangkan: satu kantong 250 gram kira-kira cukup dua sampai tiga minggu untuk satu orang yang ngopi satu-dua cup sehari. Hitungan kasar, tapi kalian paham maksudnya. Kenaikannya real — bukan yang bikin dompet bongkar, tapi tetap kenaikan, dan kami tidak akan bilang "hanya".
+
+Sekarang bagian pilihan kalian. Sampai 28 Februari, kami buka pre-order dengan harga lama, Rp96rb per 250 gram. Tidak ada countdown merah, tidak ada "buruan, stok terbatas!" berulang-ulang. Satu hal saja tetap perlu jujur: kopi yang bisa kami panggang sebelum panen Juni memang terbatas, jadi siapa pesan duluan, dia dapat. Setelah 1 Maret, semua masuk harga baru, tanpa kecuali.
+
+Kalau kalian memilih tetap langganan dengan harga baru — terima kasih, sungguh. Kalau kalian memilih jeda dulu dan kembali nanti — juga tidak apa-apa; kopi Gayo yang baru akan tetap di sana, dan kami tetap di belakang counter. Yang penting bagi kami bukan kalian buru-buru pesan, tapi kalian tahu keputusan ini datang dari mana: dari kalender panen dan dari harga yang kami bayar ke petani, bukan dari keinginan margin yang lebih tebal.
+
+Ada yang mau ditanya? Balas email ini, atau mampir ke roastery. Kami ada di sana seperti biasa, dekat kettle yang baru saja mati.
+
+Sampai jumpa.
+
+Tim Ranting Kopi

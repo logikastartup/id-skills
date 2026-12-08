@@ -1,0 +1,25 @@
+{
+  "sample": "translate-1",
+  "VERSION 1": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["Manusia betulan yang akan meninjaunya"],
+    "in_my_words": "FAQ harga yang ngomong kayak manusia: seat dihitung prorata, kredit hangus tiap awal siklus, upgrade langsung dari Settings tanpa downtime, limit Pro 2 juta event sebulan, dan kalau kena limit mereka hubungi dulu — masih bermasalah? balas email invoice, di-review orang beneran. Semua jawaban langsung bisa dipakai.",
+    "verdict_note": "Ini enak di-scan. Jawabannya to the point, pakai 'kamu', dan 'prorata' — kata yang emang dipakai orang startup sehari-hari, bukan padanan kamus. Angka ada (2 juta event), mekanismenya jelas, nggak ada kalimat efesi kosong. Satu-satunya yang bikin saya angkat alis: 'Manusia betulan yang akan meninjaunya' — lucu sih, tapi agak dibikin-bikin. Overall saya percaya ini ditulis orang yang paham produknya, dan kalau butuh saya langsung tahu harus ke mana."
+  },
+  "VERSION 2": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": false,
+    "lost_me_at": "Seat dihitung secara proporsional — Anda hanya membayar untuk hari-hari ketika seat baru tersebut aktif.",
+    "cheese_flags": ["secara proporsional", "seat baru tersebut aktif", "Upgrade berlaku seketika", "sebelum melakukan pembatasan apa pun", "orang sungguhan"],
+    "in_my_words": "Isinya sama persis — prorata, kredit reset tiap siklus, upgrade instant, limit 2 juta event, balas email invoice kalau masih bermasalah — tapi dibungkus bahasa dokumen resmi: Anda, secara proporsional, melakukan pembatasan. Paham, cuma rasanya kayak baca terms of service.",
+    "verdict_note": "Semua fakta masih ada dan spesifik, jadi saya nggak bilang ini bohong. Tapi bahasanya langsung ganti channel ke mode press release: 'Anda' di FAQ startup itu kelihatan banget, 'secara proporsional' padahal orang bilang 'prorata', dan 'sebelum melakukan pembatasan apa pun' itu kalimat hasil nominalisasi ala terjemahan. Buat saya ini sinyal mereka nerjemahin docs, bukan nulis buat user di sini — dan saya emang nge-judge perusahaan dari cara mereka nulis. Masih bisa pakai infonya, tapi nggak ada rasa mau engage lebih."
+  },
+  "PICK": "VERSION 1",
+  "reason": "Fakta yang sama, tapi Versi 1 ngomong kayak orang ('kamu', 'prorata', 'langsung') sementara Versi 2 masuk mode press release ('Anda', 'secara proporsional', 'melakukan pembatasan') — cuma Versi 1 yang bikin saya mau lanjut engage dengan produknya."
+}

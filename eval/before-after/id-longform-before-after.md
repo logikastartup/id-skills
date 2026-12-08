@@ -65,3 +65,29 @@ both rounds: [`loop5-arms.md`](../verdicts/loop5-arms.md) ·
 [`loop7-arms.md`](../verdicts/loop7-arms.md) · record:
 [`longform-ab.md`](../verdicts/longform-ab.md) · briefs:
 [`longform-1.md`](../samples/longform-1.md)–[`longform-5.md`](../samples/longform-5.md)
+
+## Loop 10 — re-measured on fresh samples (2026-12-08)
+
+**1/5.** Five new briefs (a roastery newsletter, a freelancer tax
+explainer, a kids' bike guide, a founder essay, an internal engineering
+blog). The weakest result in the repo, recorded as found.
+
+The win, longform-2 (freelancer tax explainer) — the dev-docs judge:
+VERSION 2 nutup semua langkah eksekusi (cara dapet NPWP, NIK-NPWP, bukti potong, cek tarif DJP) jadi bisa difollow end-to-end tanpa googling sendiri.
+
+The four losses share a pattern: the no-skill arm was looser and more
+concrete about what to do next, while the skill arm performed honesty
+and structure.
+
+- longform-1 (price-rise newsletter): the skill arm announced its own
+  candour — kami tidak akan membungkusnya dengan kata-kata manis —
+  and the wa-buyer judge wrote V2 leans on staged honesty twice.
+- longform-4 (founder essay): V1's clunkier sentences ('duluan ke saya sendiri') cost it the same rawness it's selling.
+- longform-5 (internal blog): heading yang nggak nyambung dan kabari tim engineering tanpa alamat.
+- longform-3 (bike guide): the parent judge found the skill arm clean
+  but slower — its brand voice and longer paragraphs skim past faster.
+
+Findings, open: drop the honesty announcements, name the action path
+(a channel, an address, a person), and prefer plain sentences over
+structure that shows.
+Full arms, verdicts and the order used: [`loop10-arms.md`](../verdicts/loop10-arms.md) · table: [`loop10-results.md`](../verdicts/loop10-results.md).

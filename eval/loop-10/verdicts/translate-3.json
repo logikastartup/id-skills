@@ -1,0 +1,32 @@
+{
+  "sample": "translate-3",
+  "VERSION 1": {
+    "persona": "dev-docs",
+    "understood": true,
+    "trusted": false,
+    "would_act": false,
+    "lost_me_at": "Pembayaran sandbox pertama Anda terdiri dari tiga langkah.",
+    "cheese_flags": [
+      "Pembayaran sandbox pertama Anda",
+      "terdiri dari tiga langkah",
+      "bukan sumber kebenaran",
+      "hanyalah fallback",
+      "jika masalah masih berlanjut",
+      "sebelum Anda rilis"
+    ],
+    "in_my_words": "Pembayaran sandbox pertama itu tiga langkah: ambil API key uji dari Dashboard → Developers (diawali sk_test_, nggak sentuh duit beneran), bikin charge dengan amount dalam satuan mata uang terkecil (Rp 50.000 ditulis 50000), dan jangan rilis sebelum webhook masuk — succeeded cuma terjadi pas webhook terpicu, endpoint status cuma fallback. Webhook dateng biasanya dalam 30 detik, limit 100 request per detik; kalau masih bermasalah, buat ulang key-nya dulu sebelum buka tiket.",
+    "verdict_note": "Baris pertama udah bikin saya waswas: 'Anda' di dokumen dev rasanya kayak surat bank, plus 'terdiri dari tiga langkah' kaku banget. Terus di langkah 3 muncul 'bukan sumber kebenaran' — source of truth kok diterjemahkan, padahal 'fallback' di kalimat yang sama dibiarkan Inggris. Nggak konsisten, jelas banget ini terjemahan. Isinya sih lengkap dan angkanya akurat, tapi begitu kepala saya bilang 'ini terjemahan', tiap baris kaku saya tudingin ke penerjemahnya, dan 'sebelum Anda rilis' campur register nambah dugaan. Akhirnya saya buka halaman Inggrisnya buat mastiin langkah 3 nggak berubah makna."
+  },
+  "VERSION 2": {
+    "persona": "dev-docs",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [],
+    "in_my_words": "Tiga langkah buat charge sandbox pertama: ambil API key testing dari Dashboard → Developers (diawali sk_test_, nggak sentuh duit beneran), bikin charge dengan amount dalam satuan terkecil (Rp 50.000 = 50000), dan tunggu webhook dulu sebelum rilis — succeeded cuma kejadian pas webhook-nya dipicu, endpoint status cuma fallback, bukan source of truth. Webhook biasanya dateng dalam 30 detik, limit 100 request per detik; kalau masih bermasalah, regenerate key-nya dulu sebelum buka tiket.",
+    "verdict_note": "Ini berasa ditulis orang yang emang ngoding sehari-hari. Nggak ada 'Anda', register santainya konsisten dari awal sampai akhir, dan 'source of truth' dibiarkan Inggris — persis keputusan yang saya harapkan dari doc dev yang bagus. 'Regenerate key-nya dulu' juga khas dev Indonesia beneran, bukan hasil terjemahan. Satu nitpick doang: 'Pembayaran Rp 50.000 berarti 50000' kurang presisi dibanding 'ditulis 50000', tapi maksudnya nggak berubah. Guide ini bakal saya jalanin sampai selesai tanpa buka halaman Inggris, dan gampang saya terusin ke tim."
+  },
+  "PICK": "VERSION 2",
+  "reason": "VERSION 2 baca seperti ditulis dev Indonesia asli — register santai konsisten, 'source of truth' dan 'regenerate' dibiarkan Inggris, tanpa 'Anda'. VERSION 1 buka dengan 'Anda' ala surat bank dan menerjemahkan 'source of truth' jadi 'sumber kebenaran' — tanda terjemahan yang langsung mematikan kepercayaan, walau isinya sama akuratnya."
+}

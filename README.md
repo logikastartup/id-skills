@@ -1,232 +1,225 @@
+<div align="center">
+
 # id-skills
 
-Agent skills for the Indonesian market — copy that reads like a person
-wrote it, judged by readers who'd actually see it.
+**Agent skills that make AI write Indonesian like a person, not a textbook.**
 
-[README Bahasa Indonesia →](README.id.md)
+Seven skills for Claude Code and any agent that has a skills folder:
+marketing copy, translation, long-form articles, social posts, de-slopping
+existing text, and the blind reader test that keeps them honest.
 
-Global LLMs writing Indonesian produce a recognizable accent — *"AI
-Indonesian"*: stiff textbook baku, calqued English metaphors, cheese
-overload, and register blindness (Anda where Kak belongs). These skills
-attack it from two sides:
+[![skills: 7](https://img.shields.io/badge/skills-7-4c1d95)](#the-skills)
+[![blind A/B: 17/25](https://img.shields.io/badge/blind%20A%2FB-17%2F25%20skill%20picks-1f6feb)](#eval-results)
+[![updated](https://img.shields.io/badge/results-2026--12--08-2da44e)](eval/verdicts/loop10-results.md)
+[![license: MIT](https://img.shields.io/badge/license-MIT-8b949e)](LICENSE)
 
-- **`id-copy`** — write and fix Indonesian marketing copy. Forces an
-  explicit register choice, drafts against a documented tells blacklist,
-  applies code-switch rules (which words stay English — verified against
-  KBBI or source-marked), per-platform norms.
-- **`id-reader`** — LLM persona agents read the copy *as a specific
-  Indonesian reader*
-  (bargain-hunting marketplace shopper, startup LinkedIn reader,
-  WhatsApp-group buyer) and emit a structured verdict. Readers grade by ear from their persona, never
-  against the tells list — the two skills share no checklist (one author
-  built both; the A/B honesty notes say what that does and doesn't cover).
+**English** · [Bahasa Indonesia](README.id.md)
 
-Expansion skills (2026-10-31 — four with their own five-sample blind
-A/Bs across loops 5+7, receipts in `eval/verdicts/`):
+</div>
 
-- **`id-translate`** — EN→ID translation that reads originally-written:
-  a parity ledger (claims, numbers, hedges never drift) plus a
-  transformation bank that kills calques and carried English structure.
-- **`id-longform`** — Indonesian articles and newsletters: stated angle,
-  sections-as-moves, against a documented scaffolding ban-list.
-- **`id-humanizer`** — de-slop any Indonesian text while preserving the
-  writer's voice. Every change named. Detects register instead of
-  choosing it.
-- **`id-social`** — TikTok scripts, LinkedIn, Facebook posts: one
-  component per platform, slang always dated, register per platform.
-- **`id-bench`** — blind persona A/B over any text variants: this repo's
-  own evaluation discipline, productized.
+## The problem
 
-## Why believe it
+Ask a general AI model to write Indonesian and you get a recognizable
+accent: stiff textbook formality, English metaphors carried over word for
+word, too much enthusiasm, and "Anda" where a seller would say "Kak". A
+buyer notices in one line. Here is a real pair from the eval, same model
+both times:
 
-- **Sources ride along** — KBBI entries verified live, real brand
-  campaigns, documented template corpora, dated slang statuses.
-  Everything unsourced is marked (`pattern-level` = observed pattern,
-  `[inf]` = inference), never silent.
-- **`eval/` ships with the repo** — wild-caught and
-  reproducibly-generated AI-Indonesian samples, rewritten through
-  `id-copy`, with before/after reader verdicts by persona (including
-  one honest failure, kept).
-- **A blind A/B** — the same model rewrote held-out samples with and
-  without the skill; persona readers, blind and order-randomized,
-  picked the skill-guided version both times
-  ([`eval/verdicts/ab-test.md`](eval/verdicts/ab-test.md)). Re-run it
-  yourself: the recipe is in [`eval/run.md`](eval/run.md).
+| Without the skill | With `id-copy` |
+|---|---|
+| "Kuota terbatas, siapa cepat dia dapat. Yuk amankan slotnya sekarang, Kak!" | "Halo Kak 😊 Dapur Tante Yuli buka pre-order paket makan siang mingguan nih." … "Mau ikutan minggu depan? Balas pesan ini aja." |
 
-These skills sharpen output; they replace no native ear. Every `id-copy`
-output carries "hand to a native Indonesian reader before publishing".
+The reader who judged it, playing a WhatsApp buyer: *"VERSION 2 reads like
+a real person chatting on WhatsApp — short, particles, price and deadline
+stated, and an easy question to reply to"*.
 
-## Results
+## The skills
 
-Same model both arms — the only difference is the skill. Fresh persona
-judges, blind to labels, orders randomized, forced picks, no reruns.
-Scores first, then taste the text: every skill has a before/after
-exhibit in [`eval/before-after/`](eval/before-after) quoting the real
-outputs. (n=5 per skill across eval rounds — directional, not statistics.)
+A **skill** is a small folder of instructions an agent loads only when the
+task needs it. Each one here is a short router plus component files.
 
-The judges are LLM persona agents — fresh agents, same base model,
-playing the persona — not human readers. Treat every score as evidence
-about the text, not human-preference research.
+| Skill | Use it when you need… | Blind reader test |
+|---|---|---|
+| [`id-copy`](id-copy/SKILL.md) | Indonesian marketing copy: product pages, captions, chat broadcasts | **5/5** |
+| [`id-social`](id-social/SKILL.md) | TikTok scripts, LinkedIn posts, Facebook posts | **5/5** |
+| [`id-translate`](id-translate/SKILL.md) | English → Indonesian that reads written, not translated | **4/5** |
+| [`id-humanizer`](id-humanizer/SKILL.md) | Stiff, machine-sounding Indonesian made human, voice kept | **2/5** |
+| [`id-longform`](id-longform/SKILL.md) | Articles and newsletters | **1/5** |
+| [`id-reader`](id-reader/SKILL.md) | A second opinion: a named reader type grades your text | judges the others |
+| [`id-bench`](id-bench/SKILL.md) | Your own blind A/B on two or more versions of a text | runs the test |
 
-### id-copy · 5/5
+The scores come from the latest full evaluation, run 2026-12-08. They are
+small-sample and two skills scored badly — the details are below, losses
+included.
 
-> **Without:** "Ada kabar baik buat hari ini: tas wanita premium
-> koleksi terbaru lagi diskon spesial! … siapa cepat dia dapat ya,
-> Kak!"
->
-> **With:** "Lagi ada promo tas hari ini... kualitas premium tapi
-> harganya bikin kaget (yang enak). Stoknya beneran dikit, makanya
-> jangan lama-lama! … Mau langsung order atau lihat katalog dulu?"
+## Eval results
 
-Blind wa-buyer on the first: *"the broadcast I delete… Nobody who
-ends a message like that has ever sent me a resi. Mute."* On the second:
-*"a question I can answer in three words…"* In the earlier
-wild-caught eval, 4 of 5 samples flipped; the one that didn't is
-kept, failure and all.
+**How the test works.** The same model writes each sample twice: once with
+a plain instruction and no skill, once with the skill loaded. A fresh
+"reader" — an agent playing a specific Indonesian reader, such as a
+marketplace-shopping mother or a developer — sees both versions under
+neutral labels, in an order randomized per sample, and must pick one. The
+reader does not know which version used the skill.
+
+| Skill | Reader picked the skill's version | Where it lost |
+|---|---|---|
+| id-copy | 5 of 5 | — |
+| id-social | 5 of 5 | — |
+| id-translate | 4 of 5 | a template placeholder left in English |
+| id-humanizer | 2 of 5 | rewritten text read reorganized, not re-voiced |
+| id-longform | 1 of 5 | announced honesty, clunky sentences, vague action paths |
+| **Total** | **17 of 25** | |
+
+Five samples per skill, so these numbers show direction, not proof. The
+readers are AI agents playing a reader type, not people. Every arm, every
+verdict and the order used are kept:
+[`loop10-results.md`](eval/verdicts/loop10-results.md) ·
+[`loop10-arms.md`](eval/verdicts/loop10-arms.md).
+
+### id-copy — 5/5
+
+| Without | With |
+|---|---|
+| "Kuota terbatas, siapa cepat dia dapat. Yuk amankan slotnya sekarang, Kak!" | "Pre-order ditutup tiap Jumat ya, Kak. Mau ikutan minggu depan? Balas pesan ini aja." |
+
+The pressure moved from an invented quota to the real Friday deadline.
 → [`id-copy-before-after.md`](eval/before-after/id-copy-before-after.md)
 
-### id-translate · 3/5
+### id-social — 5/5
 
-> **Without:** "Kunci API Anda ada di menu **Pengaturan → Kunci**" —
-> the English app's Settings → Keys, translated. Judge: *"You do not
-> translate UI labels; that is the one string I need to click…"*
->
-> **With:** "*API key* kamu ada di **Settings → Keys**. Cukup set
-> sekali:" — clickable again, kamu register, parity ledger 7/7.
+A 25-second TikTok script for a study app before exams.
 
-The loss was the same rule from the opposite direction: the skill
-kept the English path in an Indonesian-localized app. One rule
-learned from both sides — UI paths follow the app's actual UI
-language (now structures.md #21).
-→ [`id-translate-before-after.md`](eval/before-after/id-translate-before-after.md)
+| Without | With |
+|---|---|
+| "Komen 'PAS' sekarang, sementara jadwal belajarnya belum ngejar deadline." | "Besok PAS, baru buka buku malam ini?" |
 
-### id-longform · 4/5
-
-> **Without:** an Anda-addressed essay with semicolon punchlines.
-> Judge: *"I don't forward consultant-voiced think pieces to the team
-> channel."*
->
-> **With:** "Jumat, jam 10.14. … Rp449.000. Padahal harga promo
-> Rp399.000 sudah berlaku sejak Kamis malam." Headings as assertions,
-> a "write this today" section. Judge: *"This is the one I paste into
-> the team channel."*
-
-The loss is the register lesson: a 48-year-old shop owner read the
-skill arm's kamu as junior — *"kalau sales datang ke toko saya pasti
-bilang 'Pak'."* Audience age now weighs on register.
-→ [`id-longform-before-after.md`](eval/before-after/id-longform-before-after.md)
-
-### id-humanizer · 3/5 — 0/2, fixed, then 3/3
-
-> **Input:** "…Demikian pengumuman ini kami sampaikan… atas perhatian
-> dan kerja sama para pengguna, kami ucapkan terima kasih."
->
-> **The skill arm kept the formula.** Blind reader: *"saya seperti
-> membaca surat dari kantor kelurahan… penutup surat resmi yang
-> distempel, bukan yang diucapkan orang."*
-
-Both loop-5 picks went to the no-skill arm. Root cause identical in both:
-formulaic closers mis-classified as voice. `voice.md` now rules
-**"Formulaic closers are tells, not voice."** The fix postdates the
-A/B — re-measuring takes new samples, per the no-rerun rule. Loop 7
-brought those samples: **3/3 to the skill arm.** The fix, measured.
-→ [`id-humanizer-before-after.md`](eval/before-after/id-humanizer-before-after.md)
-
-### id-social · 4/5
-
-> **Without:** "Anak Jatim, stop scroll dulu." … "Tag temenmu yang
-> ngaku tahan pedes…" Judge: *"kayak page Facebook zaman 2021."*
->
-> **With:** the crunch as the hook — "Balado level tiga, asli
-> Bondowoso" over a chip snapped at the lens — and a CTA answerable in
-> one word: "kamu tim level berapa?" Judge: *"itu bahasa TikTok, bukan
-> bahasa iklan… saya langsung ketik '3' di komen, nggak perlu mikir."*
-
-Both loop-5 judges quoted the platform rules back. Dated slang was
-refused by the staleness rule. The loop-7 TikTok loss taught the
-CTA-reason rule (state what answering gets the viewer), encoded
-same-day into tiktok.md.
+The reader: *"Version 1 gets to the point faster and ends clean with a
+one-word comment ask"*.
 → [`id-social-before-after.md`](eval/before-after/id-social-before-after.md)
 
-### id-reader · the judging half
+### id-translate — 4/5
 
-The verdict engine behind every result above: a persona reads once, in
-character, and names the exact line that lost them. On an AI-FAQ
-paste: *"suasananya seperti dosen ngajar… Tidak ada angka, tidak ada
-bukti…"* → after the rewrite, same persona: *"malam ini aku coba tanya
-menu seminggu."* Wild eval: 4 of 5 samples flipped; the miss is kept.
-→ [`id-reader-before-after.md`](eval/before-after/id-reader-before-after.md)
+API quickstart docs, English to Indonesian.
 
-### The instruction-language experiment · asked twice, answered both ways
+| Without | With |
+|---|---|
+| "Pembayaran sandbox pertama Anda terdiri dari tiga langkah." | "Tiga langkah untuk charge sandbox pertama." |
 
-The question that opened this repo: does writing the skill itself in
-Indonesian improve the model's Indonesian? Loop 7 built a native
-Indonesian twin of id-copy (same rules, same sources — instruction
-language the only variable) and ran it blind against the English
-skill: Indonesian-guided 3/3, its drafts read as MORE colloquial at
-the same register — *"'Garing' bukan 'renyah'… 'tombol Beli Sekarang'
-itu emang tombol yang ada di Shopee — gak nyasar."* Loop 8 built the
-twin of a second skill, id-humanizer, and the answer flipped:
-English-guided 2/3, with the Indonesian-guided arm trending formal —
-one judge read its kept superlative apology as *"Mohon maaf yang
-sebesar-besarnya — formula wajib surat pernyataan bank dan maskapai,
-bukan bahasa pemilik toko kue"*. Aggregate across both skills: 4/6 —
-a real effect on copy, not on humanizer. Migration stays parked; both
-records are published as-is, loss included.
-→ [`instrlang-ab.md`](eval/verdicts/instrlang-ab.md) ·
-[`instrlang-ab-2.md`](eval/verdicts/instrlang-ab-2.md)
+The developer who read it: *"VERSION 2 baca seperti ditulis dev Indonesia
+asli"*. The one loss is its own lesson: the skill warmed the tone and
+still left "Halo [First name]," in an email, which a wary reader read as a
+mass template.
+→ [`id-translate-before-after.md`](eval/before-after/id-translate-before-after.md)
 
-### id-bench · the harness
+### id-humanizer — 2/5
 
-The discipline productized: blind judges, randomized recorded orders,
-forced picks, hesitation notes kept, all arms retained verbatim. Its
-demo receipts are the repo's own eval rounds — aggregate **19/25**
-across loops 3+5+7, every loss localized to a line and either fixed
-same-day or recorded as a rule's known cost. One judge's
-recorded hesitation: *"Version 1 is the better argument and Version 2 is the
-better conversation, and I buy from conversations…"*
-→ [`id-bench-before-after.md`](eval/before-after/id-bench-before-after.md)
+What worked: the writer's own aside stayed in the writer's shape —
+*"(Bu, helm anaknya jangan lupa dibawa ya. Pak Hendra di pos sudah dua
+kali nyimpen helm titipan karena raknya penuh.)"*. The reader: *"catatan
+helmnya … beneran terasa manusia"*.
 
-## Layout
+What did not: in three samples the rewrite read tidied rather than
+re-voiced — *"Versi 2 infonya sama dan lengkap, tapi dingin kayak pengumuman
+mading, dan sisi manusiawinya kelihatan disisipkan."*
+→ [`id-humanizer-before-after.md`](eval/before-after/id-humanizer-before-after.md)
+
+### id-longform — 1/5
+
+The weakest result, kept as found. The no-skill version was looser and
+more concrete about what to do next. The skill's version announced its
+own honesty — *"kami tidak akan membungkusnya dengan kata-kata manis"* — and
+the reader counted it: *"V2 leans on staged honesty twice"*.
+→ [`id-longform-before-after.md`](eval/before-after/id-longform-before-after.md)
+
+### id-reader and id-bench
+
+`id-reader` is the judging half: a reader type reads once, in character,
+and names the exact line that lost them. On the first wild sample set it
+flipped 4 of 5 texts. `id-bench` is that discipline turned into a tool:
+blind labels, recorded random order, forced picks, everything kept.
+→ [`id-reader-before-after.md`](eval/before-after/id-reader-before-after.md) ·
+[`id-bench-before-after.md`](eval/before-after/id-bench-before-after.md)
+
+## How a test is run
+
+1. **Two versions, one model.** Plain instruction versus skill. Nothing
+   else differs.
+2. **Strip the paperwork.** The skill's process notes and tag lines are
+   removed, so only the text is judged.
+3. **Blind labels.** The reader sees "VERSION 1" and "VERSION 2". Which is
+   which is randomized per sample and written down first.
+4. **One fresh reader per sample.** It sees only its reader profile and the
+   two versions, and must pick one, even if the choice is close.
+5. **No re-runs.** A loss is a finding about the skill. It is recorded,
+   not retried until it wins.
+
+Full procedure: [`eval/run.md`](eval/run.md) ·
+[`id-bench/references/protocol.md`](id-bench/references/protocol.md)
+
+## Install
+
+Copy a skill folder into your agent's skills directory — for Claude Code
+that is `~/.claude/skills/` or `.agents/skills/`; other agents have an
+equivalent folder.
+
+```bash
+git clone https://github.com/logikastartup/id-skills.git
+cp -r id-skills/id-copy id-skills/id-reader ~/.claude/skills/
+```
+
+- Every writing skill works on its own.
+- `id-bench` needs `id-reader`'s reader profiles — copy both.
+- Shared files are versioned copies with a `copied-from:` header. To
+  update, copy again; do not edit in place.
+- Sources ride along: dictionary entries, real campaigns and dated slang
+  are marked as such, and anything unsourced is labelled.
+
+## Earlier rounds
+
+| Round | Date | What it asked | Result |
+|---|---|---|---|
+| Loops 3, 5, 7 | 2026-10-31 | The first version of all five skills | 19/25 for the skill |
+| Loop 7 | 2026-10-31 | Is a skill written in Indonesian better, for `id-copy`? | 3/3 yes |
+| Loop 8 | 2026-10-31 | Same question for `id-humanizer` | 2/3 no |
+| Loop 10 | 2026-12-08 | The refined skills on fresh samples | 17/25 |
+
+The instruction-language question got two different answers, so the
+skills stay in English and both records are published:
+[`instrlang-ab.md`](eval/verdicts/instrlang-ab.md) ·
+[`instrlang-ab-2.md`](eval/verdicts/instrlang-ab-2.md). Earlier A/Bs:
+[`ab-test.md`](eval/verdicts/ab-test.md) ·
+[`loop7-arms.md`](eval/verdicts/loop7-arms.md) ·
+[`results.md`](eval/verdicts/results.md).
+
+## What's inside
 
 ```
-id-copy/           the writing skill (thin router + 4 components)
-  references/      register · tells · codeswitch · platforms  ← reusable
-id-reader/         the verdict skill (protocol + personas/)
-id-translate/      EN→ID with a parity ledger + transformation bank
-id-longform/       articles + newsletters (angle · moves · ban-list)
-id-humanizer/      de-slop any Indonesian text (voice ledger)
-id-social/         tiktok · linkedin · facebook — one file per platform
-id-bench/          the blind A/B harness (protocol + id-reader personas)
-eval/              samples → rewrites → verdicts → before/after exhibits
+id-copy/          marketing copy (router + register · tells · codeswitch · platforms)
+id-social/        tiktok · linkedin · facebook
+id-translate/     EN→ID with a fact ledger + transformation bank
+id-longform/      articles and newsletters (angle · moves · ban-list)
+id-humanizer/     de-slop any Indonesian text (voice ledger)
+id-reader/        the verdict protocol + 6 reader profiles
+id-bench/         the blind A/B harness
+eval/             samples → arms → verdicts → before/after exhibits
+  loop-10/        the latest run, start to finish
 ```
 
-Components are one-concern files, loadable on demand. SKILL.md routers
-are bilingual — each flow step states the rule in English with a
-one-line Indonesian gloss. Later id-* skills (ads research, more) reuse
-the same components by versioned copy.
+## Status and limits
 
-## Using the skills
+Built and evaluated starting 2026-10-31 by Bobby Heykal
+([timai.id](https://timai.id)) with agent tooling. The current picture:
 
-Copy a skill folder into your agent's skills directory (Claude Code:
-`~/.claude/skills/` or `.agents/skills/`; other agents: wherever skills
-live). `id-copy` works standalone; `id-reader` pairs with it for
-pre-publish verdicts. Each expansion skill works standalone too;
-`id-bench` needs `id-reader`'s personas (copy both folders). Shared
-components are versioned copies (`copied-from:` headers) — re-copy to
-update, never fork-edit.
+- **Strong for short copy:** product text, chat broadcasts, social.
+- **Weak for long-form:** four of five articles lost to the plain model.
+  Treat `id-longform` as experimental.
+- **A sharpening pass, not a native ear.** Every output still says: hand it
+  to an Indonesian reader before publishing.
+- **Slang ages.** Check the dates in `codeswitch.md` before trusting any
+  slang-bearing line.
 
-## Status
-
-v1 candidate — built and evaluated 2026-10-31 by Bobby Heykal
-([timai.id](https://timai.id)) with agent tooling. The native-check
-pass over personas, examples, and the repo's Indonesian prose runs as
-gauntlet loops, not a one-time blessing (loop 6, 2026-10-31: a
-native-lens critic panel over the personas and the loop-5 skill
-components, findings fixed — machine critics, not the owner's ear). Something read wrong to
-you? That's an issue or a PR; corrections land in the repo. Slang
-ages: check `codeswitch.md` dates before trusting any slang-bearing
-line.
+Something read wrong to you? That is an issue or a pull request;
+corrections land in the repo.
 
 ## License
 

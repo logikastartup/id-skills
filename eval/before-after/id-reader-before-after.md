@@ -54,3 +54,11 @@ All verdict JSONs: [`eval/verdicts/results.md`](../verdicts/results.md)
 [`wild-4-wikipedia-paste.md`](../verdicts/wild-4-wikipedia-paste.md),
 failure: [`wild-3-opener-family.md`](../verdicts/wild-3-opener-family.md)
 · input: [`wild-4-wikipedia-paste.md`](../samples/wild-4-wikipedia-paste.md)
+
+## Loop 10 — not re-measured
+
+Loop 10 (2026-12-08) re-ran the five writing skills under the blind
+A/B, with `id-reader` personas as the judges (25 fresh verdicts in
+[`loop10-arms.md`](../verdicts/loop10-arms.md)). It did not re-run the
+wild before/after above, so the 4-of-5 claim on this page is the loop-3
+record and is dated as such.

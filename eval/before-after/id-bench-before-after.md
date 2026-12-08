@@ -50,3 +50,13 @@ instruction-language A/B (English-guided vs Indonesian-guided id-copy
 demo mapping: [`eval/verdicts/bench-demo.md`](../verdicts/bench-demo.md) ·
 all arms + all JSONs: [`loop5-arms.md`](../verdicts/loop5-arms.md) ·
 [`loop7-arms.md`](../verdicts/loop7-arms.md)
+
+## Loop 10 — the protocol on this repo's skills, again (2026-12-08)
+
+A third full run under this protocol: 25 fresh samples, 50 arms, 25
+fresh judges, per-sample randomized order recorded before judging,
+forced picks, no reruns. Aggregate **17/25** for the skill arm (copy
+5/5 · translate 4/5 · humanizer 2/5 · longform 1/5 · social 5/5) —
+directional, not statistics. Every loss is in the record with the
+judge's line. Receipt: [`loop10-results.md`](../verdicts/loop10-results.md) ·
+[`loop10-arms.md`](../verdicts/loop10-arms.md).

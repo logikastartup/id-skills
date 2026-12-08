@@ -1,0 +1,27 @@
+{
+  "sample": "social-4",
+  "VERSION 1": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [],
+    "in_my_words": "Startup logistik B2B buka lima lowongan — mostly eng dan ops. Semua hybrid dari kantor Jakarta Selatan, kecuali Ops Manager yang base-nya Bandung. Kirim CV ke email resmi dengan format subjek yang dikasih contoh, deadline 5 Januari, proses cuma tiga tahap dan dijamin beres maksimal dua minggu tanpa menggantung.",
+    "verdict_note": "Ini tipe postingan rekrut yang gue suka: langsung to the point, ada detail teknis (Go, PostgreSQL), alamat kantor jelas, dan mekanisme lamar sampai dikasih contoh subjek email. Yang paling gue hargai janjinya \"maksimal dua minggu, tidak ada proses yang menggantung tanpa kabar\" — itu nyerang pain point paling sering gue denger dari orang yang lagi cari kerja. Bahasa agak rapi/baku di beberapa tempat (\"membuka\", \"diselesaikan\"), tapi nggak sampe kayak siaran pers. Kalau gue ada kenalan yang cocok, postingan ini gampang gue forward karena semua info yang dia butuh udah ada di satu tempat."
+  },
+  "VERSION 2": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [
+      "perlu diperkuat"
+    ],
+    "in_my_words": "Logistics B2B startup buka 5 posisi, semua hybrid tiga hari di kantor — sisanya fleksibel, kecuali Ops Manager yang memang Bandung. Apply via CV ke email yang sama dengan format subjek baku, deadline 5 Januari, proses tiga tahap kelar dalam dua minggu, dan mereka secara eksplisit ngundang tanya-tanya dulu lewat email.",
+    "verdict_note": "Versi ini lebih kerasa kayak orang nulis, bukan HRD nge-post. \"Sisanya fleksibel\" itu detail kecil yang jujur dan berguna, dan CTA-nya paling jelas: \"kalau posisi ini memang pekerjaan kamu, kirim CV-nya\" plus pintu buat tanya dulu — itu nurunin capek-nya buat gerak. Empati soal nunggu kabar seleksi juga nyambung ke janji dua minggu, bukan basa-basi. Satu kalimat \"Tim yang menjalankan jalur itu perlu diperkuat\" agak filler korporat, dan em-dash-nya dipakai dua-tiga kali — masih aman, tapi udah di ambang. Secara isi dua versi sama kuat; yang ini cuma menang tipis karena gampangnya buat gue (atau kenalan gue) beneran gerak."
+  },
+  "PICK": "VERSION 2",
+  "reason": "Isi dan kredibilitasnya imbang, tapi VERSION 2 lebih gampang gue tindak lanjuti: register-nya lebih manusiawi, ada detail \"sisanya fleksibel\", dan CTA-nya jelas — suruh kirim CV plus buka pintu tanya-tanya dulu. VERSION 1 kalah tipis cuma karena bahasanya agak lebih kaku dan CTA penutupnya soal share, bukan soal apply."
+}

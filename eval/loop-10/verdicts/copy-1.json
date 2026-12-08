@@ -1,0 +1,25 @@
+{
+  "sample": "copy-1",
+  "VERSION 1": {
+    "persona": "shopee-ibu",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["Stok terbatas"],
+    "in_my_words": "Vacuum tanpa kabel Rp275rb, garansi resmi 6 bulan, gratis ongkir. Dibuat biar nggak perlu deket colokan pas mau bersihin rumah. Kalau ragu bisa chat dulu, kalau udah yakin langsung checkout.",
+    "verdict_note": "Ini kebaca sampai habis. Dua baris pertamanya nyambung banget sama hidup gue — bener, yang bikin males vakum itu kabelnya, bukan debunya. Harga, garansi, gratis ongkir langsung keliatan rapi, nggak perlu nyari-nyari. Yang bikin makin yakin justru kalimat terakhirnya: boleh chat dulu kalau mau tanya-tanya, jadi nggak terasa maksa. 'Stok terbatas' sih biasa aja, semua toko nulis gitu, tapi karena nggak dilebih-lebihin ya gue lewatin. Kalau ada sisa budget bulan ini, gue checkout."
+  },
+  "VERSION 2": {
+    "persona": "shopee-ibu",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["Stok terbatas", "checkout sekarang sebelum kehabisan!"],
+    "in_my_words": "Vacuum tanpa kabel yang ringan, tinggal ambil terus pake. Rp275rb udah termasuk garansi 6 bulan plus gratis ongkir. Paling kepake buat sofa, kasur, sama sudut-sudut rumah, abis dipake tinggal kosongin kotak debunya.",
+    "verdict_note": "Bahasanya santai, kayak denger temen cerita, dan info pentingnya lengkap: harga, garansi, ongkir. Tapi harganya nyempil di tengah paragraf, jadi gue harus baca dulu baru nemu angkanya — buat gue yang baca sambil nungguin anak, agak lelah. Penutupnya 'checkout sekarang sebelum kehabisan!' juga terasa maksa dikit, dan nggak ada tawaran chat dulu. Tetep kebayang mau beli sih, tapi format yang gampang discan yang lebih bikin cepet putus."
+  },
+  "PICK": "VERSION 1",
+  "reason": "Versi 1 gampang discan: harga, garansi, dan gratis ongkir keliatan langsung dalam bentuk poin, dan ajakannya santai karena boleh chat dulu. Versi 2 tetap natural dan infonya lengkap, tapi harganya nyempil di tengah paragraf dan penutupnya lebih maksa, jadi buat pembaca yang skim versi 1 lebih cepat bikin putus."
+}

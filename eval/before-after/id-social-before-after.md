@@ -63,3 +63,19 @@ all JSONs, both rounds: [`loop5-arms.md`](../verdicts/loop5-arms.md) ·
 [`loop7-arms.md`](../verdicts/loop7-arms.md) · records:
 [`social-ab.md`](../verdicts/social-ab.md) · briefs:
 [`social-1.md`](../samples/social-1.md)–[`social-5.md`](../samples/social-5.md)
+
+## Loop 10 — re-measured on fresh samples (2026-12-08)
+
+**5/5.** Five new briefs: two TikTok scripts, two LinkedIn posts, one
+Facebook post.
+
+Social-2, a TikTok script for a study app before exams. **Without:**
+Komen 'PAS' sekarang, sementara jadwal belajarnya belum ngejar deadline.
+**With:** the hook Besok PAS, baru buka buku malam ini? and a
+one-word comment ask. The tiktok-viewer judge:
+Version 1 gets to the point faster and ends clean with a one-word comment ask.
+
+Social-5, a neighbourhood bakery's hamper post. **Without:**
+Perlu kami sampaikan juga: produksinya kami batasi hanya 120 hamper.
+The fb-user judge: cerita pembukanya berasa dikarang dan 'Perlu kami sampaikan juga' nadanya kayak pengumuman kantor.
+Full arms, verdicts and the order used: [`loop10-arms.md`](../verdicts/loop10-arms.md) · table: [`loop10-results.md`](../verdicts/loop10-results.md).

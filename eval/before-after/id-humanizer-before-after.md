@@ -58,3 +58,24 @@ yang ditulis, bukan diterjemahkan."* Full arms + JSONs both rounds:
 [`humanize-ab.md`](../verdicts/humanize-ab.md) ·
 [`loop7-arms.md`](../verdicts/loop7-arms.md) · inputs:
 [`humanize-1.md`](../samples/humanize-1.md)–[`5.md`](../samples/humanize-5.md)
+
+## Loop 10 — re-measured on fresh samples (2026-12-08)
+
+**2/5.** Five new inputs (a school pickup notice, a cooperative's report
+cover note, a clinic reminder, HR meeting notes, a water-maintenance
+notice). A step back from loop 7's 3/3, recorded as found.
+
+The wins kept the writer's aside in the writer's shape. Humanizer-1,
+the school notice: (Bu, helm anaknya jangan lupa dibawa ya. Pak Hendra di pos sudah dua kali nyimpen helm titipan karena raknya penuh.)
+The wa-buyer judge: catatan helmnya yang ditulis dalam kurung kayak afterthought beneran terasa manusia.
+
+The three losses share one shape — the rewrite reads reorganized rather
+than re-voiced:
+
+- humanizer-2: Versi 2 infonya sama dan lengkap, tapi dingin kayak pengumuman mading, dan sisi manusiawinya kelihatan disisipkan.
+- humanizer-3: V1's parenthetical Sekali lagi stumbles with no earlier mention to refer to.
+- humanizer-4: the skill arm compressed a date range into 31 Desember 2026-1 Januari 2027 — V2 kehilangan kejelasan di range tanggal dan strukturnya kerasa direstrukturisasi secara mekanis.
+
+Findings, open: a human aside should not move into a labelled aside, a
+compressed fact must stay readable, and restructuring is not the job.
+Full arms, verdicts and the order used: [`loop10-arms.md`](../verdicts/loop10-arms.md) · table: [`loop10-results.md`](../verdicts/loop10-results.md).

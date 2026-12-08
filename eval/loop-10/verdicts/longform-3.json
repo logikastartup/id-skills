@@ -1,0 +1,25 @@
+{
+  "sample": "longform-3",
+  "VERSION 1": {
+    "persona": "shopee-ibu",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["bukan vonis", "dengan cara paling ironis"],
+    "in_my_words": "Toko sepeda bilang: jangan beli sepeda anak yang kebesaran biar awet, malah bikin anak takut. Yang penting kakinya nyampe tanah pas duduk di sadel. Harganya 750rb sampai 1,5 juta, fitting gratis di 5 cabang, servis gratis 6 bulan, dan disuruh bawa anaknya langsung.",
+    "verdict_note": "Awalnya kira ini blog toko biasa, tapi cerita awalnya bikin aku lanjut baca. Poin utamanya jelas banget: jangan kebesaran, kaki harus menapak tanah. Harga disebut langsung, fitting gratis, servis 6 bulan — ini yang bikin aku percaya, nggak ada yang disembunyiin. Cuma paragrafnya panjang-panjang, bagian tengah aku skim aja. Ada dikit kata-kata yang terasa kayak tulisan copywriter (bukan vonis, ironis), tapi nggak sampai jadi ragu. Kalau lagi nyari sepeda buat anak, aku mau bawa dia ke tokonya."
+  },
+  "VERSION 2": {
+    "persona": "shopee-ibu",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["dua kali lipat kewalahan untuk anakmu", "cepat menjelma kapok"],
+    "in_my_words": "Orang tua yang pernah ngajarin anaknya naik sepeda cerita sendiri: ukurannya harus pas, kaki anak nyampe tanah, sepeda jangan kebesaran dan jangan keberat. Dia jujur yang murah udah cukup buat belajar. Ada tips roda bantu juga. Fitting gratis di 5 cabang, servis 6 bulan pertama gratis, datang bareng anaknya, nggak dipaksa beli.",
+    "verdict_note": "Ini rasanya kayak dibacaan teman sesama ibu, bukan iklan toko. Yang bikin aku paling percaya: dia bilang terus terang yang harga bawah udah cukup buat sepeda pertama — biasanya penjual ya dong ngejar yang mahal. Tips berat sepeda sama soal roda bantu berguna banget, aku bisa pakai walau akhirnya beli di tempat lain. Dikit risih sih dipanggil 'kalian' sama penjual, enakan 'Kak' atau 'kamu', tapi nggak sampai bikin batal. Dan 'tidak ada paksaan beli' itu yang bikin aku berani datang."
+  },
+  "PICK": "VERSION 2",
+  "reason": "VERSION 2 reads like a fellow parent sharing experience, not a store blog — it honestly says the cheap option is enough and adds practical tips (bike weight, training wheels) that help even before visiting. VERSION 1 is also clean and trustworthy, but its brand voice and longer paragraphs skim past faster, so I'd act on VERSION 2."
+}

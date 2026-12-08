@@ -1,0 +1,25 @@
+{
+  "sample": "humanizer-2",
+  "VERSION 1": {
+    "persona": "fb-user",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["satu kabar kecil yang menyenangkan"],
+    "in_my_words": "Laporan keuangan Juli-September sudah selesai dan sudah diperiksa pengawas. Kas ada Rp47,85 juta, untung triwulan Rp3,2 juta. Yang mau lihat rincian bisa ke kantor, atau tanya langsung ke Sari sekretaris. Sabtu 20 Desember ada rapat anggota di balai desa, dimohon datang. Oh, kopi sisa rapat tahun lalu masih ada tiga kaleng, jadi Desember tidak perlu belanja kopi.",
+    "verdict_note": "Ini kerasa kayak ditulis ketua koperasi yang beneran kenal anggotanya. Angkanya jelas, ada nama sekretarisnya, ada nomor HP — berarti kalau aku mau nanya, tinggal hubungi, nggak perlu nebak-nebak. Bahasanya sopan tapi hangat, 'Mohon hadir ya' itu bikin merasa diajak, bukan disuruh. Kalimat kopi di akhir agak kurang cocok untuk surat resmi sih, 'satu kabar kecil yang menyenangkan' itu rasanya dibikin-bikin dikit, tapi justru totalnya bikin yakin ada manusia di baliknya, bukan cuma cetakan. Aku bakal simpan nomornya Sari dan ingat tanggal 20 Desember."
+  },
+  "VERSION 2": {
+    "persona": "fb-user",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["(Oh ya, kopi sisa rapat tahun lalu"],
+    "in_my_words": "Pengumuman resmi: laporan keuangan periode Juli-September sudah diserahkan ke pengawas, saldo kas Rp47,85 juta, surplus Rp3,2 juta. Rinciannya bisa dilihat di kantor koperasi, atau hubungi sekretaris. Rapat anggota 20 Desember di balai desa. Catatan kecil: kopi sisa rapat lalu masih ada tiga kaleng, tidak perlu belanja kopi.",
+    "verdict_note": "Semua informasi ada dan jelas, angkanya sama persis, tidak ada yang nyeleneh. Tapi rasanya seperti pengumuman yang ditempel di papan mading — resmi, rapi, tapi dingin. 'Kami' terus, dan tidak ada ajakan hadir sama sekali, jadi rapatnya rasanya kabar saja, bukan undangan. Yang kopi malah dikurung dalam tanda kurung, seperti catatan yang lupa dihapus — kelihatan disisipkan supaya terasa manusiawi, dan itu justru kelihatan. Tidak salah sih, tapi kalau dapat yang ini aku cuma baca lewat, nodulin di kepala, tidak akan repot menelepon siapa-siapa."
+  },
+  "PICK": "VERSION 1",
+  "reason": "Versi 1 kerasa ditulis orang yang kenal anggotanya — ada ajakan hadir dan nama plus nomor yang bisa ditanya langsung, jadi aku gerak. Versi 2 infonya sama dan lengkap, tapi dingin kayak pengumuman mading, dan sisi manusiawinya kelihatan disisipkan."
+}

@@ -1,0 +1,102 @@
+{
+  "copy-1": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "copy-2": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "copy-3": {
+    "v1": "A",
+    "coin": "crypto.randomInt(2)"
+  },
+  "copy-4": {
+    "v1": "A",
+    "coin": "crypto.randomInt(2)"
+  },
+  "copy-5": {
+    "v1": "A",
+    "coin": "crypto.randomInt(2)"
+  },
+  "translate-1": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "translate-2": {
+    "v1": "A",
+    "coin": "crypto.randomInt(2)"
+  },
+  "translate-3": {
+    "v1": "A",
+    "coin": "crypto.randomInt(2)"
+  },
+  "translate-4": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "translate-5": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "humanizer-1": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "humanizer-2": {
+    "v1": "A",
+    "coin": "crypto.randomInt(2)"
+  },
+  "humanizer-3": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "humanizer-4": {
+    "v1": "A",
+    "coin": "crypto.randomInt(2)"
+  },
+  "humanizer-5": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "longform-1": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "longform-2": {
+    "v1": "A",
+    "coin": "crypto.randomInt(2)"
+  },
+  "longform-3": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "longform-4": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "longform-5": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "social-1": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "social-2": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  },
+  "social-3": {
+    "v1": "A",
+    "coin": "crypto.randomInt(2)"
+  },
+  "social-4": {
+    "v1": "A",
+    "coin": "crypto.randomInt(2)"
+  },
+  "social-5": {
+    "v1": "B",
+    "coin": "crypto.randomInt(2)"
+  }
+}

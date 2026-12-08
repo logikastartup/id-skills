@@ -1,0 +1,25 @@
+{
+  "sample": "social-5",
+  "VERSION 1": {
+    "persona": "fb-user",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [],
+    "in_my_words": "Toko roti di Kaliurang buka pre-order hamper Ramadan: nastar, kacang mentega, kurma, 165 ribu, cuma 120, pesen tinggal tulis HAMPER di komentar atau chat WA.",
+    "verdict_note": "Ini kayak ditawari tetangga yang jualan roti, bukan iklan. Alamat, isi, harga, tanggal, cara bayar — semua dijawab duluan, jadi saya nggak perlu nanya-nanya dulu. Yang paling bikin saya percaya: 'Ada yang mau ditanyakan dulu, silakan tulis di komentar — kami jawab pelan-pelan di sana.' Itu tanda penjualnya sabar, bukan mau cepat closing terus menghilang. Batasan 120 juga dikasih alasan manusiawi, dikerjakan dengan tenang, jadi nggak berasa trik 'stok terbatas!!!'. Emoji 🙏 satu saja, sopan. Saya baca sampai habis dan sudah mau tulis HAMPER di komentar."
+  },
+  "VERSION 2": {
+    "persona": "fb-user",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": "Perlu kami sampaikan juga: produksinya kami batasi hanya 120 hamper.",
+    "cheese_flags": ["Dari cerita-cerita seperti itu", "Perlu kami sampaikan juga"],
+    "in_my_words": "Ada pelanggan lama cerita soal hantaran buat pengajian, terus toko roti ini nawarin hamper Ramadan 165 ribu isi nastar, kacang mentega, kurma, stok 120, pesen lewat komentar atau WA.",
+    "verdict_note": "Pembuka ceritanya manis, tapi terasa dikarang dikit — pelanggan lama ngomongnya pas di kasir, terus 'dari cerita-cerita seperti itu' padahal baru satu cerita. Nada saya berubah pas sampai 'Perlu kami sampaikan juga:' — itu kayak pengumuman instansi, bukan orang bercerita, dan batas 120-nya nggak dikasih alasan jadi berasa trik kelangkaan biasa. Untung detail praktisnya lengkap: alamat, harga, tanggal, ongkir, cara bayar, semua jelas. Jadi tetap bisa saya percaya dan saya pesan, cuma rasanya kurang hangat — kayak postingan yang ditulis untuk diperlihatkan, bukan bercerita."
+  },
+  "PICK": "VERSION 1",
+  "reason": "Versi 1 menjawab semua pertanyaan duluan dan dijanjikan dijawab pelan-pelan di komentar, persis cara saya percaya sama penjual — tinggal tulis HAMPER. Versi 2 detailnya lengkap juga, tapi cerita pembukanya berasa dikarang dan 'Perlu kami sampaikan juga' nadanya kayak pengumuman kantor."
+}

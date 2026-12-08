@@ -1,0 +1,25 @@
+{
+  "sample": "humanizer-3",
+  "VERSION 1": {
+    "persona": "shopee-ibu",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["Sekali lagi"],
+    "in_my_words": "Klinik ngabarin jadwal kontrol si kecil: Jumat 12 Desember jam 10 pagi di Klinik Sehat Bersama bareng dr. Anindya, jangan lupa bawa hasil lab dari 28 November, dan kalau mau pindah jadwal kabari sebelum Kamis. Ada catatan manis soal boneka kelinci yang bikin aku senyum.",
+    "verdict_note": "Jujur ini udah enak dibaca, semua yang aku butuh ada: tanggal, jam, alamat, nama dokter, sampai deadline pindah jadwal. Nggak bertele-tele, cocok buat aku yang baca sambil nunggu anak selesai. Catatan boneka kelincinya bikin aku senyum, itu yang bikin kliniknya terasa manusia bukan mesin. Cuma tulisan Sekali lagi di dalam kurung itu bikin aku mikir sebentar, sekali lagi yang mana? Di pesan ini kan belum ada yang nyebut bonekanya, kayak ada potongan chat sebelumnya yang hilang. Kecil sih, tapi kepenasaran juga. Sisanya aman, langsung bisa aku catat di kalender."
+  },
+  "VERSION 2": {
+    "persona": "shopee-ibu",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [],
+    "in_my_words": "Admin klinik memperkenalkan diri dulu baru ngomong, ingatin jadwal kontrol Jumat 12 Desember jam 10, minta bawa hasil lab biar dokter bisa langsung bandingkan, dan bilang kalau jamnya kurang pas mereka yang bantu atur ulang. Penutupnya manis: boneka kelinci si kecil boleh dibawa.",
+    "verdict_note": "Ini kayak beneran dikirim admin klinik dari HP dia: kenalan dulu, baru bahas jadwal. Buat aku yang pertama dapat chat dari nomor tak dikenal soal anak, itu penting, langsung kejawab oh ini dari Klinik Sehat Bersama. Alasan bawa hasil lab juga dijelasin, biar dokter bisa bandingkan, dan kalau jamnya nggak pas mereka yang bantu atur ulang, jelas banget langkahku selanjutnya. Bagian oh satu lagi soal boneka kelinci itu natural banget, persis gaya orang nambahin cerita di ujung chat. Sedikit lebih panjang dari versi lainnya dan nama klinik ke Sehat Bersama dua kali dalam satu kalimat, tapi nggak mengganggu. Kalau dua-duanya masuk inbox aku, yang ini yang lebih bikin aku yakin dan cepat bales."
+  },
+  "PICK": "VERSION 2",
+  "reason": "Both are clear and actionable, but V2 reads like a real clinic admin texting me: she introduces herself first, explains why the lab results matter, and offers to reschedule, while V1's parenthetical Sekali lagi stumbles with no earlier mention to refer to. Close, but V2 wins on trust and naturalness."
+}

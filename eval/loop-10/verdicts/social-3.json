@@ -1,0 +1,25 @@
+{
+  "sample": "social-3",
+  "VERSION 1": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["300 berbanding 9", "menutup buku Rangkaian dengan catatan yang bisa saya baca ulang"],
+    "in_my_words": "Founder menutup marketplace wedding pertamanya di umur 11 bulan, dana sendiri tanpa investor. 300 vendor daftar tapi cuma 9 transaksi selesai di bulan terakhir. Pelajarannya: dengarkan yang membayar (mempelai, bukan vendor yang antusias), pasang satu metrik utama sejak minggu pertama, dan kenali kapan angka kecil itu sinyal modelnya belum jalan, bukan sinyal buat lebih sabar.",
+    "verdict_note": "Post-mortem yang jujur dan spesifik — angka nyata, tanpa buzzword, tiga pelajarannya lengkap dan bisa dicuri, apalagi soal satu metrik dari minggu pertama. Tapi beberapa pilihan kata keras-kena: '300 berbanding 9' bunyinya kayak karangan resmi, dan penutup 'menutup buku... dengan catatan yang bisa saya baca ulang' terlalu dihias, kayak ditulis biar kelihatan bijak. Mepet, tapi tetap saya save."
+  },
+  "VERSION 2": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["Angka 9 bicara lebih jujur", "Sembilan transaksi per bulan sudah cukup bicara", "menunggu momentum yang tidak pernah datang"],
+    "in_my_words": "Founder menutup sendiri produk pertamanya — marketplace wedding, 11 bulan, modal sendiri. Confession-nya: 11 bulan dia lebih percaya angka pendaftar yang naik tiap minggu daripada angka 9 transaksi, dan sadarnya telat. Pelajarannya: pendaftar antusias bukan permintaan, satu metrik utama dipasang hari pertama, dan 9 transaksi per bulan sudah jawaban, bukan momentum yang perlu ditunggu.",
+    "verdict_note": "Ini lebih kerasa kayak orang ngomong, bukan nulis esai. Baris 'saya lebih percaya angka 300 karena naik hampir tiap minggu... saya mendengarnya terlambat' cuma bisa ditulis orang yang beneran ngalamin — itu yang bikin saya percaya. 'Antusias pendaftar bukan permintaan' langsung ke-screenshot. Minusnya metafora angka-yang-bicara dipakai dua kali kayak gaya-gayaan, dan beberapa frasa agak loyo tata bahasanya. Tetap versi ini yang saya repost."
+  },
+  "PICK": "VERSION 2",
+  "reason": "Keduanya jujur dan spesifik, tapi V2 kerasa lebih seperti manusia nulis cepat — confession soal lebih percaya angka 300 itu kredibilitas yang nggak bisa dipalsukan — sementara V1 sedikit lebih 'ditulis untuk mengajar' dengan pilihan kata formal ('berbanding') dan penutup yang terlalu dihias."
+}

@@ -1,263 +1,230 @@
+<div align="center">
+
 # id-skills
 
-[Baca versi bahasa Inggris](README.md)
+**Skill agent yang bikin AI menulis bahasa Indonesia seperti orang, bukan seperti buku pelajaran.**
 
-Kumpulan skill agent untuk pasar Indonesia: copy yang terasa seperti
-ditulis manusia, dinilai langsung oleh pembaca yang memang bakal
-melihatnya.
+Tujuh skill untuk Claude Code dan agent apa pun yang punya folder skill:
+copy pemasaran, terjemahan, artikel panjang, konten media sosial,
+merapikan teks yang sudah ada, plus tes buta yang menjaga semuanya jujur.
 
-LLM global kalau menulis bahasa Indonesia aksennya gampang dikenali,
-sebut saja *bahasa Indonesia ala AI*: bahasa baku yang kaku seperti
-buku pelajaran, metafora yang diterjemahkan mentah-mentah dari bahasa
-Inggris, kalimat yang lebay, dan buta register (Anda dipakai padahal
-pembaca seharusnya disapa Kak). Dua skill di repo ini menanganinya
-dari dua sisi:
+[![skill: 7](https://img.shields.io/badge/skills-7-4c1d95)](#daftar-skill)
+[![tes buta: 17/25](https://img.shields.io/badge/blind%20A%2FB-17%2F25%20skill%20picks-1f6feb)](#hasil-eval)
+[![diperbarui](https://img.shields.io/badge/results-2026--12--08-2da44e)](eval/verdicts/loop10-results.md)
+[![lisensi: MIT](https://img.shields.io/badge/license-MIT-8b949e)](LICENSE)
 
-- **`id-copy`** — menulis dan memperbaiki copy pemasaran bahasa
-  Indonesia. Skill-nya mewajibkan kamu memilih register dan
-  menyatakannya secara eksplisit sebelum mulai menulis. Draf lalu
-  diperiksa dengan daftar tell yang terdokumentasi, mengikuti aturan
-  code-switch (kata mana yang tetap bahasa Inggris — dicek ke KBBI atau
-  diberi penanda sumbernya), plus norma tiap platform.
-- **`id-reader`** — agent persona LLM berperan sebagai pembaca
-  Indonesia tertentu (pemburu diskon marketplace, pembaca LinkedIn kalangan startup,
-  pembeli di grup WhatsApp), membaca copy-nya, lalu mengeluarkan verdict
-  terstruktur. Pembaca menilai dari rasanya, bukan dari daftar tell —
-  dua skill ini sengaja tidak memakai checklist yang sama (satu
-  penulis membangun keduanya, apa yang dicakup dan apa yang tidak
-  dijelaskan di catatan jujur soal A/B).
+[English](README.md) · **Bahasa Indonesia**
 
-Skill ekspansi (2026-10-31 — empat di antaranya dengan A/B buta lima
-sampel lintas loop 5+7, catatan hasil lengkapnya di `eval/verdicts/`):
+</div>
 
-- **`id-translate`** — EN→ID yang terasa ditulis orisinal dari nol: buku
-  paritas (klaim, angka, dan keraguan tidak boleh melenceng) plus bank
-  transformasi pembunuh kalque dan struktur bahasa Inggris yang ikut
-  kebawa.
-- **`id-longform`** — artikel dan newsletter: angle dinyatakan,
-  tiap bagian satu gerakan, plus daftar larangan pola perancah AI
-  yang terdokumentasi.
-- **`id-humanizer`** — bersihkan teks Indonesia apa pun dari lapisan
-  mesin tanpa menghapus penulisnya, tiap perubahan dicatat. Register
-  dideteksi, bukan dipilih.
-- **`id-social`** — script TikTok, post LinkedIn dan Facebook: satu
-  komponen per platform, slang selalu bertanggal, register per
-  platform.
-- **`id-bench`** — A/B buta persona untuk varian teks apa pun:
-  disiplin evaluasi repo ini, dijadikan produk.
+## Masalahnya
 
-## Kenapa layak dipercaya
+Minta model AI umum menulis bahasa Indonesia, hasilnya punya aksen yang
+gampang dikenali: baku kaku seperti buku pelajaran, gaya bahasa Inggris
+yang dibawa mentah-mentah, semangat berlebihan, dan "Anda" di tempat yang
+seharusnya "Kak". Pembeli sadar dalam satu baris. Ini pasangan asli dari
+eval, model yang sama untuk keduanya:
 
-- **Sumbernya ikut terbawa** — entri KBBI yang dicek langsung,
-  kampanye brand yang nyata, kumpulan template yang terdokumentasi,
-  status slang beserta tanggalnya. Yang tidak bersumber ditandai apa
-  adanya (`pattern-level` = pola hasil observasi, `[inf]` = inferensi),
-  tidak pernah diam-diam.
-- **`eval/` ikut dikirim** — sampel "bahasa Indonesia ala AI", sebagian
-  dari lapangan, sebagian dibuat ulang dengan prompt yang bisa
-  direproduksi. Sampel-sampel itu ditulis ulang memakai `id-copy`, lalu
-  dibaca ulang oleh persona sebelum dan sesudahnya — termasuk satu
-  kegagalan jujur yang sengaja dipertahankan.
-- **A/B buta** — model yang sama menulis ulang sampel uji (sampel yang
-  tidak disentuh saat skill dibangun), sekali dengan skill, sekali
-  tanpa skill. Pembaca persona tidak diberi tahu versi mana hasil
-  skill, dan urutan bacaannya diacak. Hasilnya: dua dari dua pembaca
-  memilih versi hasil skill
-  ([`eval/verdicts/ab-test.md`](eval/verdicts/ab-test.md)). Ingin
-  mencoba sendiri? Resepnya ada di [`eval/run.md`](eval/run.md).
+| Tanpa skill | Dengan `id-copy` |
+|---|---|
+| "Kuota terbatas, siapa cepat dia dapat. Yuk amankan slotnya sekarang, Kak!" | "Halo Kak 😊 Dapur Tante Yuli buka pre-order paket makan siang mingguan nih." … "Mau ikutan minggu depan? Balas pesan ini aja." |
 
-Dua skill ini membuat hasil copy makin tajam. Keduanya bukan pengganti
-telinga penutur asli — setiap output `id-copy` menyertakan pengingat:
-serahkan dulu dibaca penutur asli sebelum dipublikasikan.
+Pembaca yang menilainya, berperan sebagai pembeli WhatsApp: *"VERSION 2
+reads like a real person chatting on WhatsApp — short, particles, price and
+deadline stated, and an easy question to reply to"*.
 
-## Hasil
+## Daftar skill
 
-Model yang sama di kedua lengan — satu-satunya beda: pakai skill atau
-tidak. Hakim persona baru, buta label, urutan diacak, wajib memilih,
-tanpa rerun. Skor dulu, baru rasakan teksnya: tiap skill punya berkas
-before/after di [`eval/before-after/`](eval/before-after) yang
-mengutip keluaran aslinya. (n=5 per skill lintas ronde evaluasi — ini sekadar petunjuk arah,
-bukan statistik.)
+**Skill** itu folder kecil berisi instruksi yang dibuka agent hanya saat
+tugasnya memang butuh. Di repo ini, tiap skill terdiri dari satu router
+pendek plus beberapa file komponen.
 
-Para hakimnya adalah agent persona LLM — agent baru, model dasar yang
-sama, memerankan personanya — bukan pembaca manusia. Anggap setiap
-skor sebagai bukti soal teksnya, bukan riset preferensi manusia.
+| Skill | Dipakai saat kamu butuh… | Tes buta |
+|---|---|---|
+| [`id-copy`](id-copy/SKILL.md) | Copy pemasaran Indonesia: halaman produk, caption, broadcast chat | **5/5** |
+| [`id-social`](id-social/SKILL.md) | Script TikTok, post LinkedIn, post Facebook | **5/5** |
+| [`id-translate`](id-translate/SKILL.md) | Inggris → Indonesia yang terasa ditulis, bukan hasil terjemahan | **4/5** |
+| [`id-humanizer`](id-humanizer/SKILL.md) | Teks Indonesia kaku dan mesin dibuat manusiawi, suara penulisnya tetap | **2/5** |
+| [`id-longform`](id-longform/SKILL.md) | Artikel dan newsletter | **1/5** |
+| [`id-reader`](id-reader/SKILL.md) | Pendapat kedua: sejenis pembaca menilai tulisanmu | jadi juri yang lain |
+| [`id-bench`](id-bench/SKILL.md) | Tes buta sendiri atas dua versi teks atau lebih | menjalankan tesnya |
 
-### id-copy · 5/5
+Angka itu berasal dari eval lengkap terbaru, dijalankan 2026-12-08.
+Sampelnya sedikit dan dua skill nilainya jelek. Detailnya di bawah, yang
+kalah ikut dicatat.
 
-> **Tanpa skill:** "Ada kabar baik buat hari ini: tas wanita premium
-> koleksi terbaru lagi diskon spesial! … siapa cepat dia dapat ya,
-> Kak!"
->
-> **Dengan skill:** "Lagi ada promo tas hari ini... kualitas premium
-> tapi harganya bikin kaget (yang enak). Stoknya beneran dikit, makanya
-> jangan lama-lama! … Mau langsung order atau lihat katalog dulu?"
+## Hasil eval
 
-Hakim buta (wa-buyer) soal versi pertama: *"the broadcast I delete…
-Nobody who ends a message like that has ever sent me a resi. Mute."* Soal
-versi kedua: *"a question I can answer in three words…"* Pada evaluasi sampel liar yang lebih awal, empat dari lima berubah
-total setelah ditulis ulang, satu kegagalan dipertahankan apa adanya.
+**Cara tesnya.** Model yang sama menulis tiap sampel dua kali: sekali
+dengan instruksi biasa tanpa skill, sekali dengan skill yang dibuka. Lalu
+seorang "pembaca" baru, yaitu agent yang memerankan seorang pembaca
+Indonesia tertentu, misalnya ibu pembelanja marketplace atau developer,
+melihat kedua versi dengan label netral. Urutannya diacak per sampel, dan
+pembaca wajib memilih satu. Pembaca tidak tahu versi mana yang memakai
+skill.
+
+| Skill | Pembaca memilih versi skill | Kalah di mana |
+|---|---|---|
+| id-copy | 5 dari 5 | — |
+| id-social | 5 dari 5 | — |
+| id-translate | 4 dari 5 | placeholder template masih bahasa Inggris |
+| id-humanizer | 2 dari 5 | teksnya rapi, tapi suaranya terdengar dibuat-buat |
+| id-longform | 1 dari 5 | pengumuman kejujuran, kalimat janggal, jalur aksi kabur |
+| **Total** | **17 dari 25** | |
+
+Tiap skill hanya lima sampel, jadi angka ini menunjukkan arah, bukan
+bukti. Para pembacanya agent AI yang memerankan tipe pembaca, bukan
+manusia. Semua hasil, semua verdict, dan urutan yang dipakai disimpan
+utuh: [`loop10-results.md`](eval/verdicts/loop10-results.md) ·
+[`loop10-arms.md`](eval/verdicts/loop10-arms.md).
+
+### id-copy — 5/5
+
+| Tanpa | Dengan |
+|---|---|
+| "Kuota terbatas, siapa cepat dia dapat. Yuk amankan slotnya sekarang, Kak!" | "Pre-order ditutup tiap Jumat ya, Kak. Mau ikutan minggu depan? Balas pesan ini aja." |
+
+Tekanannya pindah dari kuota rekaan ke tenggat Jumat yang sungguhan.
 → [`id-copy-before-after.md`](eval/before-after/id-copy-before-after.md)
 
-### id-translate · 3/5
+### id-social — 5/5
 
-> **Tanpa skill:** "Kunci API Anda ada di menu **Pengaturan →
-> Kunci**" — jalur menu di aplikasi berbahasa Inggris ikut
-> diterjemahkan. Kata hakim: *"You do not translate UI labels; that is
-> the one string I need to click…"*
->
-> **Dengan skill:** "*API key* kamu ada di **Settings → Keys**. Cukup
-> set sekali:" — jalur menunya tetap bisa diklik, register kamu, buku
-> paritas 7/7.
+Script TikTok 25 detik untuk aplikasi belajar jelang ujian.
 
-Kekalahannya aturan yang sama dari arah sebaliknya: skill
-mempertahankan jalur Inggris di aplikasi yang tampilannya bahasa
-Indonesia. Satu pelajaran dari dua sisi — jalur UI mengikuti bahasa
-tampilan aplikasi milik pembacanya (kini structures.md #21).
-→ [`id-translate-before-after.md`](eval/before-after/id-translate-before-after.md)
+| Tanpa | Dengan |
+|---|---|
+| "Komen 'PAS' sekarang, sementara jadwal belajarnya belum ngejar deadline." | "Besok PAS, baru buka buku malam ini?" |
 
-### id-longform · 4/5
-
-> **Tanpa skill:** esai — sapaan "Anda" dari awal sampai akhir,
-> titik koma dramatis di mana-mana. Kata hakim: *"I don't forward
-> consultant-voiced think pieces to the team channel."*
->
-> **Dengan skill:** "Jumat, jam 10.14. … Rp449.000. Padahal harga
-> promo Rp399.000 sudah berlaku sejak Kamis malam." Judul bagian
-> berupa pernyataan, ada bagian "Yang bisa kamu tulis hari ini". Kata
-> hakim: *"This is the one I paste into the team channel."*
-
-Kekalahannya pelajaran register: pembaca toko berusia 48 tahun membaca
-"kamu" di versi skill sebagai sapaan anak muda — *"kalau sales datang
-ke toko saya pasti bilang 'Pak'."* Usia audiens kini ikut menentukan
-pilihan register.
-→ [`id-longform-before-after.md`](eval/before-after/id-longform-before-after.md)
-
-### id-humanizer · 3/5 — 0/2, diperbaiki, lalu 3/3
-
-> **Masukan:** "…Demikian pengumuman ini kami sampaikan… atas
-> perhatian dan kerja sama para pengguna, kami ucapkan terima kasih."
->
-> **Lengan skill mempertahankan formulanya.** Kata pembaca buta: *"saya
-> seperti membaca surat dari kantor kelurahan… penutup surat resmi
-> yang distempel, bukan yang diucapkan orang."*
-
-Kedua sampel loop 5 dimenangkan lengan tanpa skill. Akarnya sama: penutup
-formula salah dikira sebagai voice penulis, padahal tell. Kini
-`voice.md` memutus **"Formulaic closers are tells, not voice."**
-Perbaikan ini lahir setelah A/B-nya selesai — mengukur ulang butuh
-sampel baru, sesuai aturan tanpa-rerun. Loop 7 membawa sampel
-barunya: **3/3 untuk lengan skill.** Perbaikinya, terukur.
-→ [`id-humanizer-before-after.md`](eval/before-after/id-humanizer-before-after.md)
-
-### id-social · 4/5
-
-> **Tanpa skill:** "Anak Jatim, stop scroll dulu." … "Tag temenmu yang
-> ngaku tahan pedes…" Kata hakim: *"kayak page Facebook zaman 2021."*
->
-> **Dengan skill:** kriuknya jadi pembuka — "Balado level tiga, asli
-> Bondowoso" di atas keripik yang dipatahkan tepat di depan lensa —
-> dan CTA yang bisa dijawab satu kata: "kamu tim level berapa?" Kata
-> hakim: *"itu bahasa TikTok, bukan bahasa iklan… saya langsung ketik
-> '3' di komen, nggak perlu mikir."*
-
-Kedua hakim loop 5 mengutip balik aturan platformnya. Slang
-bertanggal ditolak oleh aturan staleness. Kekalahan TikTok di loop 7
-menghasilkan aturan alasan CTA (sebutkan apa yang didapat pembaca
-dari menjawab), masuk ke tiktok.md di hari yang sama.
+Kata pembacanya: *"Version 1 gets to the point faster and ends clean with a
+one-word comment ask"*.
 → [`id-social-before-after.md`](eval/before-after/id-social-before-after.md)
 
-### id-reader · pihak yang menilai
+### id-translate — 4/5
 
-Mesin verdict di balik semua hasil di atas: seorang persona membaca
-satu kali sesuai perannya lalu menunjuk baris persis yang membuatnya
-berhenti. Pada tempelan FAQ AI: *"suasananya seperti dosen ngajar…
-Tidak ada angka, tidak ada bukti…"* → setelah ditulis ulang, persona
-yang sama: *"malam ini aku coba tanya menu seminggu."* Evaluasi sampel
-liar: 4 dari 5 berubah total, satu kegagalan dipertahankan.
-→ [`id-reader-before-after.md`](eval/before-after/id-reader-before-after.md)
+Dokumen quickstart API, dari Inggris ke Indonesia.
 
-### Eksperimen bahasa instruksi · ditanya dua kali, jawabannya berbeda
+| Tanpa | Dengan |
+|---|---|
+| "Pembayaran sandbox pertama Anda terdiri dari tiga langkah." | "Tiga langkah untuk charge sandbox pertama." |
 
-Pertanyaan yang membuka repo ini: kalau skill-nya ditulis dalam
-bahasa Indonesia, apakah bahasa Indonesianya ikut membaik? Loop 7
-membangun kembaran id-copy yang ditulis langsung dalam bahasa
-Indonesia (aturan dan sumber sama — bahasa instruksi menjadi
-satu-satunya variabelnya) lalu menguji buta melawan skill berbahasa
-Inggris: versi Indonesia 3/3, drafnya terbaca lebih santai
-(kolokial) di register yang sama —
-*"'Garing' bukan 'renyah'… 'tombol Beli Sekarang' itu emang tombol
-yang ada di Shopee — gak nyasar."* Loop 8 membangun kembaran skill
-kedua, id-humanizer, dan jawabannya berbalik: versi Inggris 2/3,
-dengan lengan versi Indonesia cenderung lebih formal — seorang
-hakim membaca maaf superlatif yang dipertahankan lengan itu
-sebagai *"Mohon maaf yang sebesar-besarnya — formula wajib surat
-pernyataan bank dan maskapai, bukan bahasa pemilik toko kue"*.
-Gabungan dua skill: 4/6 — efeknya nyata di copy, tidak di
-humanizer. Migrasi komponen tetap diparkir. Dua rekamannya terbit
-apa adanya, kalah termasuk.
-→ [`instrlang-ab.md`](eval/verdicts/instrlang-ab.md) ·
-[`instrlang-ab-2.md`](eval/verdicts/instrlang-ab-2.md)
+Developer yang membacanya: *"VERSION 2 baca seperti ditulis dev Indonesia
+asli"*. Satu kekalahannya jadi pelajaran sendiri: skill sudah menghangatkan
+nadanya, tapi masih menyisakan "Halo [First name]," di sebuah email. Pembaca
+yang waspada menganggapnya template massal.
+→ [`id-translate-before-after.md`](eval/before-after/id-translate-before-after.md)
 
-### id-bench · alat ujinya
+### id-humanizer — 2/5
 
-Disiplinnya dijadikan produk: hakim buta, urutan diacak dan dicatat,
-wajib memilih, catatan keraguan dipertahankan, semua lengan disimpan
-apa adanya. Bukti demonya adalah ronde evaluasi repo ini sendiri — agregat
-**19/25** lintas loop 3+5+7, tiap kekalahan dilacak sampai ke baris
-penyebabnya lalu diperbaiki di hari yang sama atau dicatat sebagai
-konsekuensi aturan yang memang sudah diketahui. Satu keraguan hakim
-yang terekam: *"Version
-1 is the better argument and Version 2 is the better conversation,
-and I buy from conversations…"*
-→ [`id-bench-before-after.md`](eval/before-after/id-bench-before-after.md)
+Yang berhasil: celoteh asli si penulis tetap dalam bentuk aslinya —
+*"(Bu, helm anaknya jangan lupa dibawa ya. Pak Hendra di pos sudah dua
+kali nyimpen helm titipan karena raknya penuh.)"*. Kata pembacanya: *"catatan
+helmnya … beneran terasa manusia"*.
 
-## Struktur
+Yang tidak berhasil: di tiga sampel, hasil tulisannya rapi, tapi suaranya
+terdengar dibuat-buat — *"Versi 2 infonya sama dan lengkap, tapi dingin kayak
+pengumuman mading, dan sisi manusiawinya kelihatan disisipkan."*
+→ [`id-humanizer-before-after.md`](eval/before-after/id-humanizer-before-after.md)
+
+### id-longform — 1/5
+
+Hasil terlemah, apa adanya. Versi tanpa skill lebih luwes dan lebih konkret
+soal langkah berikutnya. Versi skill mengumumkan kejujurannya sendiri —
+*"kami tidak akan membungkusnya dengan kata-kata manis"* — dan pembacanya
+menghitungnya: *"V2 leans on staged honesty twice"*.
+→ [`id-longform-before-after.md`](eval/before-after/id-longform-before-after.md)
+
+### id-reader dan id-bench
+
+`id-reader` adalah paruh juri: satu tipe pembaca membaca sekali, sesuai
+perannya, lalu menyebut baris persis yang bikin dia berhenti percaya. Pada
+set sampel liar pertama, 4 dari 5 teks berubah nilai setelah ditulis ulang.
+`id-bench` adalah disiplin yang sama dalam bentuk alat: label netral, urutan
+acak yang dicatat, pilihan wajib, semua disimpan.
+→ [`id-reader-before-after.md`](eval/before-after/id-reader-before-after.md) ·
+[`id-bench-before-after.md`](eval/before-after/id-bench-before-after.md)
+
+## Cara tes dijalankan
+
+1. **Dua versi, satu model.** Instruksi biasa melawan skill. Tidak ada
+   beda lain.
+2. **Buang catatan proses.** Catatan proses dan baris tag dari skill
+   dibuang, jadi yang dinilai teksnya saja.
+3. **Label netral.** Pembaca melihat "VERSION 1" dan "VERSION 2". Versi
+   mana yang mana diacak per sampel dan dicatat lebih dulu.
+4. **Satu pembaca baru per sampel.** Ia hanya melihat profil pembacanya
+   dan kedua versi, lalu wajib memilih satu walau rada seimbang.
+5. **Tidak ada ulangan.** Kalah itu temuan soal skill. Dicatat, bukan
+   diulang sampai menang.
+
+Prosedur lengkap: [`eval/run.md`](eval/run.md) ·
+[`id-bench/references/protocol.md`](id-bench/references/protocol.md)
+
+## Pasang
+
+Salin folder skill ke direktori skill milik agent-mu. Di Claude Code
+tempatnya `~/.claude/skills/` atau `.agents/skills/`. Agent lain punya
+folder sejenis.
+
+```bash
+git clone https://github.com/logikastartup/id-skills.git
+cp -r id-skills/id-copy id-skills/id-reader ~/.claude/skills/
+```
+
+- Tiap skill menulis bisa berdiri sendiri.
+- `id-bench` butuh profil pembaca dari `id-reader`. Salin keduanya.
+- File bersama adalah salinan yang versinya tercatat, dengan header
+  `copied-from:`. Untuk memperbarui, salin ulang. Jangan diedit langsung.
+- Sumbernya ikut: entri kamus KBBI, kampanye nyata, dan slang bertanggal
+  ditandai demikian. Yang tanpa sumber diberi label.
+
+## Ronde sebelumnya
+
+| Ronde | Tanggal | Yang ditanyakan | Hasil |
+|---|---|---|---|
+| Loop 3, 5, 7 | 2026-10-31 | Versi pertama kelima skill | 19/25 untuk skill |
+| Loop 7 | 2026-10-31 | Apakah skill berbahasa Indonesia lebih baik, untuk `id-copy`? | 3/3 ya |
+| Loop 8 | 2026-10-31 | Pertanyaan yang sama untuk `id-humanizer` | 2/3 tidak |
+| Loop 10 | 2026-12-08 | Skill hasil penyempurnaan, sampel baru | 17/25 |
+
+A/B buta pertama di loop 3 memenangkan versi skill dua dari dua. Soal
+bahasa instruksi dapat dua jawaban berbeda, jadi skill tetap ditulis dalam
+bahasa Inggris dan kedua catatannya diterbitkan:
+[`instrlang-ab.md`](eval/verdicts/instrlang-ab.md) ·
+[`instrlang-ab-2.md`](eval/verdicts/instrlang-ab-2.md). A/B sebelumnya:
+[`ab-test.md`](eval/verdicts/ab-test.md) ·
+[`loop7-arms.md`](eval/verdicts/loop7-arms.md) ·
+[`results.md`](eval/verdicts/results.md).
+
+## Isi repo
 
 ```
-id-copy/           skill untuk menulis (router tipis + 4 komponen)
-  references/      register · tells · codeswitch · platforms  ← dipakai ulang
-id-reader/         skill untuk verdict (protokol + personas/)
-id-translate/      EN→ID dengan buku paritas + bank transformasi
-id-longform/       artikel + newsletter (angle · gerakan · daftar larangan)
-id-humanizer/      bersihkan teks Indonesia apa pun (buku gaya penulis)
-id-social/         tiktok · linkedin · facebook, satu file per platform
-id-bench/          alat uji A/B buta (protokol + persona id-reader)
-eval/              sampel → rewrite → verdict → before/after
+id-copy/          copy pemasaran (router + register · tells · codeswitch · platforms)
+id-social/        tiktok · linkedin · facebook
+id-translate/     EN→ID dengan buku fakta + bank transformasi
+id-longform/      artikel dan newsletter (angle · moves · ban-list)
+id-humanizer/     bersihkan teks Indonesia apa pun (voice ledger)
+id-reader/        protokol verdict + 6 profil pembaca
+id-bench/         alat tes buta
+eval/             sampel → hasil → verdict → pameran sebelum/sesudah
+  loop-10/        run terbaru, dari awal sampai akhir
 ```
 
-Setiap komponen menangani satu topik dalam satu file, dimuat hanya
-saat dibutuhkan. Router SKILL.md ditulis dalam dua bahasa: setiap
-langkah
-berisi aturan dalam bahasa Inggris plus satu baris padanan bahasa
-Indonesia. Skill id-* berikutnya (misalnya riset iklan) cukup
-menyalin komponen yang sama lengkap dengan penanda versinya.
+## Status dan batasnya
 
-## Cara pakai
+Dibangun dan dieval mulai 2026-10-31 oleh Bobby Heykal
+([timai.id](https://timai.id)) dengan tooling agent. Gambaran saat ini:
 
-Salin folder skill ke direktori skill agent-mu (Claude Code:
-`~/.claude/skills/` atau `.agents/skills/`; agent lain: di mana pun
-skill diletakkan). `id-copy` bisa jalan sendiri. Untuk meminta verdict
-sebelum publikasi, pasangkan `id-reader` dengannya. Tiap skill ekspansi
-juga bisa jalan sendiri. `id-bench` butuh persona milik `id-reader`
-(salin kedua foldernya). Komponen bersama disalin utuh dengan penanda
-versinya (header `copied-from:`) — perbarui dengan menyalin ulang,
-jangan menyunting salinannya sampai bercabang.
+- **Kuat untuk copy pendek:** teks produk, broadcast chat, sosial media.
+- **Lemah untuk tulisan panjang:** empat dari lima artikel kalah dari model
+  biasa. Anggap `id-longform` masih percobaan.
+- **Menajamkan, bukan menggantikan telinga penutur asli.** Tiap hasil tetap
+  berpesan: serahkan ke pembaca Indonesia sebelum terbit.
+- **Slang cepat tua.** Cek tanggal di `codeswitch.md` sebelum percaya
+  baris apa pun yang memakai slang.
 
-## Status
-
-Kandidat v1 — dibangun dan dievaluasi 2026-10-31 oleh Bobby Heykal
-([timai.id](https://timai.id)) dengan bantuan agent. Pemeriksaan ala
-penutur asli untuk persona, contoh, dan seluruh teks Indonesia di repo
-ini berjalan lewat siklus gauntlet, bukan satu kali restu (loop 6,
-2026-10-31: panel kritikus berperan sebagai telinga penutur asli,
-memeriksa semua persona dan komponen skill loop-5, temuannya langsung
-diperbaiki — tetap
-telinga mesin, bukan telinga pemilik repo). Ada yang terasa janggal
-buat kamu? Buat issue atau PR, koreksinya masuk langsung ke repo. Slang
-cepat basi: cek tanggal di `codeswitch.md` sebelum memakai baris yang
-mengandung slang.
+Ada yang terasa janggal? Buat issue atau pull request. Koreksi masuk ke
+repo.
 
 ## Lisensi
 
-MIT — salin skill-nya, tulis bahasa Indonesia yang lebih enak dibaca.
+MIT — salin skill-nya, terbitkan bahasa Indonesia yang lebih baik.

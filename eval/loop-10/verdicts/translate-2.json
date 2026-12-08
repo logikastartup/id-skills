@@ -1,0 +1,30 @@
+{
+  "sample": "translate-2",
+  "VERSION 1": {
+    "persona": "fb-user",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [
+      "dibaca oleh orang sungguhan"
+    ],
+    "in_my_words": "Email dari aplikasi tabungan: akun saya udah jadi, tinggal tiga langkah — verifikasi KTP plus selfie, aktifin proteksi aplikasi, terus isi saldo minimal 20 ribu. Kalau ada yang error, update aplikasinya dulu, masih bandel ya balas email ini, dibaca manusia bukan bot.",
+    "verdict_note": "Ini sopan dan jelas, kayak email bank resmi yang biasa masuk inbox saya, dan buat urusan duit gitu justru saya mau. Semua langkah lengkap, bahkan dijelasin verifikasi bisa molor menjelang akhir bulan — detail gini yang bikin saya nggak panik pas KTP saya belum disetujui. Nama di subjek pun di-translate jadi [Nama depan], jadi tetap berasa lokal. Satu-satunya yang kaku itu 'dibaca oleh orang sungguhan' — orang Indonesia nggak ngomong gitu, biasanya ditulis 'dibaca manusia, bukan bot' — tapi itu selera, bukan bikin saya curiga. Saya bisa ikuti langkah-langkahnya tanpa mikir dua kali."
+  },
+  "VERSION 2": {
+    "persona": "fb-user",
+    "understood": true,
+    "trusted": false,
+    "would_act": false,
+    "lost_me_at": "Halo [First name],",
+    "cheese_flags": [
+      "[First name]",
+      "Orang sungguhan membaca setiap balasan"
+    ],
+    "in_my_words": "Email dari aplikasi nabung: akun saya udah aktif, tiga langkah — verifikasi KTP sama selfie, nyala-in proteksi aplikasi di menu keamanan, terus top up minimal 20 ribu. Ada masalah ya update aplikasinya dulu, masih bermasalah balas email ini, dibaca orang kok.",
+    "verdict_note": "Bahasa 'kamu'-nya sih enak, hangat kayak aplikasi jaman sekarang, dan 'HP baru' itu bener kata orang Indonesia. Tapi pas lihat '[First name]' saya langsung mencet shutter — namaku aja nggak diisi, berarti ini template massal yang nyasar ke inbox. Tiap hari di Facebook saya lihat postingan tipu-tipu yang kayak gini: kiriman templet, bahasa campur, nggak ada orangnya. 'Orang sungguhan membaca setiap balasan' pun kaku kayak hasil terjemahan, jadi malah kontras sama klaimnya. Sayang banget, isinya sebenarnya bagus dan jelas, tapi detail kecil gini yang bikin saya nggak berani lanjut verifikasi KTP lewat email yang berasa bot."
+  },
+  "PICK": "VERSION 1",
+  "reason": "VERSION 1 reads like a real Indonesian app email from start to finish — consistent polite register, even the name placeholder is localized — while VERSION 2's warm 'kamu' tone is undercut by the English '[First name]' placeholder, which to a scam-wary Facebook reader smells like a mass template."
+}

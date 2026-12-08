@@ -1,0 +1,25 @@
+{
+  "sample": "translate-4",
+  "VERSION 1": {
+    "persona": "shopee-ibu",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["foto yang kuat"],
+    "in_my_words": "Beli barang kurang cocok? Bisa retur 7 hari. Klik My Orders, foto dulu barang sama kotaknya sebelum dibungkus ulang, anter ke drop-off mana aja. Duit balik 3 hari kerja atau jadi voucher. Simpen resinya sampai duitnya masuk.",
+    "verdict_note": "Ini enak, kayak ditulis CS yang ngerti retur. 'Cara retur barang' — retur, itu kata saya sendiri. Langkahnya pendek-pendek jadi bisa diskim sambil nungguin anak. Angkanya jelas: 7 hari, 3 hari kerja, voucher. Yang paling saya suka 'Baju boleh dicoba untuk memastikan ukurannya, tapi dipakai sungguhan tidak boleh' — ini jawaban pertanyaan yang tiap beli baju saya pikirin. 'Nomor resi' juga, bukan 'tracking'. Cuma 'foto yang kuat' agak aneh, biasanya orang bilang foto yang jelas — tapi nggak bikin berhenti baca. Kalau ini muncul di help aplikasi, saya langsung tahu harus ngapain, nggak perlu chat CS."
+  },
+  "VERSION 2": {
+    "persona": "shopee-ibu",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": "labelnya masih terpasang; mencoba pakaian untuk melihat ukurannya boleh, memakainya sungguhan tidak",
+    "cheese_flags": ["foto yang kuat sebagai bukti", "sengketa", "masih berlanjut", "mengeskalasinya secara manual", "metode pembayaran asli Anda"],
+    "in_my_words": "Isinya sama aja: balikin barang 7 hari, foto dulu, anter ke drop-off mitra, refund 3 hari kerja atau voucher. Tapi bahasanya kayak surat bank, pakai Anda terus, ada kata sengketa sama titik koma. Tetap ngerti, cuma rasanya bukan yang nulis orang yang pernah retur.",
+    "verdict_note": "Semua angkanya ada kok, jadi saya tetap tahu langkahnya dan tetap percaya, nggak ada yang mencurigakan. Tapi bacanya lelet: 'Anda' dari awal sampai akhir bikin jarak, kayak pemberitahuan bank. Ada kalimat panjang sambung koma 'foto yang kuat sebagai bukti kalau terjadi sengketa menghemat waktu Anda berminggu-minggu' yang harus saya baca dua kali, dan pas ketemu titik koma — 'labelnya masih terpasang; mencoba pakaian untuk melihat ukurannya boleh, memakainya sungguhan tidak' — di situ saya berhenti dan mikir, ini hasil terjemahan, bukan tulisan orang Indonesia. 'Sengketa' bukan kata saya, 'nomor tracking' juga — saya bilang resi. Kalau lagi buru-buru, paragraf kedua sama terakhir saya skip, dan justru di situ isi pentingnya."
+  },
+  "PICK": "VERSION 1",
+  "reason": "Informasinya sama, tapi Versi 1 ngomong seperti orang marketplace — retur, resi, kalimat pendek yang bisa diskim — sedangkan Versi 2 seperti surat bank hasil terjemahan (Anda, sengketa, titik koma). Saya akan mengikuti petunjuk keduanya, tapi cuma Versi 1 yang saya baca sampai habis dan langsung ditindaklanjuti."
+}

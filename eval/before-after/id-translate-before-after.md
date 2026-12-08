@@ -51,3 +51,21 @@ n=5 across two rounds · directional. Full arms + JSONs both rounds:
 [`translate-ab.md`](../verdicts/translate-ab.md) ·
 [`loop7-arms.md`](../verdicts/loop7-arms.md) · inputs:
 [`translate-1.md`](../samples/translate-1.md)–[`translate-5.md`](../samples/translate-5.md)
+
+## Loop 10 — re-measured on fresh samples (2026-12-08)
+
+**4/5.** Five new sources (a pricing FAQ, a fintech onboarding email,
+API quickstart docs, a returns article, a release announcement).
+
+The win, translate-3 (API quickstart). **Without:**
+Pembayaran sandbox pertama Anda terdiri dari tiga langkah. — the
+dev-docs judge: VERSION 1 buka dengan 'Anda' ala surat bank dan menerjemahkan 'source of truth' jadi 'sumber kebenaran' — tanda terjemahan yang langsung mematikan kepercayaan.
+**With:** Tiga langkah untuk charge sandbox pertama. —
+VERSION 2 baca seperti ditulis dev Indonesia asli — register santai konsisten, 'source of truth' dan 'regenerate' dibiarkan Inggris, tanpa 'Anda'.
+
+The loss, translate-2 (onboarding email): the skill arm warmed the
+register to *kamu* and still left the template placeholder in English —
+Halo [First name], The fb-user judge: VERSION 2's warm 'kamu' tone is undercut by the English '[First name]' placeholder, which to a scam-wary Facebook reader smells like a mass template.
+Finding, open: placeholders are UI strings too and follow the text's
+language. Not yet encoded in the skill.
+Full arms, verdicts and the order used: [`loop10-arms.md`](../verdicts/loop10-arms.md) · table: [`loop10-results.md`](../verdicts/loop10-results.md).

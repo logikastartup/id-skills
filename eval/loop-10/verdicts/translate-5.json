@@ -1,0 +1,33 @@
+{
+  "sample": "translate-5",
+  "VERSION 1": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": [
+      "yang selama ini terus kamu minta"
+    ],
+    "in_my_words": "Kanvasin rilis versi baru: hapus background sekali tap, 3 detik kelar. Ada brand kit buat simpan warna sama font biar nggak ketik ulang tiap posting. Ekspor naik ke 1080p 60fps, plus 50 font baru buat caption video pendek. Rollout 3 hari — belum muncul itu normal, kalau error ya clear cache terus login lagi.",
+    "verdict_note": "Ini kebaca kayak yang nulisnya orang, bukan departemen hukum. 'Berhenti ketik ulang handle di setiap postingan' — kalimat begini yang bikin gw ngerasa diobrolin, bukan diumumin. Kalimatnya pendek-pendek, gampang discan sambil nunggu video load. 'Belum lihat updatenya? Tidak ada yang salah.' bagus banget, dia nangkep dipa orang sebelum orang dipa. Awalnya ada bumbu marketing dikit ('kamu minta') tapi masih level wajar buat akun aplikasi. Ya udah, nanti gw cek update deh, fitur hapus backgroundnya gw tes."
+  },
+  "VERSION 2": {
+    "persona": "tiktok-viewer",
+    "understood": true,
+    "trusted": false,
+    "would_act": false,
+    "lost_me_at": "Pembaruan yang selama ini terus Anda minta mulai digulirkan sekarang.",
+    "cheese_flags": [
+      "terus Anda minta mulai digulirkan",
+      "Penghapus latar",
+      "subjek langsung terlepas dari latar",
+      "Berhenti mengetik ulang handle Anda",
+      "masalah masih berlanjut"
+    ],
+    "in_my_words": "Isinya sama persis: hapus background sekali ketuk, brand kit buat simpan warna-font, ekspor 1080p 60fps, 50 font baru, rollout 3 hari, kalau masih error hapus cache dan login lagi. Tapi cara nyampenya kayak pengumuman resmi dari kantor, bukan obrolan.",
+    "verdict_note": "'Anda' di kalimat pertama udah bikin gw males, apalagi digabung 'digulirkan' — ini register notifikasi bank atau email dinas. 'Penghapus latar'? Nggak ada orang bilang gitu, orang bilang hapus background. 'berlanjut', 'menjangkau semua pengguna', 'subjek terlepas dari latar' — kata-kata seminar semua. Gw ngerti kok isinya, bukan soal paham atau nggak, tapi rasanya kayak diumumin sama sistem, jadi otak gw otomatis classify iklan/scam dan scroll. Satu-satunya yang nyangkut cuma angka 1080p, dan itu pun karena angka, bukan karena kalimatnya."
+  },
+  "PICK": "VERSION 1",
+  "reason": "VERSION 1 talks like a person in my feed — kamu, dropped affixes, short scannable lines — so I'd read it through and actually go try the update. VERSION 2 is full Anda/baku register that reads like a bank notification, exactly the kind of caption I scroll past without acting."
+}

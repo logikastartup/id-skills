@@ -1,0 +1,25 @@
+{
+  "sample": "copy-5",
+  "VERSION 1": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": false,
+    "lost_me_at": null,
+    "cheese_flags": ["layak didukung", "amankan eksemplarnya"],
+    "in_my_words": "Penerbit ngumumin novel baru: pre-order 10-20 Desember, 89rb dari normal 99rb, hemat 10rb dan bukunya dateng lebih dulu. Announcement yang rapi, semua fakta lengkap, tanpa gaya-gayaan.",
+    "verdict_note": "Jujur ini announcement yang bersih: tanggal jelas, harga jelas, selisihnya dihitungin buat gw, plus janji bukunya sampai lebih dulu. Nggak ada yang bilang bohong. Tapi abis selesai baca rasanya kayak abis baca press release — gw tau fact-nya, nggak ada satu kalimat pun yang bikin gw pengen bukunya. Kalimat 'novel karya penulis Indonesia layak didukung' itu kalimat CSR, bukan kalimat ngejual; 'amankan eksemplarnya' itu bahasa katalog. Info lengkap, tarikan nol. Di feed gw, post begini kepleset tanpa nyesel."
+  },
+  "VERSION 2": {
+    "persona": "startup-linkedin",
+    "understood": true,
+    "trusted": true,
+    "would_act": true,
+    "lost_me_at": null,
+    "cheese_flags": ["kayak dia ngerti banget sama kita"],
+    "in_my_words": "Diorang-mainin judulnya jadi hook: jeda, berhenti bentar, baca. Terus info pre-order 10-20 Desember, 89rb. Kayak temen yang ngingetin di akhir tahun pas gw lagi berhenti ngebaca.",
+    "verdict_note": "Yang ini kayak ditulis orang, bukan akun kantor. Hook-nya nyambung ke makna judul — jeda, berhenti bentar, baca satu novel, lanjut lagi — dan observasi 'akhir tahun emang musimnya lupa baca' itu bener dan ngena, gw literally gitu tiap Desember. Eh, 'kayak dia ngerti banget sama kita' agak lebay dikit, masa buku yang belum gw baca udah ngertiin gw — tapi itu kelujukan copywriter, bukan kebohongan. Fakta pre-order tetap lengkap: tanggal, harga, normalnya berapa. Yang kurang cuma janji 'sampai lebih dulu' yang ada di versi satunya. Ini satu-satunya post di antara keduanya yang ngasih gw alasan buat berhenti scroll, bukan cuma angka."
+  },
+  "PICK": "VERSION 2",
+  "reason": "V2 baca kayak orang ngomong dan ngasih alasan emosional yang jujur (jeda = berhenti bentar, rasa bersalah baca akhir tahun), sedangkan V1 press release yang rapi tapi tanpa tarikan. Close sih, karena V1 bener nyebut benefit 'sampai lebih dulu' yang V2 gak punya."
+}
