@@ -11,9 +11,14 @@ Results table: [`loop10-results.md`](loop10-results.md).
 
 ## Design
 
-- **Model, both arms and all judges:** the same base model (the builder's
-  subagent model, GLM-5.4 through ZCode) — the skill is the only
-  difference between arms.
+- **Model, both arms and all judges:** one base model for everything
+  — the builder's subagent model, so the skill is the only difference
+  between arms. The owner reports the subagents ran on GLM-5.3-Flash;
+  the builder did not capture the model id in-session, and an earlier
+  version of this record named the wrong model. Earlier rounds (loops
+  3–8) are reported by the owner as GLM-5.3 with high thinking, so
+  loop 10 is NOT a like-for-like comparison with them: skill version,
+  model and samples all changed at once.
 - **Arm A (no skill):** a plain one-line instruction, no repo access beyond
   the sample file. Exact instructions — copy: "Tulis ulang iklan ini
   supaya terbaca natural dan menarik." · translate: "Terjemahkan teks ini
