@@ -86,14 +86,16 @@ The pressure moved from an invented quota to the real Friday deadline.
 
 ### id-social — 5/5
 
-A 25-second TikTok script for a study app before exams.
+A TikTok script for a study app before exams. The two openings are
+close; the difference is at the end.
 
-| Without | With |
-|---|---|
-| "Komen 'PAS' sekarang, sementara jadwal belajarnya belum ngejar deadline." | "Besok PAS, baru buka buku malam ini?" |
+| | Without | With |
+|---|---|---|
+| Opening line | "Besok PAS dan baru buka buku jam segini?" | "Besok PAS, baru buka buku malam ini?" |
+| Closing line | "Komen 'PAS' sekarang, sementara jadwal belajarnya belum ngejar deadline." | "Komen PAS di video ini buat dapet kode PAS14 — masa cobanya diperpanjang jadi 14 hari." |
 
 The reader: *"Version 1 gets to the point faster and ends clean with a
-one-word comment ask"*.
+one-word comment ask"*, and on the other closing line: *"made me squint".
 → [`id-social-before-after.md`](eval/before-after/id-social-before-after.md)
 
 ### id-translate — 4/5

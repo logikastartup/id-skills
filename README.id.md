@@ -88,14 +88,17 @@ Tekanannya pindah dari kuota rekaan ke tenggat Jumat yang sungguhan.
 
 ### id-social — 5/5
 
-Script TikTok 25 detik untuk aplikasi belajar jelang ujian.
+Script TikTok untuk aplikasi belajar jelang ujian. Dua kalimat pembukanya
+hampir sama. Bedanya ada di penutup.
 
-| Tanpa | Dengan |
-|---|---|
-| "Komen 'PAS' sekarang, sementara jadwal belajarnya belum ngejar deadline." | "Besok PAS, baru buka buku malam ini?" |
+| | Tanpa | Dengan |
+|---|---|---|
+| Kalimat pembuka | "Besok PAS dan baru buka buku jam segini?" | "Besok PAS, baru buka buku malam ini?" |
+| Kalimat penutup | "Komen 'PAS' sekarang, sementara jadwal belajarnya belum ngejar deadline." | "Komen PAS di video ini buat dapet kode PAS14 — masa cobanya diperpanjang jadi 14 hari." |
 
 Kata pembacanya: *"Version 1 gets to the point faster and ends clean with a
-one-word comment ask"*.
+one-word comment ask"*. Soal kalimat penutup versi tanpa skill: *"made me
+squint"*.
 → [`id-social-before-after.md`](eval/before-after/id-social-before-after.md)
 
 ### id-translate — 4/5

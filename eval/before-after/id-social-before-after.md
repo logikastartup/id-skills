@@ -7,6 +7,10 @@ the judges quoted back. Sample social-1: a 30-second TikTok script +
 caption for a Bondowoso cassava-chip brand entering Indomaret East
 Java, same model both arms, brief in the sample file.
 
+**Latest result: 5/5 in loop 10 (2026-12-08)** — that run is in the
+last section of this page. The sections above it are the earlier rounds,
+kept as history.
+
 ## Before (no skill)
 
 Ad-shaped from frame one:
@@ -69,13 +73,14 @@ all JSONs, both rounds: [`loop5-arms.md`](../verdicts/loop5-arms.md) ·
 **5/5.** Five new briefs: two TikTok scripts, two LinkedIn posts, one
 Facebook post.
 
-Social-2, a TikTok script for a study app before exams. **Without:**
-Komen 'PAS' sekarang, sementara jadwal belajarnya belum ngejar deadline.
-**With:** the hook Besok PAS, baru buka buku malam ini? and a
-one-word comment ask. The tiktok-viewer judge:
-Version 1 gets to the point faster and ends clean with a one-word comment ask.
+Social-2, a TikTok script for a study app before exams. The openings are
+close; the judge's decision sat on the closing lines.
 
-Social-5, a neighbourhood bakery's hamper post. **Without:**
-Perlu kami sampaikan juga: produksinya kami batasi hanya 120 hamper.
-The fb-user judge: cerita pembukanya berasa dikarang dan 'Perlu kami sampaikan juga' nadanya kayak pengumuman kantor.
+| | Without | With |
+|---|---|---|
+| Opening line | "Besok PAS dan baru buka buku jam segini?" | "Besok PAS, baru buka buku malam ini?" |
+| Closing line | "Komen 'PAS' sekarang, sementara jadwal belajarnya belum ngejar deadline." | "Komen PAS di video ini buat dapet kode PAS14 — masa cobanya diperpanjang jadi 14 hari." |
+
+The tiktok-viewer judge: "Version 1 gets to the point faster and ends clean with a one-word comment ask"; on the other closing line, "made me squint".
+
 Full arms, verdicts and the order used: [`loop10-arms.md`](../verdicts/loop10-arms.md) · table: [`loop10-results.md`](../verdicts/loop10-results.md).

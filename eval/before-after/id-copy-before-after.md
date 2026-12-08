@@ -6,6 +6,10 @@ loop 7: 3/3 on WA promo, IG caption, marketplace listing). Quotes are
 verbatim (elided with …, never reworded). Below is sample gen-1 in
 full voice.
 
+**Latest result: 5/5 in loop 10 (2026-12-08)** — that run is in the
+last section of this page. The sections above it are the earlier rounds,
+kept as history.
+
 ## Before (no skill)
 
 The same model, plain instruction, no repo access — the scam-broadcast

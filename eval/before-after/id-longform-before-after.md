@@ -6,6 +6,10 @@ audience-age register rule; loop 7: 3/3, with that rule visibly
 working — see the end). Sample longform-1: an 800–1000-word dev blog
 on quality gates for AI agents, same model both arms.
 
+**Latest result: 1/5 in loop 10 (2026-12-08)** — that run is in the
+last section of this page. The sections above it are the earlier rounds,
+kept as history.
+
 ## Before (no skill)
 
 A polished essay — and the judge felt the polish:

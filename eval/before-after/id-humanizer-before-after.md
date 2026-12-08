@@ -8,6 +8,10 @@ went to the skill arm. This exhibit shows the original loss, not a
 curated win — a humanizer must be judged on what it does to formula,
 not on vibes.
 
+**Latest result: 2/5 in loop 10 (2026-12-08)** — that run is in the
+last section of this page. The sections above it are the earlier rounds,
+kept as history.
+
 ## Before (the input's machine layer)
 
 Sample humanize-1, a stiff internal announcement (generation prompt

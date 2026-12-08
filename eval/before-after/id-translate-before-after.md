@@ -5,6 +5,10 @@ the UI-path rule below; loop 7: 2/3, the new loss is the same rule's
 known per-reader cost). Sample translate-1: a "Getting started" docs
 section, EN → ID, same model both arms.
 
+**Latest result: 4/5 in loop 10 (2026-12-08)** — that run is in the
+last section of this page. The sections above it are the earlier rounds,
+kept as history.
+
 ## Before (no skill)
 
 Clean grammar, correct numbers — and one corrupted instruction:
