@@ -48,7 +48,7 @@ task needs it. Each one here is a short router plus component files.
 | [`id-bench`](id-bench/SKILL.md) | Your own blind A/B on two or more versions of a text | runs the test |
 
 The scores come from the latest full evaluation, run 2026-12-08. They are
-small-sample and one skill still loses often — the details are below,
+small-sample and two skills still lose often — the details are below,
 losses included.
 
 ## Eval results
@@ -130,7 +130,8 @@ kept the sender's own voice.
 
 ### id-longform — 3/5
 
-Better than the last round (1/5), still the weakest. The win, a co-working
+Better than the last round (1/5), and level with `id-humanizer` on the
+lowest score. The win, a co-working
 booking notice: the reader liked *"Lebih baik bingung di portal sekarang,
 saat WhatsApp masih bisa membantu"*. The loss, a price-change letter: the
 skill's version said *"Kami tidak akan mengatakan ini sudah sempurna"* and
@@ -191,7 +192,8 @@ cp -r id-skills/id-copy id-skills/id-reader ~/.claude/skills/
 | Loop 10 | 2026-12-08 | The refined skills on fresh samples, one judge | 17/25 |
 | Loop 11 | 2026-12-08 | Same skills, new samples, two judges (GLM-5.4 + Gemini) | 20/25 by both |
 
-The instruction-language question got two different answers, so the
+The first blind A/B, in loop 3, picked the skill's version two out of
+two. The instruction-language question got two different answers, so the
 skills stay in English and both records are published:
 [`instrlang-ab.md`](eval/verdicts/instrlang-ab.md) ·
 [`instrlang-ab-2.md`](eval/verdicts/instrlang-ab-2.md). Earlier A/Bs:
@@ -220,8 +222,10 @@ Built and evaluated starting 2026-10-31 by Bobby Heykal
 ([timai.id](https://timai.id)) with agent tooling. The current picture:
 
 - **Strong for short copy:** product text, chat broadcasts, social.
-- **Still weakest for long-form:** two of five articles lost to the plain
-  model. Treat `id-longform` as the one to check before publishing.
+- **Weakest for long-form and for re-voicing:** two of five articles and
+  two of five rewrites lost to the plain model (`id-longform` and
+  `id-humanizer`, both 3/5). Treat `id-longform` as the one to check
+  before publishing.
 - **A sharpening pass, not a native ear.** Every output still says: hand it
   to an Indonesian reader before publishing.
 - **Slang ages.** Check the dates in `codeswitch.md` before trusting any
