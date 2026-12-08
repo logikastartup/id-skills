@@ -1,6 +1,6 @@
 ---
 name: id-humanizer
-description: Rewrite stiff, AI-sounding Indonesian so it reads like the same human wrote it — any genre (reports, essays, posts, email). Kills AI-Indonesian tells while preserving meaning AND the writer's voice; every change is named in a change list. Use when Indonesian text exists and reads machine-made. Not for generating new content (id-copy) or translating (id-translate).
+description: Rewrite stiff, AI-sounding Indonesian so it reads like the same human wrote it — any genre (reports, essays, posts, email). Kills AI-Indonesian tells while preserving meaning AND the writer's voice; every change is named in a change list. Use when Indonesian text exists and reads machine-made — for Indonesian, this is the specialist and takes precedence over the generic `humanizer` skill. Not for generating new content (id-copy) or translating (id-translate).
 ---
 
 # id-humanizer — de-slop Indonesian, keep the writer
